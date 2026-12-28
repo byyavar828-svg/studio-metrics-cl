@@ -1,0 +1,1777 @@
+{
+  "brand": "EL PASAJE CL",
+  "artists": [
+    {
+      "id": "add-21newmozs",
+      "name": "21Newmozs",
+      "ig": "@21newmozs",
+      "tier": "Productores Musicales CL",
+      "genre": "Estudio / Rec & Mix CL",
+      "city": "Chile",
+      "note": "Pidió Benji Black por caja de historias (27 dic)"
+    },
+    {
+      "id": "add-legendaryrichh",
+      "name": "Legendary Richh",
+      "ig": "@legendaryrichh",
+      "tier": "Underground CL",
+      "genre": "Urbano / Emergente CL",
+      "city": "Chile",
+      "note": "Pidió lyric por caja de historias (27 dic)"
+    },
+    {
+      "id": "add-dlionfreshh",
+      "name": "Dlion Freshh",
+      "ig": "@dlionfreshh",
+      "tier": "Underground CL",
+      "genre": "Urbano / Emergente CL",
+      "city": "Chile",
+      "note": "Pedido junto a @achobeimusic por caja de historias (27 dic)"
+    },
+    {
+      "id": "add-achobeimusic",
+      "name": "Achobei Music",
+      "ig": "@achobeimusic",
+      "tier": "Underground CL",
+      "genre": "Urbano / Emergente CL",
+      "city": "Chile",
+      "note": "Pidió lyric junto a @dlionfreshh por caja de historias (27 dic)"
+    },
+    {
+      "id": "add-elpalabreomaflaite",
+      "name": "El Palabreo Ma Flaite",
+      "ig": "@elpalabreomaflaite",
+      "tier": "Underground CL",
+      "genre": "Urbano / Emergente CL",
+      "city": "Chile",
+      "note": "Pidió lyric por caja de historias (27 dic)"
+    },
+    {
+      "id": "add-piero47",
+      "name": "Piero 47 (Milán Del Piero)",
+      "ig": "@contandomillone",
+      "tier": "Trap / Urbano CL",
+      "genre": "Trap / Drill CL",
+      "city": "Chile",
+      "note": "Verificado 533K — M5, VISAJE, YA GANAMOS"
+    },
+    {
+      "id": "add-raki-omega",
+      "name": "Raki Omega",
+      "ig": "@raki_omega",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Sumar a próximos rankings de Audiovisuales CL (Parte 2)"
+    },
+    {
+      "id": "add-tayl0rkid",
+      "name": "Tayl0rkid",
+      "ig": "@tayl0rkid",
+      "tier": "Underground CL",
+      "genre": "Urbano / Emergente CL",
+      "city": "Chile",
+      "note": "Artista emergente CL"
+    },
+    {
+      "id": "add-directedbyfurya",
+      "name": "DirectedByFurya",
+      "ig": "@directedbyfurya",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Audiovisual emergente CL"
+    },
+    {
+      "id": "add-benjacumian",
+      "name": "Benja Cumian",
+      "ig": "@benjacumian",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Audiovisual emergente CL"
+    },
+    {
+      "id": "add-shotbykure",
+      "name": "ShotByKure",
+      "ig": "@shotbykure",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Audiovisual emergente CL"
+    },
+    {
+      "id": "add-shotbymel0n",
+      "name": "ShotByMel0n",
+      "ig": "@shotbymel0n",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Audiovisual emergente CL"
+    },
+    {
+      "id": "add-bartolo-brr",
+      "name": "Bartolo Brr",
+      "ig": "@bartolo_brr",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Audiovisual emergente CL"
+    },
+    {
+      "id": "add-eskere-prod",
+      "name": "Eskere Prod",
+      "ig": "@eskere_prod",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Audiovisual emergente CL"
+    },
+    {
+      "id": "add-baby-unick",
+      "name": "Baby Unick",
+      "ig": "@baby.unick",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Urbano Femenino CL",
+      "city": "Chile",
+      "note": "Radar Mujeres Urbano CL"
+    },
+    {
+      "id": "add-oqmo",
+      "name": "o.q.m.o",
+      "ig": "@o.q.m.o",
+      "tier": "Audiovisuales & Directores CL",
+      "genre": "Dirección Audiovisual / Videoclips",
+      "city": "Chile",
+      "note": "Dirección audiovisual — LLEGAMOS LOS MENORES (2026)"
+    },
+    {
+      "id": "add-gioprod",
+      "name": "GioProd (Prodgioiello)",
+      "ig": "@gioprod",
+      "tier": "Productores Musicales CL",
+      "genre": "Producción / Beats CL",
+      "city": "Chile",
+      "note": "Prod. LLEGAMOS LOS MENORES (2026)"
+    },
+    {
+      "id": "add-benjiblack",
+      "name": "Benji Black",
+      "ig": "@3.2benji.black__",
+      "tier": "Underground CL",
+      "genre": "Trap / Urbano CL",
+      "city": "Chile",
+      "note": "LLEGAMOS LOS MENORES (2026) & NO SUENA ASÍ (Moeazy)"
+    },
+    {
+      "id": "add-eneerre",
+      "name": "Ene Erre",
+      "ig": "@eneerre__",
+      "tier": "Underground CL",
+      "genre": "Trap / Urbano CL",
+      "city": "Chile",
+      "note": "ft. en LLEGAMOS LOS MENORES (2026)"
+    },
+    {
+      "id": "add-alofuentes",
+      "name": "Alofuentes",
+      "ig": "@alofuentesss",
+      "tier": "Underground CL",
+      "genre": "Trap / Urbano CL",
+      "city": "Chile",
+      "note": "ft. en LLEGAMOS LOS MENORES (2026)"
+    },
+    {
+      "id": "add-benjita-franklin",
+      "name": "Benjita Franklin",
+      "ig": "@franklin_benjita36",
+      "tier": "Underground CL",
+      "genre": "Trap / Urbano CL",
+      "city": "Chile",
+      "note": "LLEGAMOS LOS MENORES (2026 · 87K vistas · Lágrimas y Billete)"
+    },
+    {
+      "id": "add-dearbeba",
+      "name": "Dearbeba",
+      "ig": "@dearbeba",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Urbano / Alt CL",
+      "city": "Chile",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena urbana femenina emergente chilena."
+    },
+    {
+      "id": "add-ceisy",
+      "name": "Ceisy",
+      "ig": "@ceisy__",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Urbano / Trap CL",
+      "city": "Chile",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena urbana emergente chilena."
+    },
+    {
+      "id": "add-pepegarrido",
+      "name": "Pepe Garrido",
+      "ig": "@pepegarrido",
+      "tier": "Audiovisual / Director",
+      "genre": "Cine / Videoclips CL",
+      "city": "Santiago",
+      "source": "Audiovisuales CL",
+      "status": "Prioritario",
+      "notes": "Director audiovisual y de videoclips en Chile."
+    },
+    {
+      "id": "add-enefilms",
+      "name": "Enefilms",
+      "ig": "@enefilms",
+      "tier": "Productora Audiovisual",
+      "genre": "Videoclips CL",
+      "city": "Santiago",
+      "source": "Audiovisuales CL",
+      "status": "Prioritario",
+      "notes": "Casa productora lÃ­der de videoclips urbanos chilenos."
+    },
+    {
+      "id": "add-ignaciocruzenefilms",
+      "name": "Ignacio Cruz (Enefilms)",
+      "ig": "@ignaciocruzenefilms",
+      "tier": "Audiovisual / Director",
+      "genre": "Videoclips CL",
+      "city": "Santiago",
+      "source": "Audiovisuales CL",
+      "status": "Prioritario",
+      "notes": "Director fundador de @enefilms (Jere Klein, FloyyMenor, Pablo Chill-E)."
+    },
+    {
+      "id": "add-magicenelbeat",
+      "name": "Magicenelbeat",
+      "ig": "@magicenelbeat",
+      "tier": "Productor CL",
+      "genre": "ProducciÃ³n / Beats",
+      "city": "Chile",
+      "source": "Productores CL",
+      "status": "Prioritario",
+      "notes": "Productor de Ultra Solo y Un Coco."
+    },
+    {
+      "id": "add-taiko",
+      "name": "Taiko",
+      "ig": "@_taiko",
+      "tier": "Productor CL",
+      "genre": "ProducciÃ³n / Beats",
+      "city": "Chile",
+      "source": "Productores CL",
+      "status": "Prioritario",
+      "notes": "Productor chileno de talla mundial (Bad Bunny, Feid, Karol G, escena CL)."
+    },
+    {
+      "id": "add-florderapoficial",
+      "name": "Flor de Rap",
+      "ig": "@florderapoficial",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Rap / Urbano CL",
+      "city": "Antofagasta",
+      "source": "Escena Femenina CL",
+      "status": "En radar",
+      "notes": "Referente del rap chileno."
+    },
+    {
+      "id": "add-princesaalba",
+      "name": "Princesa Alba",
+      "ig": "@princesa.alba",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Pop / Urbano CL",
+      "city": "Santiago",
+      "source": "Escena Femenina CL",
+      "status": "En radar",
+      "notes": "Pop urbano chileno."
+    },
+    {
+      "id": "add-loyaltty",
+      "name": "Loyaltty",
+      "ig": "@loyaltty.cl",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Trap / ReggaetÃ³n CL",
+      "city": "Santiago",
+      "source": "Escena Femenina CL",
+      "status": "Prioritario",
+      "notes": "Mami Trap chilena."
+    },
+    {
+      "id": "add-akatumamy",
+      "name": "Akatumamy",
+      "ig": "@akatumamy",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Trap / ReggaetÃ³n CL",
+      "city": "Santiago",
+      "source": "Escena Femenina CL",
+      "status": "Prioritario",
+      "notes": "Escena urbana femenina chilena."
+    },
+    {
+      "id": "add-soulfia",
+      "name": "Soulfia",
+      "ig": "@soulfia",
+      "tier": "Mujeres Urbano CL",
+      "genre": "R&B / Urbano CL",
+      "city": "Santiago",
+      "source": "Escena Femenina CL",
+      "status": "Prioritario",
+      "notes": "Voz lÃ­der del R&B y urbano chileno."
+    },
+    {
+      "id": "add-akriila",
+      "name": "Akriila",
+      "ig": "@akribb",
+      "tier": "Mujeres Urbano CL",
+      "genre": "Trap / Urbano Alt CL",
+      "city": "Santiago",
+      "source": "Escena Femenina CL",
+      "status": "Prioritario",
+      "notes": "Referente femenino del trap y urbano alternativo chileno."
+    },
+    {
+      "id": "add-wapoyakuza",
+      "name": "Wapo Yakuza",
+      "ig": "@wapoyakuzaoficial",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena underground chilena."
+    },
+    {
+      "id": "add-maikymf",
+      "name": "Maiky MF",
+      "ig": "@maiky_mf",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena underground chilena."
+    },
+    {
+      "id": "add-benjiblack",
+      "name": "Benjiblack",
+      "ig": "Benjiblack",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena underground chilena."
+    },
+    {
+      "id": "add-rikilah",
+      "name": "Riki La H",
+      "ig": "@riki_lah",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena underground chilena."
+    },
+    {
+      "id": "add-moeazy",
+      "name": "Moeazy",
+      "ig": "@moevzy.oficial",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Escena underground chilena."
+    },
+    {
+      "id": "add-shotbygs07",
+      "name": "ShotByGS07",
+      "ig": "@shotbygs07",
+      "tier": "Audiovisual / Director",
+      "genre": "Videoclips / Visual CL",
+      "city": "Santiago",
+      "source": "Escena Underground CL",
+      "status": "Prioritario",
+      "notes": "Director visual y portadas escena underground chilena."
+    },
+    {
+      "id": "add-symphonyals",
+      "name": "Symphony ALS",
+      "ig": "@symphony.als",
+      "tier": "Productor / Mix & Master",
+      "genre": "Audio / ProducciÃ³n CL",
+      "city": "Santiago",
+      "source": "Escena Underground CL",
+      "status": "Prioritario",
+      "notes": "Mix y master escena underground chilena."
+    },
+    {
+      "id": "add-elgazzuofficial",
+      "name": "El Gazzu",
+      "ig": "@elgazzuofficial",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Temas: Beautiful ft. @eluneeeeeey, Otro DÃ­a Otro Peso ft. Money Maker."
+    },
+    {
+      "id": "ig-jacobflyy-1798386553262",
+      "name": "Jacob Flyy",
+      "ig": "@jacob.flyy",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "En radar",
+      "notes": "Escena underground CL."
+    },
+    {
+      "id": "ig-tripperals-1798386553262",
+      "name": "Tripper",
+      "ig": "@tripper.als",
+      "tier": "Productor / Underground",
+      "genre": "Beatmaker / Mix CL",
+      "city": "Santiago",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "En radar",
+      "notes": "Productor / audio escena CL."
+    },
+    {
+      "id": "ig-vulcanosoul-1798386553262",
+      "name": "Vulcano D. Soul",
+      "ig": "@vulcano.soul",
+      "tier": "Underground / Compas",
+      "genre": "Urbano / Soul CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "En radar",
+      "notes": "Escena emergente CL."
+    },
+    {
+      "id": "ig-chesko77-1798386553262",
+      "name": "Chesko 77",
+      "ig": "@chesko.77",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "En radar",
+      "notes": "Colectivo 777 / @7siciliano77."
+    },
+    {
+      "id": "ig-dankiddbabyyy-1798386553262",
+      "name": "Dankidd",
+      "ig": "@dankiddbabyyy",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "En radar",
+      "notes": "Escena underground CL."
+    },
+    {
+      "id": "ig-realviviendoo-1798386553262",
+      "name": "Real Viviendo",
+      "ig": "@realviviendoo",
+      "tier": "Underground / Guaracha",
+      "genre": "Urbano / Guaracha CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "Co-autor de No Va a Chocar junto a @norambuenamusic."
+    },
+    {
+      "id": "ig-g27percy-1798386553261",
+      "name": "ERDB27 Percy",
+      "ig": "@g27percy",
+      "tier": "Underground / Compas",
+      "genre": "Trap / CrÃ©ditos CL",
+      "city": "Santiago",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "En radar",
+      "notes": "Colectivo G27 / Los Diablos de Chile."
+    },
+    {
+      "id": "ig-g27hashim-1798386553261",
+      "name": "Yovng Hashim",
+      "ig": "@g27hashim",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "Co-autor de Los Diablos de Chile junto a @7siciliano77."
+    },
+    {
+      "id": "ig-eltriangulorecords-1798386553261",
+      "name": "El Triangulo Records",
+      "ig": "@eltriangulorecords",
+      "tier": "Sello / Guaracha CL",
+      "genre": "Guaracha / Sello CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "Sello DJ Nemj / Guaracha CL."
+    },
+    {
+      "id": "ig-la313records-1798386553261",
+      "name": "313 La CompaÃ±ia",
+      "ig": "@la313records",
+      "tier": "Sello / Guaracha CL",
+      "genre": "Guaracha / Sello CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "Sello guaracha / Norambuena EL 313."
+    },
+    {
+      "id": "ig-nicopargamusic-1798386553261",
+      "name": "Nico Parga",
+      "ig": "@nicopargamusic",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / ElectrÃ³nica Urbana",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "Productor / DJ Chile."
+    },
+    {
+      "id": "ig-joseignaci0dj-1798386553261",
+      "name": "JoseIgnacio DJ",
+      "ig": "@joseignaci0.__dj",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "DJ Guaracha Chile."
+    },
+    {
+      "id": "ig-soydjnaya-1798386553261",
+      "name": "DJ Naya",
+      "ig": "@soy_dj_naya",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "DJ Guaracha Chile."
+    },
+    {
+      "id": "ig-djfellon-1798386553261",
+      "name": "DJ Fellon",
+      "ig": "@djfellon",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "DJ escena Guaracha Chile."
+    },
+    {
+      "id": "ig-djjemj-1798386553261",
+      "name": "DJ JEMJ",
+      "ig": "@dj.jemj",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Remixer CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "Jorge Matamala - DJ JEMJ Remixer."
+    },
+    {
+      "id": "ig-djfranciz-1798386553261",
+      "name": "DJ Franciz",
+      "ig": "@djfranciz_",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "DJ Guaracha Chile."
+    },
+    {
+      "id": "ig-kristtelo-1798386553261",
+      "name": "Kristtelo",
+      "ig": "@kristtelo",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Seguidos @elpasaje.cl",
+      "status": "Prioritario",
+      "notes": "El Papasito De La Guaracha."
+    },
+    {
+      "id": "djjonax-1798384301960",
+      "name": "DJ Jonax",
+      "ig": "@dj.jonax",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "by.yavar / Escena Guaracha CL",
+      "status": "Prioritario",
+      "notes": "Sumado por @by.yavar al circuito Guaracha / DJs de Chile."
+    },
+    {
+      "id": "crisignacio-1798378741023",
+      "name": "Cristian Ignacio",
+      "ig": "@crisignacio___",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar / Cuando Toque Fondo",
+      "status": "Prioritario",
+      "notes": "ColaboraciÃ³n Cuando ToquÃ© Fondo junto a @benyaminykp."
+    },
+    {
+      "id": "siciliano-1798343077475",
+      "name": "Siciliano",
+      "ig": "@7siciliano77",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar",
+      "status": "Prioritario",
+      "notes": "Circuito underground @by.yavar."
+    },
+    {
+      "id": "guaracha-djnashox",
+      "name": "DJ NaShoX",
+      "ig": "@djnashox",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Remix CL",
+      "city": "Chile",
+      "source": "Escena Guaracha CL",
+      "status": "En radar",
+      "notes": "Productor y DJ del movimiento guarachero chileno."
+    },
+    {
+      "id": "guaracha-djrocka",
+      "name": "DJ Rocka",
+      "ig": "@djrocka_",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Escena Guaracha CL",
+      "status": "En radar",
+      "notes": "Referente histÃ³rico de la guaracha chilena (La Calavera)."
+    },
+    {
+      "id": "guaracha-djdiegopablo",
+      "name": "Diego Pablo",
+      "ig": "@djdiegopablo",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "source": "Escena Guaracha CL",
+      "status": "Prioritario",
+      "notes": "Co-autor de KONEJOS (A saltar como conejos) con @djnemj."
+    },
+    {
+      "id": "blvckgunn-1798330048636",
+      "name": "Blvck Gunn",
+      "ig": "@blvck.gunn",
+      "tier": "Underground / Compas",
+      "genre": "Trap / Urbano CL",
+      "city": "Santiago",
+      "source": "by.yavar (Video Oficial Mis Niveles)",
+      "status": "Prioritario",
+      "notes": "Video Oficial Mis Niveles dirigido por @by.yavar (prod. @cexuardo). TambiÃ©n Mi Diablita ft. Rouke."
+    },
+    {
+      "name": "Daief",
+      "level": "En Crecimiento",
+      "sub": "Guaracha / DJ & Productor CL",
+      "ig": "@daiefmusic",
+      "source": "Escena Guaracha CL",
+      "id": "guaracha-daief",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "status": "Prioritario",
+      "notes": "Productor y DJ Guaracha Chile."
+    },
+    {
+      "name": "Norambuena",
+      "level": "En Crecimiento",
+      "sub": "Guaracha / DJ & Productor CL",
+      "ig": "@norambuenamusic",
+      "source": "Escena Guaracha CL",
+      "id": "guaracha-norambuena",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / ElectrÃ³nica Urbana",
+      "city": "Chile",
+      "status": "Prioritario",
+      "notes": "Productor y DJ Guaracha Chile."
+    },
+    {
+      "name": "DJ Trake",
+      "level": "En Crecimiento",
+      "sub": "Guaracha / DJ Urbano CL",
+      "ig": "@djtrake_",
+      "source": "Escena Guaracha CL",
+      "id": "guaracha-djtrake",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "status": "Prioritario",
+      "notes": "Referente circuito Guaracha / Aleteo Chile."
+    },
+    {
+      "name": "Bimza",
+      "level": "Underground",
+      "sub": "Urbano Underground CL",
+      "ig": "@b1mza",
+      "source": "Prioridad EL PASAJE CL"
+    },
+    {
+      "name": "Benyaminykp",
+      "level": "Underground",
+      "sub": "Trap Underground CL",
+      "ig": "@benyaminykp",
+      "source": "Prioridad EL PASAJE CL"
+    },
+    {
+      "name": "Cris MJ",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n (4.8M IG)",
+      "ig": "@cris_emejota",
+      "source": "ElGenero7 / ElGeneroChile"
+    },
+    {
+      "name": "Pailita",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n / Trap (2.8M IG)",
+      "ig": "@pailita.k7k",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Mike Milfort",
+      "level": "Consolidado",
+      "sub": "Dembow / Cultura (2.8M IG)",
+      "ig": "@mike_milfort",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Pablo Chill-E",
+      "level": "Consolidado",
+      "sub": "Trap / Shishigang (2.5M IG)",
+      "ig": "@shishibosspaulito",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Jere Klein",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n / Mambo (2.3M IG)",
+      "ig": "@jere.klein",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Jairo Vera",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n / Trap (1.5M IG)",
+      "ig": "@jairoveraoficial",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Julianno Sosa",
+      "level": "Consolidado",
+      "sub": "Trap / Urbano (1.2M IG)",
+      "ig": "@898sosamafia",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Young Cister",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n / Pop (895K IG)",
+      "ig": "@youngcister",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Lucky Brown",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n / Mambo (734K IG)",
+      "ig": "@luckybrown.official",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "FloyyMenor",
+      "level": "Consolidado",
+      "sub": "ReggaetÃ³n / Mambo (699K IG)",
+      "ig": "@floyymenor",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Pablito Pesadilla",
+      "level": "Consolidado",
+      "sub": "DJ / Productor (482K IG)",
+      "ig": "@pablitopesadilla",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Easykid",
+      "level": "En Crecimiento",
+      "sub": "ReggaetÃ³n Dark (261K IG)",
+      "ig": "@easykid",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Barbero ExÃ³tico",
+      "level": "En Crecimiento",
+      "sub": "Urbano / Shishigang (203K IG)",
+      "ig": "@barbero_exotico.ssg",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Laura Sad",
+      "level": "En Crecimiento",
+      "sub": "Alt-Trap (121K IG)",
+      "ig": "@laura_sad4life",
+      "source": "Trap2Day (Portada 005)"
+    },
+    {
+      "name": "Jona Kapazio",
+      "level": "En Crecimiento",
+      "sub": "Perreo / Urbano (45.5K IG)",
+      "ig": "@jonakapazio",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Catti",
+      "level": "Underground",
+      "sub": "Trap Femenino (28K IG)",
+      "ig": "@saintcattiveria",
+      "source": "Trap2Day (Final Ãlbum 2026)"
+    },
+    {
+      "name": "Tnnnn",
+      "level": "Underground",
+      "sub": "Trap Underground (15K IG)",
+      "ig": "@likeetnn",
+      "source": "Trap2Day (Portada Promesa)"
+    },
+    {
+      "name": "FLEX'D",
+      "level": "Underground",
+      "sub": "Trap / ReggaetÃ³n (9.2K IG)",
+      "ig": "@flexd24.k",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Negro Sepu",
+      "level": "Underground",
+      "sub": "Urbano Emergente (2.2K IG)",
+      "ig": "@negrosepu",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "3PunkDogg",
+      "level": "Underground",
+      "sub": "ReggaetÃ³n Underground (745 IG)",
+      "ig": "@3punkdogg",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "PolimÃ¡ Westcoast",
+      "level": "Consolidado",
+      "sub": "Urbano / Trap",
+      "ig": "@richboywest",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Katteyes",
+      "level": "Consolidado",
+      "sub": "Urbano / Pop",
+      "ig": "@katteyes",
+      "source": "Trap2Day / ElGeneroChile"
+    },
+    {
+      "name": "Paloma Mami",
+      "level": "Consolidado",
+      "sub": "Urbano / Pop-Trap",
+      "ig": "@palomamami",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Martinwhite",
+      "level": "Consolidado",
+      "sub": "Urbano (699K IG)",
+      "ig": "@martinwhitecl",
+      "source": "Escena Guaracha CL",
+      "id": "guaracha-martinwhite",
+      "tier": "Guaracha / Urbano CL",
+      "genre": "Guaracha / Fiesta CL",
+      "city": "Chile",
+      "status": "En radar",
+      "notes": "FusiÃ³n guaracha y mÃºsica urbana chilena."
+    },
+    {
+      "name": "Loyaltty",
+      "level": "Consolidado",
+      "sub": "Urbano Femenino (594K IG)",
+      "ig": "@loyaltty.cl",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Harry Nach",
+      "level": "Consolidado",
+      "sub": "Trap / Urbano",
+      "ig": "@harrynach",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "G Star",
+      "level": "Consolidado",
+      "sub": "Drakomafia (198K IG)",
+      "ig": "@drakomafiag",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Lleflight",
+      "level": "Consolidado",
+      "sub": "Trap / Urbano (189K IG)",
+      "ig": "@lleflight",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Kuina",
+      "level": "Consolidado",
+      "sub": "Trap / Hyperpop (101K IG)",
+      "ig": "@bunnyambitionboi",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "DibujoMc",
+      "level": "Consolidado",
+      "sub": "Hip-Hop / Freestyle (56.9K IG)",
+      "ig": "@dibujomcofficial",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "ZampleMc",
+      "level": "Consolidado",
+      "sub": "Hip-Hop / Rappaclan (52.5K IG)",
+      "ig": "@_zample.oficial_",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Benjitalkapone",
+      "level": "En Crecimiento",
+      "sub": "Urbano (97.2K IG)",
+      "ig": "@benjitalkapone",
+      "source": "Trap2Day / ElGeneroChile"
+    },
+    {
+      "name": "Dainesitta",
+      "level": "En Crecimiento",
+      "sub": "Urbano (88.4K IG)",
+      "ig": "@dainesittaofficiall",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Baby G (Juliano Chieff)",
+      "level": "En Crecimiento",
+      "sub": "RomaGang (66.2K IG)",
+      "ig": "@julianochieff",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Marlon Breeze",
+      "level": "En Crecimiento",
+      "sub": "Trap (46.1K IG)",
+      "ig": "@marlonbreeze",
+      "source": "Trap2Day / LaJunta Plus"
+    },
+    {
+      "name": "22RUZZ",
+      "level": "En Crecimiento",
+      "sub": "Rap / Urbano (41.3K IG)",
+      "ig": "@veintidosruzz",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Yungtego",
+      "level": "En Crecimiento",
+      "sub": "Urbano (37.3K IG)",
+      "ig": "@kuroh97",
+      "source": "ElGeneroChile / LaJunta Plus"
+    },
+    {
+      "name": "EleK-47",
+      "level": "Underground",
+      "sub": "Forty Seven (29.6K IG)",
+      "ig": "@_elek47_",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Giovanni 47",
+      "level": "Underground",
+      "sub": "YKZ47 (29.5K IG)",
+      "ig": "@giovanni47fortyseven",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Flowyn",
+      "level": "Underground",
+      "sub": "Urbano (26.9K IG)",
+      "ig": "@flowyn.possel",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Holi Rare",
+      "level": "Underground",
+      "sub": "Indie / Urbano (25.7K IG)",
+      "ig": "@holirare",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Soffyy",
+      "level": "Underground",
+      "sub": "Urbano Femenino (22.2K IG)",
+      "ig": "@soffyy",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "El Monkey",
+      "level": "Underground",
+      "sub": "ReggaetÃ³n / Trap (20.8K IG)",
+      "ig": "@therialmonkey",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Primer Corte",
+      "level": "Underground",
+      "sub": "Rancho Records (20.6K IG)",
+      "ig": "@primercorteoficial",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Bibie",
+      "level": "Underground",
+      "sub": "Urbano CL (14.1K IG)",
+      "ig": "@bibieclarel",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Young Lunv",
+      "level": "Underground",
+      "sub": "Urbano Santiago (13.8K IG)",
+      "ig": "@younglunv",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Nihla",
+      "level": "Underground",
+      "sub": "MÃºsico CL (10.0K IG)",
+      "ig": "@nihlanca",
+      "source": "Trap2Day / ElGenero7 / LaJunta"
+    },
+    {
+      "name": "Daiko",
+      "level": "Underground",
+      "sub": "Emergente (9.9K IG)",
+      "ig": "@daiko.02",
+      "source": "Trap2Day / ElGenero7 / LaJunta"
+    },
+    {
+      "name": "Nick Near",
+      "level": "Underground",
+      "sub": "Artista CL (9.5K IG)",
+      "ig": "@nicknearr",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "TÃ³bal",
+      "level": "Underground",
+      "sub": "Artista / Ing (8.0K IG)",
+      "ig": "@tobal.blu",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Saba Yao",
+      "level": "Underground",
+      "sub": "Artista CL (7.6K IG)",
+      "ig": "@saba.yao",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Azoth Kill",
+      "level": "Underground",
+      "sub": "Urbano (6.6K IG)",
+      "ig": "@azoth.kill",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Juanki",
+      "level": "Underground",
+      "sub": "Urbano (6.0K IG)",
+      "ig": "@bbjuanki",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Raverunner CL",
+      "level": "Underground",
+      "sub": "Urbano / Alt (5.6K IG)",
+      "ig": "@raverunner.cl",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Ousi",
+      "level": "Underground",
+      "sub": "Japo Estudio (4.5K IG)",
+      "ig": "@ocg.prj",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Kid Satoshi",
+      "level": "Underground",
+      "sub": "Trap Emergente (4.3K IG)",
+      "ig": "@kid.satoshi",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Nacho Quiroz",
+      "level": "Underground",
+      "sub": "Corridos CL (4.3K IG)",
+      "ig": "@nachoquiroz777z",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Dirtybwoi",
+      "level": "Underground",
+      "sub": "Calle / Rap (3.9K IG)",
+      "ig": "@dirtybwoi_1",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Pandv 47",
+      "level": "Underground",
+      "sub": "MagnateGang (3.2K IG)",
+      "ig": "@pandv_47",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Ak23",
+      "level": "Underground",
+      "sub": "Los Bandios (3.0K IG)",
+      "ig": "@ak_el_23_official",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Soleste",
+      "level": "Underground",
+      "sub": "Single Paranoia (2.9K IG)",
+      "ig": "@solxste",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "GLK Valentino",
+      "level": "Underground",
+      "sub": "Emergente (2.9K IG)",
+      "ig": "@glkvalentino",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Ygnerd47",
+      "level": "Underground",
+      "sub": "YFG47Mobb (2.7K IG)",
+      "ig": "@ygnerd47",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Blizzy",
+      "level": "Underground",
+      "sub": "Emergente (2.5K IG)",
+      "ig": "@ilblizzy",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "LSC (BabyRich)",
+      "level": "Underground",
+      "sub": "Emergente (2.5K IG)",
+      "ig": "@babyrichlsc",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Yeska",
+      "level": "Underground",
+      "sub": "Emergente (2.4K IG)",
+      "ig": "@yeskandela",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Franco TMS",
+      "level": "Underground",
+      "sub": "RomÃ¡ntico / Calle (2.4K IG)",
+      "ig": "@francotmsreal",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Kolin",
+      "level": "Underground",
+      "sub": "Artista / Prod HighFrequency (2.3K IG)",
+      "ig": "@icykolin",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Estasi Assoluto",
+      "level": "Underground",
+      "sub": "MaipÃº / Prod (2.1K IG)",
+      "ig": "@estasi.assoluto",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "YvngVlaz",
+      "level": "Underground",
+      "sub": "Emergente (1.5K IG)",
+      "ig": "@vlaz999",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Young B",
+      "level": "Underground",
+      "sub": "Emergente (1.3K IG)",
+      "ig": "@youngb_official",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Xeri",
+      "level": "Underground",
+      "sub": "Single Atractivo (1.3K IG)",
+      "ig": "@ianxeri",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Sidler",
+      "level": "Underground",
+      "sub": "Cantante / Prod (1.2K IG)",
+      "ig": "@sidler.cl",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "El Y Oficial",
+      "level": "Underground",
+      "sub": "Catemu (878 IG)",
+      "ig": "@el_y_oficial",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Angelito KP",
+      "level": "Underground",
+      "sub": "Emergente (698 IG)",
+      "ig": "@angelito.kp",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Kediel",
+      "level": "Underground",
+      "sub": "Emergente (605 IG)",
+      "ig": "@k.e.d.i.e.l",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "Mateo On The Beatz",
+      "level": "Consolidado",
+      "sub": "Productor (147K IG)",
+      "ig": "@mateoonthebeatz",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Abraham Wayne",
+      "level": "En Crecimiento",
+      "sub": "Productor / Mix (78.6K IG)",
+      "ig": "@abrahamwayne_",
+      "source": "Trap2Day / ElGenero7 / ElGeneroChile"
+    },
+    {
+      "name": "DJ Nemj",
+      "level": "En Crecimiento",
+      "sub": "Guaracha / DJ Urbano (53K IG)",
+      "ig": "@djnemj",
+      "source": "Escena Guaracha CL",
+      "id": "guaracha-djnemj",
+      "tier": "Guaracha / DJ CL",
+      "genre": "Guaracha / Aleteo CL",
+      "city": "Chile",
+      "status": "Prioritario",
+      "notes": "Hit KONEJOS (A saltar como conejos) ft. Diego Pablo."
+    },
+    {
+      "name": "DJ Nicole Medina",
+      "level": "En Crecimiento",
+      "sub": "DJ Santiago (52.3K IG)",
+      "ig": "@djnicolemedina",
+      "source": "LaJunta Plus"
+    },
+    {
+      "name": "Reelian",
+      "level": "En Crecimiento",
+      "sub": "Productor Cris MJ (46.2K IG)",
+      "ig": "@reelian_",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Kreamly",
+      "level": "En Crecimiento",
+      "sub": "Productor Urbano (37.5K IG)",
+      "ig": "@kreamly",
+      "source": "Trap2Day / LaJunta Plus"
+    },
+    {
+      "name": "Yannc",
+      "level": "En Crecimiento",
+      "sub": "Productor FullHarmony (34.1K IG)",
+      "ig": "@yanncfullharmony",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Young Weapon",
+      "level": "Underground",
+      "sub": "Productor Gold (18.2K IG)",
+      "ig": "@youngweapon",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Noiss",
+      "level": "Underground",
+      "sub": "Productor Rimas (12.2K IG)",
+      "ig": "@noissisondtrack",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Maller",
+      "level": "Underground",
+      "sub": "Productor CL (8.3K IG)",
+      "ig": "@malleeeeerrrrr",
+      "source": "Trap2Day / LaJunta Plus"
+    },
+    {
+      "name": "Brillo",
+      "level": "Underground",
+      "sub": "Productor CL (5.1K IG)",
+      "ig": "@briilloooo",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "Bastian (bstk.prod)",
+      "level": "Underground",
+      "sub": "Beatmaker (1.8K IG)",
+      "ig": "@bstk.prod",
+      "source": "Trap2Day"
+    },
+    {
+      "name": "65enterprise",
+      "level": "En Crecimiento",
+      "sub": "Sello Jere Klein (10.6K IG)",
+      "ig": "@65enterprise",
+      "source": "ElGeneroChile"
+    },
+    {
+      "name": "Big Blopa Films",
+      "level": "En Crecimiento",
+      "sub": "Director Videos (27.3K IG)",
+      "ig": "@bigblopafilms",
+      "source": "ElGenero7"
+    },
+    {
+      "name": "El Quiroz CL",
+      "level": "En Crecimiento",
+      "sub": "Medio / Reacciones (15.2K IG)",
+      "ig": "@elquirozcl",
+      "source": "Trap2Day / ElGenero7"
+    },
+    {
+      "name": "Eluneeeeeey",
+      "level": "Underground",
+      "sub": "Trap / Las Trenches (22.3K IG)",
+      "ig": "@eluneeeeeey",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Johandela17",
+      "level": "Underground",
+      "sub": "Trap / Single TAHOE (5.0K IG)",
+      "ig": "@johandela17_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Cexuardo",
+      "level": "Underground",
+      "sub": "Productor / CEO Las Trenches (3.3K IG)",
+      "ig": "@cexuardo",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Younggstar (Valentino Milano)",
+      "level": "Underground",
+      "sub": "Trap / Atlantis (3.2K IG)",
+      "ig": "@valentinoomilano",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Thats Dir3ct",
+      "level": "Underground",
+      "sub": "Productor / DRON 8 (2.7K IG)",
+      "ig": "@thats_dir3ct",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Kmalestar",
+      "level": "Underground",
+      "sub": "Artista / DJ Rompediskotekas (2.4K IG)",
+      "ig": "@kmalestar",
+      "source": "Circuito Underground CL",
+      "tier": "Mujeres Urbano CL",
+      "notes": "Artista urbana femenina chilena. Estreno reciente: Zulema (Videoclip Oficial)."
+    },
+    {
+      "name": "Sirsirio893",
+      "level": "Underground",
+      "sub": "Los ForÃ¡neos 893 (1.5K IG)",
+      "ig": "@sirsirio893",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Young Hundred",
+      "level": "Underground",
+      "sub": "Trap / 2099VOL2 (1.5K IG)",
+      "ig": "@younghundred_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Babbysidd",
+      "level": "Underground",
+      "sub": "Productor / MÃºsico (1.4K IG)",
+      "ig": "@babbysidd",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Gato Flacko",
+      "level": "Underground",
+      "sub": "Director Creativo / Tripz Lab (1.4K IG)",
+      "ig": "@gatoflacko",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Prodbybnmp",
+      "level": "Underground",
+      "sub": "Productor / Maison Nina (1.3K IG)",
+      "ig": "@prodbybnmp",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Uglykid808",
+      "level": "Underground",
+      "sub": "Productor / Beatmaker (1.0K IG)",
+      "ig": "@uglykid808",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "EME Gonzalezz",
+      "level": "Underground",
+      "sub": "Artista / EME Records (849 IG)",
+      "ig": "@eme.gonzalezz713",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "CEO Bendito",
+      "level": "Underground",
+      "sub": "Streetwear Chileno (843 IG)",
+      "ig": "@ceo.bendito",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Luxury 4L",
+      "level": "Underground",
+      "sub": "Urbano Underground (832 IG)",
+      "ig": "@luxury.pr.4l",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Kid Crai (Wavyboy)",
+      "level": "Underground",
+      "sub": "Wavy Trap / CEO Hoodboys (817 IG)",
+      "ig": "@francissminajj",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "El Italy 777",
+      "level": "Underground",
+      "sub": "Artista / Lancaster Records (814 IG)",
+      "ig": "@elitalyofficcial777",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "3.2dvid Lyrics",
+      "level": "Underground",
+      "sub": "PÃ¡gina Lyrics Underground CL (752 IG)",
+      "ig": "@3.2dxvid.lyrics",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "MOB (Trropiccs)",
+      "level": "Underground",
+      "sub": "Sound Engineer / Prod (739 IG)",
+      "ig": "@trropiccs",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Nacho Floyd",
+      "level": "Underground",
+      "sub": "Urbano Emergente (675 IG)",
+      "ig": "@nacho_.floyd",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Benji Nappa",
+      "level": "Underground",
+      "sub": "Artista Underground (674 IG)",
+      "ig": "@benji_nappa._",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Rondoodasossaaa",
+      "level": "Underground",
+      "sub": "Trap / YoungHustlers (671 IG)",
+      "ig": "@lock.17.0",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Young Uve",
+      "level": "Underground",
+      "sub": "Artista / Prod MaipÃº (605 IG)",
+      "ig": "@young.uve",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Ouutyy",
+      "level": "Underground",
+      "sub": "Artista Underground (599 IG)",
+      "ig": "@ouutyy_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Samu (1samvvv)",
+      "level": "Underground",
+      "sub": "Productor Musical (521 IG)",
+      "ig": "@1samvvv",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "SaintKode",
+      "level": "Underground",
+      "sub": "Artista / Beatmaker (518 IG)",
+      "ig": "@flvcko.ws",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Matyy200 (La Victoria)",
+      "level": "Underground",
+      "sub": "Street Trap / Los Twohunna (494 IG)",
+      "ig": "@matyy200sosalv",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Young Flvme",
+      "level": "Underground",
+      "sub": "Trap Underground (492 IG)",
+      "ig": "@theyoungflame.mg",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "MaTÃ¼",
+      "level": "Underground",
+      "sub": "Urbano CL / Spotify (467 IG)",
+      "ig": "@matuelmati",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Lucio Gabana",
+      "level": "Underground",
+      "sub": "Urbano Pudahuel Norte (436 IG)",
+      "ig": "@luciogabana",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Bigmysco",
+      "level": "Underground",
+      "sub": "Street Trap / Ghetto Dream (427 IG)",
+      "ig": "@bigmysco",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Dizzy Wz",
+      "level": "Underground",
+      "sub": "Proyecto Musical Underground (412 IG)",
+      "ig": "@dizzy_wz_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "El Altamirano",
+      "level": "Underground",
+      "sub": "Artista Underground (408 IG)",
+      "ig": "@elaltamirano_official",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "RÃ¸dyy",
+      "level": "Underground",
+      "sub": "Trap / Swag Freestyle (383 IG)",
+      "ig": "@rodyonthetrack",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "LBM (Fran Escobedo)",
+      "level": "Underground",
+      "sub": "Urbano / Alta Clase (366 IG)",
+      "ig": "@franescobedoo",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Belfort SSJ",
+      "level": "Underground",
+      "sub": "Trap / Diablos de Balma (365 IG)",
+      "ig": "@sayayinbelfort",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Zantino 17",
+      "level": "Underground",
+      "sub": "Artista Underground (363 IG)",
+      "ig": "@zantino_17",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "iL SRT",
+      "level": "Underground",
+      "sub": "Artista Underground (360 IG)",
+      "ig": "@beikosrt",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Benja Monklear",
+      "level": "Underground",
+      "sub": "Artista / Contando El Money (350 IG)",
+      "ig": "@benja.monklear",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Fetty (Prod)",
+      "level": "Underground",
+      "sub": "Productor / Beatmaker CL (345 IG)",
+      "ig": "@prod.fettyng",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Dharma",
+      "level": "Underground",
+      "sub": "MÃºsico Underground (336 IG)",
+      "ig": "@dhaarmaa_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Ale Ka Esei",
+      "level": "Underground",
+      "sub": "Artista Underground (332 IG)",
+      "ig": "@aleksi_0327",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "L Montana",
+      "level": "Underground",
+      "sub": "Trap / Maison Nina (309 IG)",
+      "ig": "@elemontana_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "The JKM Favorito",
+      "level": "Underground",
+      "sub": "Trap Underground (289 IG)",
+      "ig": "@thu_ykz_favorito",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "El DueÃ±o del Kii",
+      "level": "Underground",
+      "sub": "Trap / LFNM (287 IG)",
+      "ig": "@elduenodelkii",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Jkeef (La Caro City)",
+      "level": "Underground",
+      "sub": "Street Trap / La Caro (237 IG)",
+      "ig": "@_.jkeef",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Martinesse",
+      "level": "Underground",
+      "sub": "Urbano / Doble S (236 IG)",
+      "ig": "@martinesse_",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Shiko Omar",
+      "level": "Underground",
+      "sub": "Artista Underground (234 IG)",
+      "ig": "@shiko_omar.777",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "Maison Nina",
+      "level": "Underground",
+      "sub": "Sello Underground CL (199 IG)",
+      "ig": "@nina.la.maison",
+      "source": "Circuito Underground CL"
+    },
+    {
+      "name": "TrapCity CL",
+      "level": "Underground",
+      "sub": "Eventos / Escena Underground",
+      "ig": "@trapcitycl",
+      "source": "Circuito Underground CL"
+    }
+  ],
+  "releases": [
+    {
+      "date": "2026-12-25",
+      "artist": "3PunkDogg ft. FLEX'D",
+      "title": "Al Sur (Single + Video)",
+      "format": "Post 4:5 Estreno",
+      "metrics": "Detectado en ElGeneroChile",
+      "status": "Por publicar"
+    },
+    {
+      "date": "2026-12-25",
+      "artist": "Jere Klein vs Catti",
+      "title": "Final Ãlbum del AÃ±o 2026 (JEREMIAS vs La J)",
+      "format": "Carrusel 5 LÃ¡minas",
+      "metrics": "Detectado en Trap2Day",
+      "status": "Por publicar"
+    },
+    {
+      "date": "2026-12-24",
+      "artist": "Cris MJ, Pailita, Young Cister",
+      "title": "4to Aniversario LlÃ¡mame BebÃ©",
+      "format": "Post 4:5 EfemÃ©ride",
+      "metrics": "Detectado en ElGenero7",
+      "status": "Por publicar"
+    },
+    {
+      "date": "2026-12-23",
+      "artist": "Negro Sepu",
+      "title": "Te LlevarÃ© a las Estrellas",
+      "format": "Post 4:5 Emergente",
+      "metrics": "Detectado en ElGeneroChile",
+      "status": "Por publicar"
+    }
+  ]
+}
