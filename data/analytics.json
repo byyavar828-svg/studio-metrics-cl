@@ -1,6 +1,6 @@
 {
   "analytics": {
-    "actualizado": "2026-12-27T20:30:00-03:00",
+    "actualizado": "2026-12-27T22:15:00-03:00",
     "metricas_snapshot": {
       "publicaciones_feed": 33,
       "seguidores_total": 77,
@@ -22,11 +22,14 @@
       "suscriptores": 27,
       "episodio_1_url": "https://youtu.be/0q_u3J6BHZc",
       "episodio_1_titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 🔥 | EL PASAJE CL (Ep. 1)",
+      "episodio_2_url": "https://youtu.be/3duATwFfqHQ",
+      "episodio_3_url": "https://youtu.be/WM40EQ7OvaE",
       "episodios_listos_para_subir": [
-        "Ep. #02 — TOP 6 GUARACHA CHILENA & DJS EN VIVO 2026 (44.7 MB Full HD)",
-        "Ep. #03 — TOP 10 EMERGENTES & CALLE CHILENA 2026 VOL. 2 (95.6 MB Full HD)"
+        "Ep. #01 PUBLICADO: https://youtu.be/0q_u3J6BHZc",
+        "Ep. #02 PUBLICADO (Guaracha CL): https://youtu.be/3duATwFfqHQ",
+        "Ep. #03 PUBLICADO (Emergentes Vol. 2): https://youtu.be/WM40EQ7OvaE"
       ],
-      "shorts_empaquetados": 33
+      "shorts_empaquetados": 24
     },
     "rendimiento_por_formato": [
       {
@@ -345,7 +348,13 @@
         "id": "rave-v2-djs-guaracha",
         "formato": "Reels 1-por-1 Estilo El Pasaje Rave v2 (DJs Guaracha hombres y mujeres con sus sets)",
         "titulo": "Tanda DJs Guaracha CL 1-por-1 (Sets en vivo)",
-        "nota": "Evolución visual 100% firma EL PASAJE CL (sin nombres de terceros)."
+        "nota": "Evolución visual 100% firma EL PASAJE CL (sin nombres de terceros). Sumar a @joseto__dj."
+      },
+      {
+        "id": "versus-mezclas-raras-pt1",
+        "formato": "Reel / YouTube Short — '[Carátula Tema A] VS [?]' → 'Atentos al cambio 👀' → Revelación Tema B",
+        "titulo": "Tal Tema VS Tal Tema · Mezclas & Versus de la Escena CL (Pt. 1)",
+        "nota": "Inspirado en @joseto__dj ('Mezclas raras que funcionan · ¿Pega o no pega?'). Dos versiones: (1) Mashup/transición DJ clásico vs underground/guaracha CL, (2) Versus directo de 2 temazos chilenos para explotar comentarios."
       }
     ],
     "expansion_youtube_largo": {
@@ -384,6 +393,6 @@
     "radar_artistas_vivo": 212,
     "yt_episodios_mp4": 3,
     "yt_shorts_listos": 33,
-    "server_time": "27-12-2026, 21:13:48"
+    "server_time": "27-12-2026, 22:14:34"
   }
 }
