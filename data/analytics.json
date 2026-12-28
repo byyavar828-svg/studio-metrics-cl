@@ -1,0 +1,389 @@
+{
+  "analytics": {
+    "actualizado": "2026-12-27T20:30:00-03:00",
+    "metricas_snapshot": {
+      "publicaciones_feed": 33,
+      "seguidores_total": 77,
+      "seguidores_nuevos_hoy": 67,
+      "seguidos": 182,
+      "cuentas_en_radar": 212,
+      "interacciones_totales_cuenta": 189,
+      "interacciones_no_seguidores_pct": 72,
+      "interacciones_reels_pct": 87.3,
+      "interacciones_publicaciones_pct": 12.7,
+      "cuentas_que_interactuaron": 108,
+      "vistas_solo_top5": 10393,
+      "estado_ig": "3/3 Checks Verdes (Recomendaciones OK) · Pausa DM hasta mañana PM"
+    },
+    "youtube_snapshot": {
+      "canal": "EL PASAJE CL",
+      "handle": "@elpasajecl",
+      "url": "https://www.youtube.com/@elpasajecl",
+      "suscriptores": 27,
+      "episodio_1_url": "https://youtu.be/0q_u3J6BHZc",
+      "episodio_1_titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 🔥 | EL PASAJE CL (Ep. 1)",
+      "episodios_listos_para_subir": [
+        "Ep. #02 — TOP 6 GUARACHA CHILENA & DJS EN VIVO 2026 (44.7 MB Full HD)",
+        "Ep. #03 — TOP 10 EMERGENTES & CALLE CHILENA 2026 VOL. 2 (95.6 MB Full HD)"
+      ],
+      "shorts_empaquetados": 33
+    },
+    "rendimiento_por_formato": [
+      {
+        "formato": "Reels Guaracha & DJs CL",
+        "vistas_promedio": 3599,
+        "nivel": "GANADOR",
+        "color": "#00f5d4"
+      },
+      {
+        "formato": "Lista Abierta Emergentes (Reel)",
+        "vistas_promedio": 3102,
+        "nivel": "GANADOR",
+        "color": "#22c55e"
+      },
+      {
+        "formato": "Mapa 3D Escena Musical (50s)",
+        "vistas_promedio": 1786,
+        "nivel": "VIRAL RÁPIDO",
+        "color": "#38bdf8"
+      },
+      {
+        "formato": "Posts / Carruseles 4:5 Escena",
+        "vistas_promedio": 953,
+        "nivel": "93% NO SEG.",
+        "color": "#f59e0b"
+      },
+      {
+        "formato": "Video Lyrics Emergentes CL",
+        "vistas_promedio": 346,
+        "nivel": "BASE SÓLIDA",
+        "color": "#a855f7"
+      },
+      {
+        "formato": "Lyrics Mega-Estrellas Solos",
+        "vistas_promedio": 12,
+        "nivel": "EVITAR",
+        "color": "#ef4444"
+      }
+    ],
+    "rendimiento_por_pilar": [
+      {
+        "pilar": "Guaracha & DJs (Hombres y Mujeres)",
+        "score": 96,
+        "nota": "Mayor alcance + reposts en cabina"
+      },
+      {
+        "pilar": "Emergentes & Underground CL",
+        "score": 94,
+        "nota": "#1 en interacciones, comentarios y DMs orgánicos"
+      },
+      {
+        "pilar": "Formatos 3D / Visuales Innovadores",
+        "score": 90,
+        "nota": "1,786 vistas en menos de 1 hora"
+      },
+      {
+        "pilar": "Mujeres en la Música Chilena",
+        "score": 85,
+        "nota": "95.1% no seguidores + 24 visitas al perfil"
+      },
+      {
+        "pilar": "Audiovisuales & Productores CL",
+        "score": 82,
+        "nota": "Alto reposteo gremial + red de contactos"
+      }
+    ],
+    "artistas_y_escena_que_siguieron_hoy": [
+      "@norambuenamusic",
+      "@dj.jemj",
+      "@bartolo_brr",
+      "@cexuardo",
+      "@shotbygs07",
+      "@kristtelo",
+      "@dj.jonax",
+      "@jppreciadoofficial",
+      "@moevzy.oficial",
+      "@baby.unick",
+      "@alofuentesss",
+      "@tayl0rkid",
+      "@7siciliano77",
+      "@dearbeba",
+      "@3.2benji.black__",
+      "@maiky_mf",
+      "@eneerre__"
+    ],
+    "top_5_contenido": [
+      {
+        "puesto": 1,
+        "tipo": "Reel",
+        "codigo": "Dhbja9ZpY_A",
+        "titulo": "Circuito de Guaracha & DJs en Chile",
+        "vistas": 3599,
+        "espectadores": 2865,
+        "interacciones": 77,
+        "likes": 58,
+        "guardados": 8,
+        "compartidos": 4,
+        "reposts": 7,
+        "seguidores_ganados": 6,
+        "no_seguidores_pct": 60.6
+      },
+      {
+        "puesto": 2,
+        "tipo": "Reel",
+        "codigo": "DhdrDjKh3zM",
+        "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)",
+        "vistas": 3102,
+        "espectadores": 2216,
+        "interacciones": 88,
+        "likes": 44,
+        "comentarios": 11,
+        "guardados": 4,
+        "compartidos": 11,
+        "seguidores_ganados": 7,
+        "no_seguidores_pct": 43
+      },
+      {
+        "puesto": 3,
+        "tipo": "Reel 3D",
+        "codigo": "DhduRgysBmD",
+        "titulo": "El Mapa 3D de la Escena Musical Chilena 2026 (50s Three.js)",
+        "vistas": 1786,
+        "espectadores": 1343,
+        "interacciones": 19,
+        "likes": 13,
+        "comentarios": 3,
+        "reposts": 3,
+        "seguidores_ganados": 3,
+        "no_seguidores_pct": 40.8
+      },
+      {
+        "puesto": 4,
+        "tipo": "Post 4:5",
+        "codigo": "DhdgGX4s-mg",
+        "titulo": "Mujeres que rompen en la escena urbana chilena",
+        "vistas": 1071,
+        "espectadores": 460,
+        "interacciones": 34,
+        "visitas_perfil": 24,
+        "seguidores_ganados": 2,
+        "no_seguidores_pct": 95.1
+      },
+      {
+        "puesto": 5,
+        "tipo": "Carrusel 4:5",
+        "codigo": "DhdZbhHFmjf",
+        "titulo": "4 Temas de Guaracha Chilena",
+        "vistas": 835,
+        "espectadores": 352,
+        "interacciones": 13,
+        "visitas_perfil": 7,
+        "seguidores_ganados": 4,
+        "no_seguidores_pct": 91.3
+      }
+    ],
+    "reglas_validadas_por_datos": [
+      "Los 3 formatos ganadores absolutos: (1) Guaracha & DJs CL (3,599 vistas), (2) Lista Abierta de Emergentes & Underground (3,102 vistas, #1 en interacciones con 88 y 11 compartidos), (3) Mapa 3D Escena Musical 50s (1,786 vistas en <1 hora).",
+      "72% de todas las interacciones vienen de NO SEGUIDORES y 87.3% de los Reels: la cuenta ya rompe hacia audiencia fría orgánica.",
+      "Los Posts/Carruseles 4:5 con listas de escena + etiquetas nativas llegan a 91%-95% de NO SEGUIDORES (1,071 y 835 vistas) y convierten directo a visitas al perfil.",
+      "Los Video Lyrics de artistas emergentes/underground promedian 320-380 vistas rápidas porque los artistas sí interactúan y reposteán.",
+      "EVITAR: Video Lyrics solitarios de mega-estrellas intocables (5-12 vistas) y DMs automatizados rápidos desde cuenta nueva.",
+      "REGLA DE ORO DM: Nunca escribir @elpasaje.cl con '.cl' suelto en mensajes directos (Instagram genera vista previa de una cafetería de Viña del Mar)."
+    ]
+  },
+  "banco": {
+    "marca": "@elpasaje.cl",
+    "enfoque": "100% Música Chilena (Artistas, Underground, Mujeres CL, Guaracha/DJs, Productores y Directores Audiovisuales)",
+    "actualizado": "2026-12-27",
+    "hooks_musica_cl": [
+      {
+        "id": 1,
+        "base": "Nadie está hablando de esto",
+        "adaptado": "Nadie está hablando de los directores audiovisuales que están haciendo que los videos chilenos se vean de película."
+      },
+      {
+        "id": 2,
+        "base": "Ojalá me lo hubieran dicho",
+        "adaptado": "Ojalá me hubieran dicho antes que estos 5 productores chilenos hicieron casi todos tus temas favoritos."
+      },
+      {
+        "id": 3,
+        "base": "Déjame ahorrarte tiempo",
+        "adaptado": "Déjame ahorrarte horas buscando música nueva: estos 5 estrenos chilenos de 2026 van directo a tu playlist."
+      },
+      {
+        "id": 4,
+        "base": "La verdad, aunque duela",
+        "adaptado": "Te voy a decir la verdad aunque duela: sin un buen director audiovisual y un buen beatmaker, tu tema se queda en 200 vistas."
+      },
+      {
+        "id": 5,
+        "base": "Agárrate de mi mano",
+        "adaptado": "Agárrate para lo que viene en la guaracha chilena este 2027: estos 4 DJs ya se tomaron las discos."
+      },
+      {
+        "id": 6,
+        "base": "Igual y no estás de acuerdo",
+        "adaptado": "Igual no estás de acuerdo conmigo, pero el underground chileno hoy está sonando más fresco que el Top 50."
+      },
+      {
+        "id": 7,
+        "base": "Me acabo de dar cuenta",
+        "adaptado": "Me acabo de dar cuenta de un detalle en los últimos 3 videoclips virales de Chile que casi nadie vio."
+      },
+      {
+        "id": 8,
+        "base": "De X a X en tanto tiempo",
+        "adaptado": "Cómo el sonido urbano y la guaracha chilena pasaron de sonar en pasajes a dominar rankings enteros en menos de un año."
+      },
+      {
+        "id": 9,
+        "base": "Esto no te va a gustar",
+        "adaptado": "Esto no te va a gustar si eres artista emergente, pero el 80% se cae en el mismo error al lanzar su videoclip."
+      },
+      {
+        "id": 10,
+        "base": "¿Te has dado cuenta de que...?",
+        "adaptado": "¿Te has dado cuenta de que las mujeres en Chile están sacando los conceptos visuales más duros de 2026?"
+      }
+    ],
+    "reels_virales_listos": [
+      {
+        "id": "reel_iq_escena_flashcards",
+        "formato": "IQ Escena / Flashcards Pause-Bait (Ref Video 3)",
+        "titulo": "IQ Urbano Chileno: ¿Sabes quién está detrás de cada hit?",
+        "hook": "Vamos a ver si realmente sabes de música chilena: 10 nombres detrás de los hits.",
+        "mecanismo": "10 tarjetas densas estilo pizarra blanco/negro a 1.5s c/u (Artista/Productor/Audiovisual + Hit + Clave) para disparar pausas y guardados.",
+        "cta": "Guárdalo si conocías menos de 7 y comenta cuántos acertaste."
+      },
+      {
+        "id": "reel_iceberg_detras_de_camara",
+        "formato": "Iceberg / 5 Niveles (Ref Video 2)",
+        "titulo": "El Iceberg de los Productores y Audiovisuales en Chile",
+        "hook": "5 niveles de gente detrás de cámara que hacen posible el urbano chileno — del Nivel 1 al Nivel Dios.",
+        "mecanismo": "Barra superior de 5 niveles + cortes de videoclips reales + alternancia oscuro/blanco.",
+        "cta": "Comenta EQUIPO y te etiquetamos en la Parte 2 de productores y directores."
+      },
+      {
+        "id": "reel_lista_abierta_10_temas",
+        "formato": "Lista Abierta 1-10 (Ref Video 1)",
+        "titulo": "10 temas chilenos de 2026 que no pueden faltar en tu playlist",
+        "hook": "Estos son 10 temas chilenos de 2026 que siempre prenden.",
+        "mecanismo": "Lista fija numerada 1-10 a la izquierda llenándose al ritmo de snippets de 2.5s de cada canción.",
+        "cta": "Comenta PLAYLIST y te mandamos la lista completa."
+      },
+      {
+        "id": "reel_faceless_timeline_hit",
+        "formato": "Faceless Motion Graphics / Timeline DAW (Ref Video 4)",
+        "titulo": "Anatomía de un hit chileno: Beat + Voz + Dirección Visual",
+        "hook": "Así se arma un lanzamiento chileno que pasa de 0 a viral en 24 horas.",
+        "mecanismo": "Estética de timeline real (beat.wav, voz.mp3, color_grade.mp4) + cajas tipo Figma + drops reales.",
+        "cta": "Mándaselo a tu productor o director audiovisual de confianza."
+      }
+    ],
+    "tandas_posts_4_5": [
+      {
+        "tanda": "Tanda A — 3 Carátulas de Singles (4:5)",
+        "items": [
+          "CARÁTULA · @akribb — partedemipartedeti (2026)",
+          "CARÁTULA · @soulfia — SUPERESTRELLA (2026)",
+          "CARÁTULA · @loyaltty.cl — GUARACHEETAH"
+        ]
+      },
+      {
+        "tanda": "Tanda B — 3 Fichas / Carruseles de Escena & Behind The Scenes (4:5)",
+        "items": [
+          "CARRUSEL · Los Productores que están definiendo el sonido CL 2026 (@_taiko, @magicenelbeat, @cexuardo, @tripper.als, @symphony.als)",
+          "CARRUSEL · Directores Audiovisuales que subieron el nivel del videoclip en Chile (@ignaciocruzenefilms, @enefilms, @by.yavar, @pepegarrido, @shotbygs07, @g27percy)",
+          "CARRUSEL · 5 DJs de Guaracha que mandan en las discos de Chile (@djnemj, @djdiegopablo, @djtrake_, @norambuenamusic, @dj.jonax)"
+        ]
+      }
+    ],
+    "tareas_hoy_prioridad": [
+      {
+        "id": "dm-maiky-top3",
+        "prioridad": "ALTA (Pedido directo por DM)",
+        "artista": "Maiky MF (@maiky_mf)",
+        "formato": "Reel Viral dedicado (Top 3 Canciones de Maiky MF con pedacitos reales + voz IA + etiqueta nativa)",
+        "estado": "pendiente_hoy",
+        "nota": "Maiky MF escribió al DM tras ver nuestro Reel 3 Underground Subiendo Sin Freno pidiendo un Top 3 solo de sus canciones."
+      },
+      {
+        "id": "radar-llegamos-los-menores",
+        "prioridad": "ALTA",
+        "artista": "Benjita Franklin (@franklin_benjita36) ft. @alofuentesss, @eneerre__, @3.2benji.black__ · Prod @gioprod · Dir @o.q.m.o",
+        "formato": "Carátula 4:5 + Video Lyric de LLEGAMOS LOS MENORES (2026 · 87K vistas)",
+        "estado": "pendiente_hoy"
+      }
+    ],
+    "tareas_manana_prioridad": [
+      {
+        "id": "top3-benjiblack",
+        "formato": "Reel / Post 4:5",
+        "titulo": "Top 3 Canciones de Benji Black (@3.2benji.black__)",
+        "nota": "Con pedacitos reales + etiqueta nativa"
+      },
+      {
+        "id": "3-artistas-rompiendo",
+        "formato": "Reel / Post 4:5",
+        "titulo": "3 Artistas Emergentes que la Están Rompiendo en Chile",
+        "nota": "Rotación fresca sin repetir temas de hoy"
+      },
+      {
+        "id": "3-videoclips-mas-visitas",
+        "formato": "Reel / Post 4:5",
+        "titulo": "3 Videoclips Chilenos con Más Visitas",
+        "nota": "Destacando tanto a los artistas como a los directores audiovisuales"
+      },
+      {
+        "id": "reel-3d-parte2",
+        "formato": "Reel 3D Three.js (50s) — Formato Ganador (#3 con 1,786 vistas en <1h)",
+        "titulo": "El Mapa 3D de la Escena Musical Chilena — Parte 2 (caras y canciones 100% nuevas)",
+        "nota": "Incluye nuevos emergentes, mujeres, DJs guaracha (hombres y mujeres), productores y audiovisuales (@raki_omega, @3.2benji.black__, @riki_lah, @g27hashim, etc.)"
+      },
+      {
+        "id": "rave-v2-djs-guaracha",
+        "formato": "Reels 1-por-1 Estilo El Pasaje Rave v2 (DJs Guaracha hombres y mujeres con sus sets)",
+        "titulo": "Tanda DJs Guaracha CL 1-por-1 (Sets en vivo)",
+        "nota": "Evolución visual 100% firma EL PASAJE CL (sin nombres de terceros)."
+      }
+    ],
+    "expansion_youtube_largo": {
+      "idea": "Canal YouTube EL PASAJE CL — Videos Largos 16:9 (4 a 8 min): Top 10 / Top 15 Canciones Urbanas, Underground, Mujeres y Guaracha de Chile",
+      "sinergia": "Cada video largo de YouTube se recorta en 3 a 5 Reels/Shorts verticales para Instagram y TikTok (1 producción alimenta 3 plataformas).",
+      "primeros_episodios": [
+        "TOP 15 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 (Que nadie puede saltarse)",
+        "TOP 10 SETS & TEMAS DE GUARACHA CHILENA QUE REVIENTAN LAS DISCOS",
+        "TOP 10 VIDEOCLIPS CHILENOS MEJOR DIRIGIDOS DEL AÑO (Especial Audiovisuales CL)"
+      ]
+    },
+    "pedidos_caja_historias_manana": [
+      {
+        "de": "@younghundred_",
+        "pedido": "Video Lyric de @younghundred_"
+      },
+      {
+        "de": "@elpalabreomaflaite",
+        "pedido": "Video Lyric de @elpalabreomaflaite"
+      },
+      {
+        "de": "@achobeimusic",
+        "pedido": "Video Lyric de @achobeimusic × @dlionfreshh"
+      },
+      {
+        "de": "@legendaryrichh",
+        "pedido": "Video Lyric de @legendaryrichh"
+      },
+      {
+        "de": "@21newmozs",
+        "pedido": "Top 3 / Video Lyric de Benji Black (@3.2benji.black__)"
+      }
+    ]
+  },
+  "liveCounts": {
+    "radar_artistas_vivo": 212,
+    "yt_episodios_mp4": 3,
+    "yt_shorts_listos": 33,
+    "server_time": "27-12-2026, 21:13:48"
+  }
+}
