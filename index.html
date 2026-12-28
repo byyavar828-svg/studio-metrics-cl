@@ -922,14 +922,16 @@
             </div>`;
 
           // Ideas & Hooks Bank
-          const hooks = (banco.hooks_virales_escena_cl || []).slice(0, 8);
-          document.getElementById('an-ideas-list').innerHTML = hooks
-            .map((h) => `<li>${typeof h === 'string' ? h : (h.hook || h.titulo || JSON.stringify(h))}</li>`).join('');
+          const hooks = (banco.hooks_musica_cl || banco.hooks_virales_escena_cl || []).slice(0, 8);
+          const ideasExtra = (banco.tareas_manana_prioridad || []).map((t) => '🔥 ' + t.titulo);
+          document.getElementById('an-ideas-list').innerHTML = [...ideasExtra, ...hooks.map((h) => (typeof h === 'string' ? h : (h.adaptado || h.hook || h.titulo)))]
+            .slice(0, 10)
+            .map((txt) => `<li>${txt}</li>`).join('');
 
           // Story-box Requests
           const reqs = banco.pedidos_caja_historias_manana || [];
           document.getElementById('an-requests-list').innerHTML = reqs
-            .map((rq) => `<li><strong>${rq.handle || rq.artista || rq}</strong>${rq.nota ? ' — ' + rq.nota : ''}</li>`).join('') || '<li>@younghundred_, @elpalabreomaflaite, @achobeimusic × @dlionfreshh, @legendaryrichh, @3.2benji.black__</li>';
+            .map((rq) => `<li><strong>${rq.de || rq.handle || rq}</strong>${rq.pedido ? ' — ' + rq.pedido : ''}</li>`).join('') || '<li>@younghundred_, @elpalabreomaflaite, @achobeimusic × @dlionfreshh, @legendaryrichh, @3.2benji.black__</li>';
 
           document.getElementById('an-scene-follows').innerHTML = (analytics.artistas_y_escena_que_siguieron_hoy || [])
             .map((h) => `<span class="pill crecimiento" style="font-family:'JetBrains Mono',monospace;">${h}</span>`).join('');
