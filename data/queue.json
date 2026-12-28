@@ -1,0 +1,105 @@
+{
+  "schedule": [
+    "14:00 CL (Diario)",
+    "20:00 CL (Diario)"
+  ],
+  "gridReadyBatch": [],
+  "tomorrowPlan": [
+    {
+      "slot": "Prioridad #01",
+      "item": "Top 3 Canciones de Benji Black (@3.2benji.black__) — Reel / Post 4:5",
+      "status": "LISTO PARA MAÑANA"
+    },
+    {
+      "slot": "Prioridad #02",
+      "item": "3 Artistas Emergentes que la Están Rompiendo en Chile — Reel / Post 4:5",
+      "status": "LISTO PARA MAÑANA"
+    },
+    {
+      "slot": "Prioridad #03",
+      "item": "3 Videoclips Chilenos con Más Visitas — Reel / Post 4:5",
+      "status": "LISTO PARA MAÑANA"
+    },
+    {
+      "slot": "Prioridad #04",
+      "item": "El Mapa 3D de la Escena Musical Chilena — Parte 2 (caras y canciones 100% nuevas) — Reel 3D Three.js (50s) — Formato Ganador (#3 con 1,786 vistas en <1h)",
+      "status": "LISTO PARA MAÑANA"
+    },
+    {
+      "slot": "Prioridad #05",
+      "item": "Tanda DJs Guaracha CL 1-por-1 (Sets en vivo) — Reels 1-por-1 Estilo El Pasaje Rave v2 (DJs Guaracha hombres y mujeres con sus sets)",
+      "status": "LISTO PARA MAÑANA"
+    }
+  ],
+  "queue": [
+    {
+      "orden": 1,
+      "artista": "Benyamin YKP",
+      "handle": "@benyaminykp",
+      "tipo": "image",
+      "archivo": "exportar/posts-ig/11-compas-benyaminykp.png",
+      "captionFile": ".cache/captions/post-benyaminykp.txt",
+      "estado": "PUBLICADO",
+      "publicadoEn": "2026-12-26T23:54:58.201Z"
+    },
+    {
+      "orden": 2,
+      "artista": "Bayriton",
+      "handle": "Bayriton",
+      "tipo": "image",
+      "archivo": "exportar/posts-ig/12-top-bayriton-dracula.png",
+      "captionFile": ".cache/captions/post-bayriton-dracula.txt",
+      "estado": "PUBLICADO",
+      "publicadoEn": "2026-12-26T23:55:23.302Z"
+    },
+    {
+      "orden": 3,
+      "artista": "Jere Klein",
+      "handle": "@jere.klein",
+      "tipo": "image",
+      "archivo": "exportar/posts-ig/13-top-jere-uhlala.png",
+      "captionFile": ".cache/captions/post-jere-uhlala.txt",
+      "estado": "PUBLICADO",
+      "publicadoEn": "2026-12-26T23:55:50.848Z"
+    },
+    {
+      "orden": 4,
+      "artista": "Bayriton — Drácula (Video Lyric)",
+      "handle": "Bayriton",
+      "tipo": "reel",
+      "archivo": "exportar/lyric-bayriton-dracula.mp4",
+      "captionFile": ".cache/captions/lyric-bayriton-dracula.txt",
+      "estado": "PUBLICADO",
+      "publicadoEn": "2026-12-27T00:09:57.466Z"
+    },
+    {
+      "orden": 5,
+      "artista": "Kidd Voodoo — Confortas Pero Dañas (Video Lyric)",
+      "handle": "@kiddvoodoo",
+      "tipo": "reel",
+      "archivo": "exportar/lyric-kiddvoodoo-confortas.mp4",
+      "captionFile": ".cache/captions/lyric-kiddvoodoo-confortas.txt",
+      "estado": "PUBLICADO",
+      "publicadoEn": "2026-12-27T03:34:04.267Z"
+    },
+    {
+      "orden": 6,
+      "artista": "Benja Valencia ft. Katteyes & SINAKA — LA PLAYA (Video Lyric)",
+      "handle": "@benjavalencia.cl",
+      "tipo": "reel",
+      "archivo": "exportar/lyric-benja-laplaya.mp4",
+      "captionFile": ".cache/captions/lyric-benja-laplaya.txt",
+      "estado": "PUBLICADO",
+      "publicadoEn": "2026-12-27T03:34:57.053Z"
+    },
+    {
+      "orden": 7,
+      "artista": "Jere Klein — UH LA LÁ! (Video Lyric)",
+      "handle": "@jere.klein",
+      "tipo": "reel",
+      "archivo": "exportar/lyric-jere-uhlala.mp4",
+      "captionFile": ".cache/captions/lyric-jere-uhlala.txt",
+      "estado": "PENDIENTE"
+    }
+  ]
+}
