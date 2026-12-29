@@ -1,209 +1,328 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-mode="cloud">
   <head>
     <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EL PASAJE CL — Panel de Control (Escena Urbana Chilena)</title>
+    <title>EL PASAJE STUDIO — Métricas en Vivo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
       rel="stylesheet"
     />
     <style>
       :root {
-        --bg: #0b0b0c;
-        --panel: #141416;
-        --panel-2: #1b1c20;
-        --border: rgba(245, 243, 238, 0.12);
-        --text: #f5f3ee;
-        --muted: #8e8c86;
+        --bg: #09090b;
+        --surface: #131317;
+        --surface-2: #1a1a20;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f4f4f5;
+        --muted: #9ca3af;
         --red: #e63946;
         --green: #22c55e;
-        --sand: #c8b99b;
+        --cyan: #00f5d4;
         --amber: #f59e0b;
+        --pink: #ec4899;
       }
       * { box-sizing: border-box; margin: 0; padding: 0; }
       body {
         background: var(--bg);
         color: var(--text);
-        font-family: 'Inter', system-ui, sans-serif;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
         min-height: 100vh;
-        display: flex;
+        line-height: 1.45;
       }
-      /* YouTube Studio Left Sidebar Column */
-      header {
-        width: 268px;
-        min-width: 268px;
-        height: 100vh;
+
+      /* Sticky Top Header */
+      .topbar {
         position: sticky;
         top: 0;
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        justify-content: flex-start;
-        gap: 18px;
-        padding: 22px 16px;
-        border-right: 1px solid var(--border);
-        background: #0f0f12;
         z-index: 40;
-        overflow-y: auto;
+        background: rgba(9, 9, 11, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      .topbar-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 14px 18px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
       }
       .brand {
         display: flex;
         align-items: center;
         gap: 12px;
+      }
+      .brand img {
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: 2px solid var(--red);
+        object-fit: cover;
+      }
+      .brand-title {
         font-family: 'Space Grotesk', sans-serif;
         font-size: 18px;
         font-weight: 700;
         letter-spacing: -0.02em;
-        padding-bottom: 14px;
-        border-bottom: 1px solid var(--border);
       }
-      .dot { width: 10px; height: 10px; border-radius: 999px; background: var(--red); display: inline-block; }
-      .nav-tabs { display: flex; flex-direction: column; gap: 6px; width: 100%; }
-      .nav-btn {
-        background: transparent;
-        border: 1px solid transparent;
-        color: var(--muted);
-        padding: 11px 14px;
-        border-radius: 8px;
-        cursor: pointer;
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 13px;
-        font-weight: 600;
-        text-align: left;
-        width: 100%;
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        transition: all 0.15s ease;
-      }
-      .nav-btn:hover { background: rgba(255,255,255,0.06); color: var(--text); }
-      .nav-btn.active { background: rgba(230,57,70,0.16); border-color: rgba(230,57,70,0.55); color: #fff; font-weight: 700; }
-      .mobile-topbar {
-        display: none;
-        position: fixed;
-        top: 0; left: 0; right: 0;
-        height: 58px;
-        background: rgba(15,15,18,0.96);
-        border-bottom: 1px solid var(--border);
-        padding: 0 16px;
-        align-items: center;
-        justify-content: space-between;
-        z-index: 50;
-      }
-      .menu-toggle {
-        background: var(--panel-2);
-        border: 1px solid var(--border);
-        color: #fff;
-        padding: 7px 12px;
-        border-radius: 8px;
-        font-family: 'Space Grotesk', sans-serif;
-        font-weight: 700;
-        font-size: 13px;
-        cursor: pointer;
-      }
-      .sidebar-backdrop { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.68); z-index: 35; }
-      main { flex: 1; min-width: 0; max-width: 1360px; margin: 0 auto; padding: 26px 28px 64px; display: flex; flex-direction: column; gap: 22px; }
-      @media (max-width: 900px) {
-        body { flex-direction: column; padding-top: 58px; }
-        .mobile-topbar { display: flex; }
-        header {
-          position: fixed;
-          top: 58px;
-          left: 0;
-          bottom: 0;
-          height: calc(100vh - 58px);
-          transform: translateX(-100%);
-          transition: transform 0.22s ease;
-          box-shadow: 12px 0 36px rgba(0,0,0,0.75);
-        }
-        header.open { transform: translateX(0); }
-        .sidebar-backdrop.open { display: block; }
-        main { padding: 16px 14px 48px; width: 100%; }
-        .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
-        .card { padding: 14px; }
-        .kpi-val { font-size: 26px; }
-      }
-      .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
-      .card { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px; }
-      .kpi-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.12em; color: var(--muted); text-transform: uppercase; }
-      .kpi-val { font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; margin-top: 6px; }
-      .kpi-sub { font-size: 12px; color: var(--sand); margin-top: 4px; }
-      .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; }
-      h2 { font-family: 'Space Grotesk', sans-serif; font-size: 20px; letter-spacing: -0.02em; }
-      .toolbar { display: flex; flex-wrap: wrap; gap: 8px; }
-      input, select {
-        background: #0d0e10;
-        border: 1px solid var(--border);
-        color: var(--text);
-        padding: 8px 11px;
-        border-radius: 6px;
-        font-size: 13px;
-      }
-      .btn {
-        background: var(--red);
-        color: #fff;
-        border: none;
-        padding: 8px 14px;
-        border-radius: 6px;
-        font-weight: 600;
-        font-size: 13px;
-        cursor: pointer;
-      }
-      .btn-ghost {
-        background: transparent;
-        border: 1px solid var(--border);
-        color: var(--text);
-        padding: 8px 13px;
-        border-radius: 6px;
-        font-size: 12px;
-        font-family: 'JetBrains Mono', monospace;
-        cursor: pointer;
-        text-decoration: none;
-      }
-      table { width: 100%; border-collapse: collapse; font-size: 13px; }
-      th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border); }
-      th { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
-      .pill {
-        display: inline-block;
-        padding: 3px 8px;
-        border-radius: 999px;
+      .brand-meta {
         font-family: 'JetBrains Mono', monospace;
         font-size: 11px;
-        border: 1px solid var(--border);
-      }
-      .pill.consolidado { color: var(--sand); border-color: rgba(200, 185, 155, 0.35); }
-      .pill.crecimiento { color: var(--green); border-color: rgba(34, 197, 94, 0.35); }
-      .pill.underground { color: var(--red); border-color: rgba(230, 57, 70, 0.45); }
-      .sources-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
-      .source-card {
-        background: var(--panel-2);
-        border: 1px solid var(--border);
-        border-radius: 8px;
-        padding: 16px;
+        color: var(--muted);
         display: flex;
-        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-top: 2px;
+      }
+      .status-dot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--green);
+      }
+      .actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .btn {
+        background: var(--surface-2);
+        color: var(--text);
+        border: 1px solid var(--border);
+        padding: 8px 14px;
+        border-radius: 8px;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .btn:hover { background: #24242d; border-color: rgba(255, 255, 255, 0.22); }
+      .btn-primary { background: var(--red); border-color: var(--red); color: #fff; }
+      .btn-primary:hover { background: #cf2e3b; }
+      .btn:disabled { opacity: 0.55; cursor: wait; }
+
+      /* Clean Horizontal Tab Bar */
+      .tabs-wrap {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 18px 12px;
+        display: flex;
+        gap: 8px;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+      .tabs-wrap::-webkit-scrollbar { display: none; }
+      .tab-btn {
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        padding: 8px 15px;
+        border-radius: 999px;
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: all 0.15s ease;
+      }
+      .tab-btn:hover { color: var(--text); border-color: rgba(255, 255, 255, 0.22); }
+      .tab-btn.active {
+        background: rgba(230, 57, 70, 0.16);
+        border-color: var(--red);
+        color: #fff;
+      }
+
+      /* Main Container */
+      main {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 20px 18px 64px;
+      }
+      .view { display: none; flex-direction: column; gap: 18px; }
+      .view.active { display: flex; }
+
+      /* Cards & Grids */
+      .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .kpi-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 20px;
+      }
+      .card-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+      .card-title {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
         gap: 8px;
       }
-      .source-card a { color: var(--sand); text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 12px; }
-      .source-card a:hover { text-decoration: underline; }
-      .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 14px; }
-      .hidden { display: none; }
-      .check-item { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+      .badge {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11px;
+        font-weight: 700;
+        padding: 4px 9px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--muted);
+        border: 1px solid var(--border);
+      }
+      .badge.green { color: var(--green); border-color: rgba(34, 197, 94, 0.35); background: rgba(34, 197, 94, 0.1); }
+      .badge.red { color: #ff6b76; border-color: rgba(230, 57, 70, 0.4); background: rgba(230, 57, 70, 0.12); }
+
+      .kpi-box {
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 12px 13px;
+      }
+      .kpi-lbl {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 10px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+      }
+      .kpi-val {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 26px;
+        font-weight: 700;
+        margin-top: 4px;
+      }
+      .kpi-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+      /* Lists & Bars */
+      .win-list { display: flex; flex-direction: column; gap: 10px; }
+      .win-item {
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        border-left: 4px solid var(--green);
+        border-radius: 10px;
+        padding: 11px 14px;
+        font-size: 14px;
+      }
+
+      .bar-list { display: flex; flex-direction: column; gap: 12px; }
+      .bar-item { display: flex; flex-direction: column; gap: 6px; }
+      .bar-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13px; }
+      .bar-name { font-weight: 600; color: var(--text); }
+      .bar-val { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+      .bar-track { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
+      .bar-fill { height: 100%; border-radius: 999px; background: var(--red); }
+
+      /* Clean Rows */
+      .item-list { display: flex; flex-direction: column; gap: 10px; }
+      .row-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 12px 14px;
+      }
+      .row-card a {
+        color: var(--cyan);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 12px;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .row-card a:hover { text-decoration: underline; }
+      .row-title { font-size: 14px; font-weight: 600; }
+      .row-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+      /* Radar Search & Table */
+      .radar-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+      .search-input {
+        flex: 1;
+        min-width: 210px;
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        color: var(--text);
+        padding: 10px 13px;
+        border-radius: 8px;
+        font-size: 14px;
+      }
+      .filter-select {
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        color: var(--text);
+        padding: 10px 12px;
+        border-radius: 8px;
+        font-size: 13px;
+      }
       .table-wrap { overflow-x: auto; }
+      table { width: 100%; border-collapse: collapse; font-size: 13px; }
+      th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+      th {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11px;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+      .ig-link { color: var(--cyan); font-family: 'JetBrains Mono', monospace; text-decoration: none; }
+      .ig-link:hover { text-decoration: underline; }
+
+      /* Toast */
+      #toast {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 80;
+        background: #18181f;
+        border: 1px solid var(--green);
+        color: #fff;
+        padding: 10px 16px;
+        border-radius: 10px;
+        font-size: 13px;
+        font-weight: 600;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(8px);
+        transition: all 0.2s ease;
+      }
+      #toast.show { opacity: 1; transform: translateY(0); }
+
+      @media (max-width: 780px) {
+        .grid-2 { grid-template-columns: 1fr; }
+        .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .kpi-val { font-size: 22px; }
+        .topbar-inner { padding: 12px 14px; }
+        main { padding: 14px 12px 48px; }
+        .card { padding: 14px; }
+      }
     </style>
   </head>
   <body>
     <div id="pin-gate" style="position:fixed;inset:0;z-index:9999;background:#09090b;display:flex;align-items:center;justify-content:center;padding:24px;">
       <div style="width:100%;max-width:340px;background:#131318;border:1px solid #27272f;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.7);">
-        <div style="font-size:34px;margin-bottom:8px;">🔒</div>
-        <h2 style="font-family:'Space Grotesk',sans-serif;font-size:20px;margin-bottom:6px;color:#fff;">Acceso Privado</h2>
+        <div style="font-size:32px;margin-bottom:8px;">🔒</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-size:20px;margin-bottom:6px;color:#fff;">EL PASAJE STUDIO</h2>
         <p style="font-size:13px;color:#a1a1aa;margin-bottom:18px;">Ingresa tu PIN para ver tus estadísticas 24/7</p>
-        <input id="pin-input" type="password" inputmode="numeric" maxlength="6" placeholder="PIN (4 dígitos)" style="width:100%;text-align:center;font-size:22px;letter-spacing:0.35em;padding:12px;border-radius:10px;border:1px solid #3f3f46;background:#09090b;color:#fff;margin-bottom:12px;" />
-        <button id="pin-btn" class="btn" style="width:100%;padding:12px;font-size:15px;">Entrar al Studio</button>
+        <input id="pin-input" type="password" inputmode="numeric" maxlength="6" placeholder="PIN" style="width:100%;text-align:center;font-size:22px;letter-spacing:0.35em;padding:12px;border-radius:10px;border:1px solid #3f3f46;background:#09090b;color:#fff;margin-bottom:12px;" />
+        <button id="pin-btn" style="width:100%;padding:12px;font-size:15px;background:#e63946;color:#fff;border:none;border-radius:10px;font-weight:700;cursor:pointer;">Entrar</button>
         <div id="pin-err" style="color:#ef4444;font-size:12px;margin-top:10px;min-height:16px;"></div>
       </div>
     </div>
@@ -222,842 +341,429 @@
         document.getElementById('pin-input').addEventListener('keydown', function(e){ if (e.key === 'Enter') check(); });
       })();
     </script>
-    <div class="mobile-topbar">
-      <button class="menu-toggle" id="btn-mobile-menu">☰ Menú</button>
-      <div style="display:flex;align-items:center;gap:8px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;">
-        <img src="./avatar.jpg" alt="EL PASAJE CL" style="width:28px;height:28px;border-radius:999px;border:2px solid var(--red);object-fit:cover;" />
-        <span>EL PASAJE STUDIO</span>
-      </div>
-      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--green);">● LIVE</span>
-    </div>
-    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
-    <header id="sidebar">
-      <div class="brand">
-        <img src="./avatar.jpg" alt="EL PASAJE CL" style="width:40px;height:40px;border-radius:999px;border:2px solid var(--red);object-fit:cover;" />
-        <div>
-          <div id="brand-display">EL PASAJE CL</div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted);font-weight:500;">YOUTUBE &amp; IG STUDIO</div>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img src="./avatar.jpg" alt="EL PASAJE CL" />
+          <div>
+            <div class="brand-title">EL PASAJE STUDIO</div>
+            <div class="brand-meta">
+              <span class="status-dot"></span>
+              <span id="mode-label">CARGANDO...</span>
+              <span>·</span>
+              <span id="sync-time">--:--</span>
+            </div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn" id="btn-refresh">↻ Actualizar</button>
+          <button class="btn btn-primary" id="btn-sync-cloud" style="display:none;">☁️ Subir al Celular</button>
         </div>
       </div>
-      <div class="nav-tabs">
-        <button class="nav-btn active" data-view="analytics">📊 Estadísticas Studio</button>
-        <button class="nav-btn" data-view="agenda">📅 Agenda &amp; Cola IG</button>
-        <button class="nav-btn" data-view="radar">🎯 Radar Artistas (207)</button>
-        <button class="nav-btn" data-view="lanzamientos">🚀 Lanzamientos &amp; Tests</button>
-        <button class="nav-btn" data-view="leads">💬 Chatbot DM &amp; Leads</button>
-        <button class="nav-btn" data-view="herramientas">🎬 Crear Contenido</button>
-        <button class="nav-btn" data-view="fuentes">📡 Fuentes de Monitoreo</button>
-      </div>
+      <nav class="tabs-wrap">
+        <button class="tab-btn active" data-tab="resumen">📊 Resumen</button>
+        <button class="tab-btn" data-tab="instagram">📸 Instagram</button>
+        <button class="tab-btn" data-tab="youtube">▶ YouTube</button>
+        <button class="tab-btn" data-tab="radar">🎯 Radar &amp; Tandas</button>
+      </nav>
     </header>
 
     <main>
-      <!-- KPI ROW -->
-      <section class="kpi-grid">
-        <div class="card">
-          <div class="kpi-label">Artistas en Radar</div>
-          <div class="kpi-val" id="kpi-artists">0</div>
-          <div class="kpi-sub">Consolidados + Underground CL</div>
-        </div>
-        <div class="card">
-          <div class="kpi-label">Lanzamientos Registrados</div>
-          <div class="kpi-val" id="kpi-releases">0</div>
-          <div class="kpi-sub">YouTube · Spotify · Instagram</div>
-        </div>
-        <div class="card">
-          <div class="kpi-label">Foco Actual</div>
-          <div class="kpi-val" style="font-size:26px;color:var(--red);">INSTAGRAM</div>
-          <div class="kpi-sub">Carruseles + Reels + Pruebas A/B</div>
-        </div>
-        <div class="card">
-          <div class="kpi-label">Nombre Editable</div>
-          <div style="display:flex;gap:6px;margin-top:8px;">
-            <input type="text" id="brand-input" value="EL PASAJE CL" style="width:100%;" />
+      <!-- TAB 1: RESUMEN -->
+      <section id="view-resumen" class="view active">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">📸 Instagram <span style="color:var(--muted);font-weight:500;">@elpasaje.cl</span></div>
+              <span class="badge green" id="ig-grid-badge">42 posts · 14×3</span>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-box">
+                <div class="kpi-lbl">Seguidores</div>
+                <div class="kpi-val" id="ig-followers">--</div>
+                <div class="kpi-sub" id="ig-followers-sub">en vivo</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-lbl">Reels</div>
+                <div class="kpi-val" id="ig-reels">--</div>
+                <div class="kpi-sub">fuera de grilla</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-lbl">Vistas Est.</div>
+                <div class="kpi-val" id="ig-views">--</div>
+                <div class="kpi-sub" id="ig-inter">-- interacciones</div>
+              </div>
+            </div>
           </div>
-          <div class="kpi-sub">Se guarda automáticamente</div>
+
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">▶ YouTube <span style="color:var(--muted);font-weight:500;">@elpasajecl</span></div>
+              <span class="badge red" id="yt-inv-badge">-- Shorts listos</span>
+            </div>
+            <div class="kpi-row">
+              <div class="kpi-box">
+                <div class="kpi-lbl">Suscriptores</div>
+                <div class="kpi-val" id="yt-subs">--</div>
+                <div class="kpi-sub">canal oficial</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-lbl">Vistas 48h</div>
+                <div class="kpi-val" id="yt-views">--</div>
+                <div class="kpi-sub" id="yt-hours">-- h reprod.</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-lbl">Publicados</div>
+                <div class="kpi-val" id="yt-pub">--</div>
+                <div class="kpi-sub">Eps + Shorts</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">📈 En qué estamos subiendo</div>
+            <span class="badge" id="data-date">--</span>
+          </div>
+          <div class="win-list" id="wins-list"></div>
         </div>
       </section>
 
-      <!-- VIEW 1: RADAR DE ARTISTAS -->
-      <section id="view-radar" class="card hidden">
-        <div class="section-head">
-          <h2>Base de Datos de Artistas Chilenos</h2>
-          <div class="toolbar">
-            <input type="text" id="search-artist" placeholder="Buscar artista, comuna o fuente..." />
-            <select id="filter-level">
-              <option value="">Todos los niveles</option>
-              <option value="Consolidado">Consolidado</option>
-              <option value="En Crecimiento">En Crecimiento</option>
-              <option value="Underground">Underground</option>
+      <!-- TAB 2: INSTAGRAM -->
+      <section id="view-instagram" class="view">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">🔥 Top 5 Reels Reales</div>
+              <span class="badge green">Orgánico IG</span>
+            </div>
+            <div class="bar-list" id="ig-top5"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">🎯 Rendimiento por Formato</div>
+              <span class="badge">Qué replicar</span>
+            </div>
+            <div class="bar-list" id="ig-formats"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">🆕 Últimas Publicaciones &amp; Colaboraciones</div>
+            <span class="badge">Verificadas</span>
+          </div>
+          <div class="item-list" id="ig-recent"></div>
+        </div>
+      </section>
+
+      <!-- TAB 3: YOUTUBE -->
+      <section id="view-youtube" class="view">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">📺 Episodios Largos 16:9</div>
+              <a href="https://www.youtube.com/@elpasajecl" target="_blank" rel="noopener" class="badge red" style="text-decoration:none;">Abrir Canal ↗</a>
+            </div>
+            <div class="item-list" id="yt-episodes"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">⚡ Top YouTube Shorts</div>
+              <span class="badge" id="yt-shorts-disk">-- listos en PC</span>
+            </div>
+            <div class="bar-list" id="yt-shorts"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: RADAR & TANDAS -->
+      <section id="view-radar" class="view">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">🚀 Próximas Tandas (Plan Activo)</div>
+            <span class="badge green">En orden</span>
+          </div>
+          <div class="item-list" id="next-batches"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">🎯 Radar Escena Chilena</div>
+            <span class="badge" id="radar-count">0 cuentas</span>
+          </div>
+          <div class="radar-controls">
+            <input type="search" id="radar-search" class="search-input" placeholder="Buscar por nombre, @handle o estilo..." />
+            <select id="radar-tier" class="filter-select">
+              <option value="all">Todas las categorías</option>
             </select>
-            <button class="btn-ghost" id="btn-export-artists">⬇ Exportar CSV</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Artista / DJ</th>
+                  <th>Instagram</th>
+                  <th>Categoría</th>
+                  <th>Notas</th>
+                </tr>
+              </thead>
+              <tbody id="radar-body"></tbody>
+            </table>
           </div>
         </div>
-
-        <form id="form-artist" class="form-grid">
-          <input type="text" id="a-name" placeholder="Nombre del artista" required />
-          <select id="a-level">
-            <option value="Underground">Underground</option>
-            <option value="En Crecimiento">En Crecimiento</option>
-            <option value="Consolidado">Consolidado</option>
-          </select>
-          <input type="text" id="a-sub" placeholder="Subgénero (Plugg, Mambo, Trap)" />
-          <input type="text" id="a-ig" placeholder="@instagram" />
-          <input type="text" id="a-source" placeholder="Fuente (Trap2Day, La Junta Plus, G7)" />
-          <button type="submit" class="btn">+ Agregar al Radar</button>
-        </form>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Artista</th>
-                <th>Nivel</th>
-                <th>Subgénero</th>
-                <th>Instagram</th>
-                <th>Fuente de Monitoreo</th>
-                <th>Acción</th>
-              </tr>
-            </thead>
-            <tbody id="artists-tbody"></tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- VIEW 2: LANZAMIENTOS & PRUEBAS IG -->
-      <section id="view-lanzamientos" class="card hidden">
-        <div class="section-head">
-          <h2>Calendario de Lanzamientos y Pruebas A/B (Instagram)</h2>
-          <button class="btn-ghost" id="btn-export-releases">⬇ Exportar CSV</button>
-        </div>
-
-        <form id="form-release" class="form-grid">
-          <input type="date" id="r-date" required />
-          <input type="text" id="r-artist" placeholder="Artista" required />
-          <input type="text" id="r-title" placeholder="Título del tema / álbum" required />
-          <select id="r-format">
-            <option value="Carrusel 5 Láminas">Carrusel 5 Láminas</option>
-            <option value="Post 4:5 Noticia">Post 4:5 Noticia</option>
-            <option value="Reel Data HyperFrames">Reel Data HyperFrames</option>
-            <option value="Reel Video Lyric">Reel Video Lyric</option>
-          </select>
-          <input type="text" id="r-metrics" placeholder="Alcance / Guardados (post-test)" />
-          <button type="submit" class="btn">+ Registrar Lanzamiento</button>
-        </form>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Fecha</th>
-                <th>Artista</th>
-                <th>Lanzamiento</th>
-                <th>Formato IG</th>
-                <th>Resultado Test</th>
-                <th>Estado</th>
-              </tr>
-            </thead>
-            <tbody id="releases-tbody"></tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- VIEW 3: FUENTES DE MONITOREO -->
-      <section id="view-fuentes" class="card hidden">
-        <div class="section-head">
-          <h2>Radar Diario de Páginas y Plataformas (Chile)</h2>
-        </div>
-        <div class="sources-grid">
-          <div class="source-card">
-            <div class="kpi-label">Medio Urbano CL</div>
-            <h3>Trap2Day</h3>
-            <p style="font-size:13px;color:var(--muted);">Monitorear noticias, adelantos, artistas emergentes etiquetados y lanzamientos de la semana.</p>
-            <a href="https://www.instagram.com/trap2day/" target="_blank">Abrir Instagram @trap2day →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Entrevistas &amp; Cultura</div>
-            <h3>La Junta / La Junta Plus</h3>
-            <p style="font-size:13px;color:var(--muted);">Sacar citas editoriales, invitados emergentes y momentos clave para perfiles de artistas.</p>
-            <a href="https://www.youtube.com/results?search_query=La+Junta+Plus+Chile" target="_blank">Buscar en YouTube →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Escena Calle &amp; Mambo</div>
-            <h3>El Género 7</h3>
-            <p style="font-size:13px;color:var(--muted);">Seguir previews de estudio, lanzamientos callejeros y artistas underground de Chile.</p>
-            <a href="https://www.instagram.com/explore/tags/elgenero7/" target="_blank">Revisar en Instagram →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Datos Oficiales</div>
-            <h3>Spotify Charts Chile</h3>
-            <p style="font-size:13px;color:var(--muted);">Top 200 Diario/Semanal + Viral 50 Chile (clave para descubrir quién explota primero).</p>
-            <a href="https://charts.spotify.com/" target="_blank">Abrir Spotify Charts →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Streams Acumulados</div>
-            <h3>Kworb.net</h3>
-            <p style="font-size:13px;color:var(--muted);">Streams totales por artista/track, subidas diarias y hitos de 10M / 50M / 100M.</p>
-            <a href="https://kworb.net/spotify/" target="_blank">Abrir Kworb →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Tendencias Video</div>
-            <h3>YouTube Charts Chile</h3>
-            <p style="font-size:13px;color:var(--muted);">Top canciones, videos musicales y artistas más vistos en Chile esta semana.</p>
-            <a href="https://charts.youtube.com/" target="_blank">Abrir YouTube Charts →</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- VIEW 4: HERRAMIENTAS DE PRODUCCIÓN & CHECKLIST CUENTA IG -->
-      <section id="view-herramientas" class="card hidden">
-        <div class="section-head">
-          <h2>Descargar al Celu y Herramientas de Producción</h2>
-        </div>
-        <div class="sources-grid" style="margin-bottom:20px;">
-          <div class="source-card">
-            <div class="kpi-label">Foto de Perfil IG (1080×1080)</div>
-            <h3>Logo Oficial EL PASAJE CL</h3>
-            <p style="font-size:13px;color:var(--muted);">Toca para abrir o descargar directo a la galería de tu celular.</p>
-            <a href="/marca/logos/el-pasaje-nanobanana-1-oscuro.jpg" download>⬇ Logo Nano Banana #1 (Monograma EP Oscuro)</a>
-            <a href="/marca/logos/el-pasaje-nanobanana-2-rojo.jpg" download>⬇ Logo Nano Banana #2 (Placa Calle Roja)</a>
-            <a href="/marca/logos/el-pasaje-cl-avatar-dark.png" download>⬇ Logo Circular Anterior (PNG)</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Pack 4 Posts Listos (1080×1350)</div>
-            <h3>Primeros Posts EL PASAJE CL</h3>
-            <a href="/exportar/posts-ig/01-final-album-2026.png" download>⬇ 01 · Final Álbum 2026 (PNG)</a>
-            <a href="/exportar/posts-ig/02-radar-emergentes-cl.png" download>⬇ 02 · 5 Emergentes CL (PNG)</a>
-            <a href="/exportar/posts-ig/03-efemeride-llamame-bebe.png" download>⬇ 03 · 4 Años Llámame Bebé (PNG)</a>
-            <a href="/exportar/posts-ig/04-estreno-al-sur.png" download>⬇ 04 · Estreno Al Sur (PNG)</a>
-            <a href="/exportar/posts-ig/05-top-semanal-youtube-cl.png" download>⬇ 05 · Top 5 Chilenos YouTube CL (PNG)</a>
-            <a href="/exportar/posts-ig/06-top-oyentes-mensuales-cl.png" download>⬇ 06 · Top Oyentes Mensuales Spotify (PNG)</a>
-            <a href="/exportar/posts-ig/07-top-semanal-spotify-cl.png" download>⬇ 07 · Top 5 Semanal Spotify Chile (PNG)</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Reel Oficial #01 (1080×1920)</div>
-            <h3>Reel Lanzamiento + Captions</h3>
-            <a href="/exportar/reel-01-el-pasaje-cl.mp4" download>⬇ Reel #01 EL PASAJE CL (MP4)</a>
-            <a href="/exportar/reel-ojala-pablo-julianno.mp4" download>⬇ Video Lyric: OJALÁ — Pablo &amp; Julianno (MP4)</a>
-            <a href="/exportar/posts-ig/CAPTIONS_Y_HASHTAGS.md" target="_blank">Ver Captions y Hashtags →</a>
-          </div>
-        </div>
-        <div class="sources-grid" style="margin-bottom:20px;">
-          <div class="source-card">
-            <div class="kpi-label">Prioridad #1 · Instagram</div>
-            <h3>Generador de Carruseles (5 Láminas)</h3>
-            <p style="font-size:13px;color:var(--muted);">Arma carruseles editoriales 1080×1350 de noticias, estrenos, perfiles o rankings y descarga los PNG.</p>
-            <a href="/carrusel/" target="_blank">Abrir Generador de Carruseles →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Posts Individuales 4:5</div>
-            <h3>Plantillas IG (Noticia / Estreno / Data / Perfil)</h3>
-            <p style="font-size:13px;color:var(--muted);">Exporta gráficas individuales en modo Obsidian oscuro o Paper Bone revista.</p>
-            <a href="/plantillas/" target="_blank">Abrir Plantillas 4:5 →</a>
-          </div>
-          <div class="source-card">
-            <div class="kpi-label">Reels &amp; Video Lyrics</div>
-            <h3>Estudio HyperFrames + Whisper</h3>
-            <p style="font-size:13px;color:var(--muted);">Pídeme en el chat: "Haz un Reel de ranking" o "Haz un Video Lyric con este audio" y lo renderizo en MP4.</p>
-            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green);">Listo en videos/ y exportar/</span>
-          </div>
-        </div>
-
-        <h3 style="margin-bottom:10px;font-family:'Space Grotesk',sans-serif;">Checklist para activar tu cuenta de Instagram hoy</h3>
-        <label class="check-item"><input type="checkbox" /> <span>Definir el nombre final (ej. <strong>CLAVE 56</strong>, <strong>CORDILLERA</strong> o <strong>PARADERO 56</strong>) y verificar disponibilidad del @usuario en Instagram.</span></label>
-        <label class="check-item"><input type="checkbox" /> <span>Crear la cuenta en modo <strong>Profesional / Medio de comunicación</strong> para activar Instagram Insights (alcance, guardados y compartidos).</span></label>
-        <label class="check-item"><input type="checkbox" /> <span>Subir foto de perfil desde <code>marca/logos/</code> y pegar la Bio editorial + 5 historias destacadas (ESTRENOS, DATA, PERFILES, EMERGENTES, ENVÍA).</span></label>
-        <label class="check-item"><input type="checkbox" /> <span>Seguir a los primeros 50 artistas chilenos (consolidados + underground de Trap2Day / La Junta Plus / El Género 7) y activar notificaciones de los 20 más activos.</span></label>
-        <label class="check-item"><input type="checkbox" /> <span>Publicar los primeros 3 carruseles + el Reel piloto para iniciar la Fase 1 de pruebas.</span></label>
-      </section>
-      <!-- VIEW 5: CHATBOT DM & LEADS DE ARTISTAS -->
-      <section id="view-leads" class="card hidden">
-        <div class="section-head">
-          <h2>Bandeja Automática del Chatbot DM (Artistas que escriben a @elpasaje.cl)</h2>
-          <button class="btn-ghost" id="btn-refresh-leads">↻ Actualizar Leads</button>
-        </div>
-        <p style="font-size:13px;color:var(--muted);margin-bottom:14px;">
-          Cada artista que escribe por DM pidiendo promo, estreno o Video Lyric queda registrado automáticamente aquí y en <code>datos/leads_artistas_dm.csv</code>.
-        </p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Fecha</th>
-                <th>Remitente ID</th>
-                <th>Tipo</th>
-                <th>Mensaje</th>
-                <th>Link</th>
-                <th>Estado</th>
-              </tr>
-            </thead>
-            <tbody id="leads-tbody">
-              <tr><td colspan="6" style="color:var(--muted);">Aún no llegan leads por DM (cuando actives el webhook en Meta aparecerán aquí automáticamente).</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- VIEW 6: AGENDA & COLA IG -->
-      <section id="view-agenda" class="card hidden">
-        <div class="section-head">
-          <h2>📅 Agenda de Mañana y Cola Automática de @elpasaje.cl</h2>
-          <div class="toolbar">
-            <button class="btn" id="btn-refresh-agenda">Actualizar Cola</button>
-          </div>
-        </div>
-        <p style="font-size:13px;color:var(--sand);margin-bottom:16px;">
-          Horarios automáticos activos: <strong>14:00 CL</strong> y <strong>20:00 CL</strong> todos los días · Grilla principal siempre en <strong>tandas de 3</strong> · Reels solo a pestaña Reels.
-        </p>
-
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:16px;margin-bottom:10px;">🚀 Qué se estrena y qué se hace mañana</h3>
-        <div class="table-wrap" style="margin-bottom:22px;">
-          <table>
-            <thead>
-              <tr><th>Turno / Bloque</th><th>Plan / Contenido</th><th>Estado</th></tr>
-            </thead>
-            <tbody id="agenda-plan-tbody"></tbody>
-          </table>
-        </div>
-
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:16px;margin-bottom:10px;">🔥 Tanda de 3 Posts lista para Grilla Principal (Guaracha CL)</h3>
-        <div class="sources-grid" id="agenda-batch-grid" style="margin-bottom:22px;"></div>
-
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:16px;margin-bottom:10px;">⏱️ Cola Horaria Real (datos/cola_horaria_ig.json)</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr><th>#</th><th>Contenido</th><th>@Handle</th><th>Tipo</th><th>Estado</th></tr>
-            </thead>
-            <tbody id="agenda-queue-tbody"></tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- VIEW 7: ESTADÍSTICAS STUDIO (YOUTUBE STUDIO STYLE) -->
-      <section id="view-analytics" class="card">
-        <div class="section-head">
-          <h2>📊 EL PASAJE STUDIO — Estadísticas en Vivo, Gráficos &amp; Ideas</h2>
-          <div class="toolbar">
-            <span id="an-live-clock" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#22c55e;">● Sincronizado</span>
-            <button class="btn" id="btn-refresh-analytics">↻ Actualizar Ahora</button>
-          </div>
-        </div>
-        <p id="an-updated" style="font-size:12px;font-family:'JetBrains Mono',monospace;color:var(--sand);margin-bottom:18px;">Cargando métricas reales...</p>
-
-        <!-- BLOQUE 1: INSTAGRAM STUDIO EXACTO -->
-        <div style="border:1px solid rgba(230,57,70,0.45);border-radius:14px;padding:16px;margin-bottom:22px;background:rgba(230,57,70,0.04);">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:17px;color:#fff;">📸 INSTAGRAM STUDIO — @elpasaje.cl (Números Exactos)</h3>
-            <span id="an-ig-growth" class="pill crecimiento">📈 Subiendo en IG</span>
-          </div>
-          <div class="kpi-grid" style="margin-bottom:16px;">
-            <div class="card" style="border-color:rgba(230,57,70,0.5);">
-              <div class="kpi-label">Seguidores IG Exactos</div>
-              <div class="kpi-val" id="an-followers" style="color:var(--red);">--</div>
-              <div class="kpi-sub" id="an-followers-today">+0 nuevos hoy</div>
-            </div>
-            <div class="card" style="border-color:rgba(56,189,248,0.5);">
-              <div class="kpi-label">Vistas IG Exactas</div>
-              <div class="kpi-val" id="an-views" style="color:#38bdf8;">--</div>
-              <div class="kpi-sub" id="an-views-sub">Cargando Insights...</div>
-            </div>
-            <div class="card" style="border-color:rgba(34,197,94,0.5);">
-              <div class="kpi-label">Interacciones IG Exactas</div>
-              <div class="kpi-val" id="an-inter" style="color:#22c55e;">--</div>
-              <div class="kpi-sub" id="an-noseg">--% No Seguidores</div>
-            </div>
-            <div class="card">
-              <div class="kpi-label">Cuentas Alcanzadas / Grilla</div>
-              <div class="kpi-val" id="an-reach" style="font-size:26px;">--</div>
-              <div class="kpi-sub" id="an-reach-sub">36 posts · 212 cuentas CL</div>
-            </div>
-          </div>
-
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-bottom:16px;">
-            <div class="source-card" style="border-left:4px solid #00f5d4;">
-              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">📊 Barras IG — Vistas por Formato</h4>
-              <div id="an-format-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
-            </div>
-            <div class="source-card" style="border-left:4px solid #e63946;">
-              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">🎯 Barras IG — Score por Pilar (/100)</h4>
-              <div id="an-pillar-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
-            </div>
-          </div>
-
-          <h4 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:10px;">🏆 Top 5 Contenido Instagram (Barras Reales)</h4>
-          <div id="an-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
-        </div>
-
-        <!-- BLOQUE 2: YOUTUBE STUDIO EXACTO -->
-        <div style="border:1px solid rgba(255,0,51,0.45);border-radius:14px;padding:16px;margin-bottom:22px;background:rgba(255,0,51,0.04);">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:17px;color:#fff;">▶ YOUTUBE STUDIO — @elpasajecl (Números Exactos)</h3>
-            <span class="pill crecimiento">📈 +1,112 vistas en 48h</span>
-          </div>
-          <div class="kpi-grid" style="margin-bottom:16px;">
-            <div class="card" style="border-color:rgba(255,0,51,0.5);">
-              <div class="kpi-label">Suscriptores YT Exactos</div>
-              <div class="kpi-val" id="an-yt-subs" style="color:#ff3b5c;">--</div>
-              <div class="kpi-sub">Canal @elpasajecl</div>
-            </div>
-            <div class="card" style="border-color:rgba(0,245,212,0.5);">
-              <div class="kpi-label">Vistas YT Exactas (48h)</div>
-              <div class="kpi-val" id="an-yt-kpi" style="color:#00f5d4;">--</div>
-              <div class="kpi-sub" id="an-yt-sub">Cargando YouTube...</div>
-            </div>
-            <div class="card">
-              <div class="kpi-label">Tiempo Reproducción</div>
-              <div class="kpi-val" id="an-yt-hours" style="font-size:28px;color:#f59e0b;">--</div>
-              <div class="kpi-sub">Últimos 28 días</div>
-            </div>
-            <div class="card">
-              <div class="kpi-label">Catálogo Público YT</div>
-              <div class="kpi-val" id="an-yt-cat" style="font-size:26px;">--</div>
-              <div class="kpi-sub">Videos largos + Shorts</div>
-            </div>
-          </div>
-
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;">
-            <div class="source-card" style="border-left:4px solid #ff0033;">
-              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">📊 Barras YouTube — Top 5 Shorts (Vistas Reales)</h4>
-              <div id="an-yt-shorts-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
-            </div>
-            <div class="source-card" style="border-left:4px solid #38bdf8;">
-              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">🎬 Episodios Largos 16:9 (Vistas Exactas)</h4>
-              <div id="an-youtube-box"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- BLOQUE 3: EN QUÉ ESTAMOS SUBIENDO + INVENTARIO + IDEAS -->
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:24px;">
-          <div class="source-card" style="border-left:4px solid #22c55e;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">📈 En Qué Estamos Subiendo (Ayer vs Hoy)</h3>
-            <ul id="an-growth-list" style="padding-left:18px;font-size:13px;line-height:1.7;color:#fff;"></ul>
-          </div>
-          <div class="source-card" style="border-left:4px solid #a855f7;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">📦 Cantidad de Contenido Publicado</h3>
-            <ul id="an-inventory-list" style="padding-left:18px;font-size:13px;line-height:1.7;color:#fff;">
-              <li><strong>Instagram Grilla Principal:</strong> 36 publicaciones (12 filas de 3)</li>
-              <li><strong>Instagram Reels:</strong> 35+ Reels publicados</li>
-              <li><strong>YouTube Episodios Largos:</strong> 3 Episodios públicos (16:9 Full HD)</li>
-              <li><strong>YouTube Shorts:</strong> 24 Shorts públicos (+16 nuevos listos en disco)</li>
-              <li><strong>Radar Escena Chilena:</strong> 212 cuentas verificadas</li>
-            </ul>
-          </div>
-          <div class="source-card" style="border-left:4px solid #f59e0b;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">💡 Banco de Ideas &amp; Hooks Virales</h3>
-            <ul id="an-ideas-list" style="padding-left:18px;font-size:13px;line-height:1.65;color:#fff;"></ul>
-          </div>
-        </div>
-
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:24px;">
-          <div class="source-card">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">📥 Pedidos de la Caja de Historias (Mañana PM)</h3>
-            <ul id="an-requests-list" style="padding-left:18px;font-size:13px;line-height:1.65;color:var(--sand);"></ul>
-          </div>
-          <div class="source-card">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">🔥 Artistas, DJs &amp; Audiovisuales que nos siguieron HOY</h3>
-            <div id="an-scene-follows" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
-          </div>
-        </div>
-
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:16px;margin-bottom:10px;">🧠 Cerebro del Algoritmo — Aprendizajes Validados</h3>
-        <ul id="an-rules" style="padding-left:20px;line-height:1.7;color:var(--sand);font-size:13px;"></ul>
       </section>
     </main>
 
+    <div id="toast">Actualizado ✓</div>
+
     <script>
-      const DEFAULT_ARTISTS = [
-        { name: 'Cris MJ', level: 'Consolidado', sub: 'Reggaetón', ig: '@cris_mj', source: 'Spotify Charts CL / Trap2Day' },
-        { name: 'FloyyMenor', level: 'Consolidado', sub: 'Reggaetón', ig: '@floyymenor', source: 'Spotify Charts CL / Trap2Day' },
-        { name: 'Kidd Voodoo', level: 'Consolidado', sub: 'Reggaetón / Pop', ig: '@kiddvoodoo', source: 'La Junta Plus / Spotify CL' },
-        { name: 'Pablo Chill-E', level: 'Consolidado', sub: 'Trap / Urbano', ig: '@shishibosspaulito', source: 'La Junta Plus / Trap2Day' },
-        { name: 'Young Cister', level: 'Consolidado', sub: 'Urbano / Pop', ig: '@youngcister', source: 'Spotify CL / La Junta' },
-        { name: 'Easykid', level: 'En Crecimiento', sub: 'Reggaetón Alt', ig: '@easykid', source: 'La Junta Plus / El Género 7' },
-        { name: 'Lucky Brown', level: 'Consolidado', sub: 'Mambo / Reggaetón', ig: '@luckybrown', source: 'Trap2Day / Spotify CL' },
-        { name: 'Jere Klein', level: 'Consolidado', sub: 'Mambo / Reggaetón', ig: '@jereklein', source: 'Trap2Day / El Género 7' },
-        { name: 'Katteyes', level: 'En Crecimiento', sub: 'Urbano / Pop', ig: '@katteyes', source: 'TikTok Viral CL / Trap2Day' },
-      ];
+      const MODE = document.documentElement.dataset.mode || 'local';
+      let allArtists = [];
 
-      const DEFAULT_RELEASES = [
-        { date: '2026-12-26', artist: 'Resumen Viernes CL', title: 'Top 5 Estrenos de la Semana', format: 'Carrusel 5 Láminas', metrics: 'Pendiente', status: 'Por publicar' },
-        { date: '2026-12-28', artist: 'Escena Urbana CL', title: 'Piloto Editorial (Reel #001)', format: 'Reel Data HyperFrames', metrics: 'Listo en exportar/', status: 'Renderizado' },
-      ];
+      function showToast(msg, isErr = false) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.style.borderColor = isErr ? '#e63946' : '#22c55e';
+        t.classList.add('show');
+        clearTimeout(t._timer);
+        t._timer = setTimeout(() => t.classList.remove('show'), 2800);
+      }
 
-      let artists = JSON.parse(localStorage.getItem('cl_artists') || 'null') || DEFAULT_ARTISTS;
-      let releases = JSON.parse(localStorage.getItem('cl_releases') || 'null') || DEFAULT_RELEASES;
-      const savedBrand = localStorage.getItem('cl_brand') || 'EL PASAJE CL';
+      function fmtNum(n) {
+        if (n === undefined || n === null || isNaN(Number(n))) return '--';
+        return Number(n).toLocaleString('es-CL');
+      }
 
-      document.getElementById('brand-input').value = savedBrand;
-      document.getElementById('brand-display').textContent = savedBrand;
-      document.getElementById('brand-input').addEventListener('input', (e) => {
-        const val = e.target.value || 'EL PASAJE CL';
-        localStorage.setItem('cl_brand', val);
-        document.getElementById('brand-display').textContent = val;
+      // Tabs
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+          document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById('view-' + btn.dataset.tab).classList.add('active');
+        });
       });
 
-      function save() {
-        localStorage.setItem('cl_artists', JSON.stringify(artists));
-        localStorage.setItem('cl_releases', JSON.stringify(releases));
-        fetch('/api/data', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            brand: document.getElementById('brand-input').value || 'EL PASAJE CL',
-            artists,
-            releases,
-          }),
-        }).catch(() => {});
-      }
-
-      async function hydrateFromDisk() {
-        try {
-          const res = await fetch('./data/state.json?t=' + Date.now(), { cache: 'no-store' });
-          if (!res.ok) return;
-          const data = await res.json();
-          if (data && !data.empty) {
-            if (Array.isArray(data.artists)) artists = data.artists;
-            if (Array.isArray(data.releases)) releases = data.releases;
-            if (data.brand) {
-              document.getElementById('brand-input').value = data.brand;
-              document.getElementById('brand-display').textContent = data.brand;
-            }
-            renderArtists();
-            renderReleases();
+      // Show PC -> Cloud sync button only when running on local PC server
+      const syncBtn = document.getElementById('btn-sync-cloud');
+      if (MODE === 'local') {
+        document.getElementById('mode-label').textContent = 'PC LOCAL EN VIVO';
+        syncBtn.style.display = 'inline-block';
+        syncBtn.addEventListener('click', async () => {
+          syncBtn.disabled = true;
+          syncBtn.textContent = '⏳ Subiendo...';
+          try {
+            const r = await fetch('/api/sync-web', { method: 'POST', cache: 'no-store' });
+            const j = await r.json();
+            if (!r.ok || !j.ok) throw new Error(j.error || 'Error al sincronizar');
+            showToast('☁️ Sincronizado a tu celular 24/7 ✓');
+            await loadAll(false);
+          } catch (e) {
+            showToast('Error al subir: ' + e.message, true);
+          } finally {
+            syncBtn.disabled = false;
+            syncBtn.textContent = '☁️ Subir al Celular';
           }
-        } catch (_) {}
+        });
+      } else {
+        document.getElementById('mode-label').textContent = 'NUBE 24/7';
       }
 
-      function renderArtists() {
-        const q = document.getElementById('search-artist').value.toLowerCase();
-        const lvl = document.getElementById('filter-level').value;
-        const list = artists.filter((a) => {
-          const matchQ = (a.name + ' ' + a.sub + ' ' + a.source + ' ' + a.ig).toLowerCase().includes(q);
-          const matchL = !lvl || a.level === lvl;
-          return matchQ && matchL;
+      async function fetchFresh(localPath, cloudPath) {
+        const url = (MODE === 'local' ? localPath : cloudPath) + '?t=' + Date.now();
+        const res = await fetch(url, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      }
+
+      function renderAnalytics(payload) {
+        const alg = payload.analytics || {};
+        const live = payload.liveCounts || {};
+        const ig = alg.metricas_snapshot || {};
+        const yt = alg.youtube_snapshot || {};
+
+        document.getElementById('sync-time').textContent = 'Act: ' + (live.synced_at || '--');
+        document.getElementById('data-date').textContent = (alg.actualizado || '').replace('T', ' ').slice(0, 16);
+
+        // IG Summary
+        document.getElementById('ig-followers').textContent = fmtNum(ig.seguidores_total);
+        document.getElementById('ig-followers-sub').textContent = ig.seguidores_nuevos_48h ? `+${ig.seguidores_nuevos_48h} en 48h` : 'seguidores';
+        document.getElementById('ig-reels').textContent = fmtNum(ig.reels_publicados_ig);
+        document.getElementById('ig-views').textContent = ig.vistas_totales_ig >= 1000 ? Math.round(ig.vistas_totales_ig / 1000) + 'K+' : fmtNum(ig.vistas_totales_ig);
+        document.getElementById('ig-inter').textContent = `${fmtNum(ig.interacciones_totales_cuenta)} interacciones`;
+        const posts = ig.publicaciones_feed || 0;
+        const rows = Math.floor(posts / 3);
+        document.getElementById('ig-grid-badge').textContent = `${posts} posts · ${rows}×3 ${posts % 3 === 0 ? '✅' : '⚠️'}`;
+
+        // YT Summary
+        document.getElementById('yt-subs').textContent = fmtNum(yt.suscriptores);
+        document.getElementById('yt-views').textContent = fmtNum(yt.vistas_48h);
+        document.getElementById('yt-hours').textContent = `${yt.horas_reproduccion || 0} h reprod.`;
+        document.getElementById('yt-pub').textContent = `${(yt.episodios_publicos || []).length} + ${yt.shorts_publicados || 0}`;
+        document.getElementById('yt-inv-badge').textContent = `${live.yt_shorts_listos || 0} Shorts listos`;
+        document.getElementById('yt-shorts-disk').textContent = `${live.yt_shorts_listos || 0} .mp4 listos en PC`;
+
+        // Wins
+        document.getElementById('wins-list').innerHTML = (alg.en_que_estamos_subiendo || [])
+          .map((w) => `<div class="win-item">${w}</div>`)
+          .join('');
+
+        // Top 5 IG Reels
+        const top5 = alg.top_5_contenido || [];
+        const maxV = Math.max(...top5.map((x) => x.vistas || 0), 1);
+        document.getElementById('ig-top5').innerHTML = top5
+          .map((item) => {
+            const pct = Math.max(8, Math.round((item.vistas / maxV) * 100));
+            return `
+              <div class="bar-item">
+                <div class="bar-top">
+                  <span class="bar-name">#${item.puesto} · ${item.titulo}</span>
+                  <span class="bar-val">${fmtNum(item.vistas)} vistas</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:#e63946;"></div></div>
+              </div>`;
+          })
+          .join('');
+
+        // Formats
+        const fmts = alg.rendimiento_por_formato || [];
+        const maxF = Math.max(...fmts.map((x) => x.vistas_promedio || 0), 1);
+        document.getElementById('ig-formats').innerHTML = fmts
+          .map((f) => {
+            const pct = Math.max(5, Math.round((f.vistas_promedio / maxF) * 100));
+            return `
+              <div class="bar-item">
+                <div class="bar-top">
+                  <span class="bar-name">${f.formato} <span style="color:${f.color};font-size:11px;font-family:'JetBrains Mono',monospace;">[${f.nivel}]</span></span>
+                  <span class="bar-val">${fmtNum(f.vistas_promedio)}</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${f.color};"></div></div>
+              </div>`;
+          })
+          .join('');
+
+        // Recent IG Posts
+        document.getElementById('ig-recent').innerHTML = (alg.ultimas_publicaciones_ig || [])
+          .map(
+            (p) => `
+            <div class="row-card">
+              <div>
+                <div class="row-title"><span class="badge" style="margin-right:6px;">${p.tipo}</span> ${p.titulo}</div>
+                <div class="row-sub">Colaboración / Etiquetas: ${p.colab}</div>
+              </div>
+              <a href="${p.url}" target="_blank" rel="noopener">Abrir ↗</a>
+            </div>`
+          )
+          .join('');
+
+        // YT Episodes
+        document.getElementById('yt-episodes').innerHTML = (yt.episodios_publicos || [])
+          .map(
+            (ep) => `
+            <div class="row-card">
+              <div>
+                <div class="row-title">${ep.num} — ${ep.titulo}</div>
+                <div class="row-sub">${fmtNum(ep.vistas)} vistas</div>
+              </div>
+              <a href="${ep.url}" target="_blank" rel="noopener">Ver ↗</a>
+            </div>`
+          )
+          .join('');
+
+        // YT Top Shorts
+        const shorts = yt.top_shorts || [];
+        const maxS = Math.max(...shorts.map((s) => s.vistas || 0), 1);
+        document.getElementById('yt-shorts').innerHTML = shorts
+          .map((s) => {
+            const pct = Math.max(8, Math.round((s.vistas / maxS) * 100));
+            return `
+              <div class="bar-item">
+                <div class="bar-top">
+                  <span class="bar-name">${s.titulo}</span>
+                  <span class="bar-val">${fmtNum(s.vistas)} vistas</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:#38bdf8;"></div></div>
+              </div>`;
+          })
+          .join('');
+
+        // Next Batches
+        document.getElementById('next-batches').innerHTML = (alg.proximas_tandas || [])
+          .map(
+            (t) => `
+            <div class="row-card">
+              <div>
+                <div class="row-title"><span class="badge red" style="margin-right:8px;">#${t.prioridad}</span>${t.titulo}</div>
+                <div class="row-sub">${t.detalle}</div>
+              </div>
+            </div>`
+          )
+          .join('');
+      }
+
+      function renderRadar() {
+        const q = (document.getElementById('radar-search').value || '').toLowerCase().trim();
+        const tier = document.getElementById('radar-tier').value;
+        const filtered = allArtists.filter((a) => {
+          if (tier !== 'all' && (a.tier || '') !== tier) return false;
+          if (!q) return true;
+          return `${a.name || ''} ${a.ig || ''} ${a.tier || ''} ${a.genre || ''} ${a.note || ''} ${a.notes || ''}`.toLowerCase().includes(q);
         });
-        document.getElementById('kpi-artists').textContent = artists.length;
-        document.getElementById('artists-tbody').innerHTML = list
-          .map((a, idx) => {
-            const cls = a.level === 'Consolidado' ? 'consolidado' : a.level === 'Underground' ? 'underground' : 'crecimiento';
-            const handleClean = (a.ig || '').replace(/^@/, '').trim();
-            const igCell = handleClean
-              ? `<a href="https://www.instagram.com/${handleClean}/" target="_blank" style="font-family:'JetBrains Mono',monospace;color:var(--sand);text-decoration:none;">@${handleClean} ↗</a>`
-              : '-';
-            return `<tr>
-              <td><strong>${a.name}</strong></td>
-              <td><span class="pill ${cls}">${a.level}</span></td>
-              <td>${a.sub || '-'}</td>
-              <td>${igCell}</td>
-              <td>${a.source || '-'}</td>
-              <td><button class="btn-ghost" onclick="removeArtist(${idx})">Quitar</button></td>
-            </tr>`;
+        document.getElementById('radar-count').textContent = `${filtered.length} / ${allArtists.length} cuentas`;
+        document.getElementById('radar-body').innerHTML = filtered
+          .slice(0, 120)
+          .map((a) => {
+            const handle = (a.ig || '').replace(/^@/, '');
+            return `
+              <tr>
+                <td><strong>${a.name || handle}</strong></td>
+                <td>${handle ? `<a class="ig-link" href="https://www.instagram.com/${handle}/" target="_blank" rel="noopener">@${handle}</a>` : '--'}</td>
+                <td><span class="badge">${a.tier || a.genre || 'Escena CL'}</span></td>
+                <td style="color:var(--muted);">${a.note || a.notes || a.genre || ''}</td>
+              </tr>`;
           })
           .join('');
       }
 
-      window.removeArtist = (idx) => {
-        artists.splice(idx, 1);
-        save();
-        renderArtists();
-      };
+      document.getElementById('radar-search').addEventListener('input', renderRadar);
+      document.getElementById('radar-tier').addEventListener('change', renderRadar);
 
-      function renderReleases() {
-        document.getElementById('kpi-releases').textContent = releases.length;
-        document.getElementById('releases-tbody').innerHTML = releases
-          .map((r, i) => `<tr>
-            <td style="font-family:'JetBrains Mono',monospace;">${r.date}</td>
-            <td><strong>${r.artist}</strong></td>
-            <td>${r.title}</td>
-            <td><span class="pill consolidado">${r.format}</span></td>
-            <td style="font-family:'JetBrains Mono',monospace;color:var(--green);">${r.metrics || '-'}</td>
-            <td><button class="btn-ghost" onclick="toggleStatus(${i})">${r.status}</button></td>
-          </tr>`)
-          .join('');
+      async function loadAll(notify = false) {
+        const btn = document.getElementById('btn-refresh');
+        btn.disabled = true;
+        btn.textContent = '↻ Cargando...';
+        try {
+          const [analyticsPayload, statePayload] = await Promise.all([
+            fetchFresh('/api/analytics', './data/analytics.json'),
+            fetchFresh('/api/data', './data/state.json'),
+          ]);
+          renderAnalytics(analyticsPayload);
+          allArtists = Array.isArray(statePayload.artists) ? statePayload.artists : [];
+          const tierSel = document.getElementById('radar-tier');
+          const curTier = tierSel.value;
+          const tiers = [...new Set(allArtists.map((a) => a.tier).filter(Boolean))].sort();
+          tierSel.innerHTML = '<option value="all">Todas las categorías</option>' + tiers.map((t) => `<option value="${t}">${t}</option>`).join('');
+          tierSel.value = tiers.includes(curTier) ? curTier : 'all';
+          renderRadar();
+          if (notify) showToast('Datos actualizados en vivo ✓');
+        } catch (err) {
+          showToast('Error al cargar datos: ' + err.message, true);
+        } finally {
+          btn.disabled = false;
+          btn.textContent = '↻ Actualizar';
+        }
       }
 
-      window.toggleStatus = (i) => {
-        releases[i].status = releases[i].status === 'Publicado' ? 'Por publicar' : 'Publicado';
-        save();
-        renderReleases();
-      };
-
-      document.getElementById('form-artist').addEventListener('submit', (e) => {
-        e.preventDefault();
-        artists.unshift({
-          name: document.getElementById('a-name').value.trim(),
-          level: document.getElementById('a-level').value,
-          sub: document.getElementById('a-sub').value.trim(),
-          ig: document.getElementById('a-ig').value.trim(),
-          source: document.getElementById('a-source').value.trim(),
-        });
-        e.target.reset();
-        save();
-        renderArtists();
+      document.getElementById('btn-refresh').addEventListener('click', () => loadAll(true));
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') loadAll(false);
       });
 
-      document.getElementById('form-release').addEventListener('submit', (e) => {
-        e.preventDefault();
-        releases.unshift({
-          date: document.getElementById('r-date').value,
-          artist: document.getElementById('r-artist').value.trim(),
-          title: document.getElementById('r-title').value.trim(),
-          format: document.getElementById('r-format').value,
-          metrics: document.getElementById('r-metrics').value.trim() || 'Por medir',
-          status: 'Por publicar',
-        });
-        e.target.reset();
-        save();
-        renderReleases();
-      });
-
-      function downloadCSV(filename, rows) {
-        const keys = Object.keys(rows[0] || {});
-        const csv = [keys.join(','), ...rows.map((r) => keys.map((k) => `"${String(r[k] || '').replace(/"/g, '""')}"`).join(','))].join('\n');
-        const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
-        const a = document.createElement('a');
-        a.href = URL.createObjectURL(blob);
-        a.download = filename;
-        a.click();
-      }
-
-      document.getElementById('btn-export-artists').addEventListener('click', () => downloadCSV('radar_artistas_cl.csv', artists));
-      document.getElementById('btn-export-releases').addEventListener('click', () => downloadCSV('calendario_lanzamientos_cl.csv', releases));
-      document.getElementById('search-artist').addEventListener('input', renderArtists);
-      document.getElementById('filter-level').addEventListener('change', renderArtists);
-
-      const sidebar = document.getElementById('sidebar');
-      const backdrop = document.getElementById('sidebar-backdrop');
-      const toggleMenu = (open) => {
-        sidebar.classList.toggle('open', open);
-        backdrop.classList.toggle('open', open);
-      };
-      document.getElementById('btn-mobile-menu')?.addEventListener('click', () => toggleMenu(!sidebar.classList.contains('open')));
-      backdrop?.addEventListener('click', () => toggleMenu(false));
-
-      document.querySelectorAll('.nav-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.nav-btn').forEach((b) => b.classList.remove('active'));
-          btn.classList.add('active');
-          const view = btn.dataset.view;
-          ['radar', 'lanzamientos', 'fuentes', 'herramientas', 'leads', 'agenda', 'analytics'].forEach((v) => {
-            document.getElementById('view-' + v).classList.toggle('hidden', v !== view);
-          });
-          toggleMenu(false);
-          if (view === 'leads') loadLeads();
-          if (view === 'agenda') loadAgenda();
-          if (view === 'analytics') loadAnalytics();
-        });
-      });
-
-      async function loadAgenda() {
-        try {
-          const r = await fetch('./data/queue.json?t=' + Date.now(), { cache: 'no-store' });
-          if (!r.ok) return;
-          const d = await r.json();
-          document.getElementById('agenda-plan-tbody').innerHTML = (d.tomorrowPlan || [])
-            .map((p) => `<tr>
-              <td style="font-family:'JetBrains Mono',monospace;color:var(--sand);">${p.slot}</td>
-              <td>${p.item}</td>
-              <td><span class="pill ${p.status === 'PROGRAMADO' ? 'crecimiento' : p.status.includes('LISTO') ? 'consolidado' : 'underground'}">${p.status}</span></td>
-            </tr>`).join('');
-          document.getElementById('agenda-batch-grid').innerHTML = (d.gridReadyBatch || [])
-            .map((b) => `<div class="source-card">
-              <strong style="font-size:14px;">${b.title}</strong>
-              <span style="font-size:12px;color:var(--muted);">${b.handles}</span>
-              <a href="${b.file}" target="_blank">Ver / Descargar PNG ↗</a>
-            </div>`).join('');
-          document.getElementById('agenda-queue-tbody').innerHTML = (d.queue || [])
-            .slice().reverse()
-            .map((q) => `<tr>
-              <td style="font-family:'JetBrains Mono',monospace;">#${q.orden}</td>
-              <td><strong>${q.artista}</strong></td>
-              <td style="font-family:'JetBrains Mono',monospace;color:var(--sand);">${q.handle || '-'}</td>
-              <td><span class="pill consolidado">${(q.tipo || '').toUpperCase()}</span></td>
-              <td><span class="pill ${q.estado === 'PUBLICADO' ? 'crecimiento' : 'underground'}">${q.estado}</span></td>
-            </tr>`).join('');
-        } catch (_) {}
-      }
-      document.getElementById('btn-refresh-agenda').addEventListener('click', loadAgenda);
-
-      async function loadLeads() {
-        try {
-          const r = await Promise.resolve({ ok: false });
-          if (!r.ok) return;
-          const leads = await r.json();
-          const tb = document.getElementById('leads-tbody');
-          if (!leads.length) return;
-          tb.innerHTML = leads
-            .map((l) => `<tr>
-              <td style="font-family:'JetBrains Mono',monospace;">${(l.at || '').slice(0, 16).replace('T', ' ')}</td>
-              <td style="font-family:'JetBrains Mono',monospace;color:var(--sand);">${l.senderId || '-'}</td>
-              <td><span class="pill underground">${l.intent || 'DM'}</span></td>
-              <td>${l.text || '-'}</td>
-              <td>${l.link ? `<a href="${l.link}" target="_blank" style="color:var(--green);">Abrir link ↗</a>` : '-'}</td>
-              <td><span class="pill crecimiento">${l.status || 'Nuevo'}</span></td>
-            </tr>`)
-            .join('');
-        } catch (_) {}
-      }
-      document.getElementById('btn-refresh-leads').addEventListener('click', loadLeads);
-
-      async function loadAnalytics() {
-        try {
-          const r = await fetch('./data/analytics.json?t=' + Date.now(), { cache: 'no-store' });
-          if (!r.ok) return;
-          const { analytics, banco, liveCounts } = await r.json();
-          const m = analytics.metricas_snapshot || {};
-          const ytSnap = analytics.youtube_snapshot || {};
-          const lc = liveCounts || {};
-
-          document.getElementById('an-live-clock').textContent = '● En vivo ' + (lc.server_time || new Date().toLocaleTimeString('es-CL'));
-          document.getElementById('an-updated').textContent =
-            'Último corte: ' + (analytics.actualizado || '-') + ' · ' + (m.publicaciones_feed || 33) + ' posts IG · ' + (lc.radar_artistas_vivo || m.cuentas_en_radar || 212) + ' cuentas CL · ' + (m.estado_ig || '');
-          document.getElementById('an-followers').textContent = (m.seguidores_total ?? 0).toLocaleString('es-CL');
-          document.getElementById('an-followers-today').textContent = '+' + (m.seguidores_nuevos_hoy ?? 0) + ' seguidores en 24h';
-          document.getElementById('an-views').textContent = (m.vistas_totales_ig || m.vistas_solo_top5 || 0).toLocaleString('es-CL');
-          const vs = document.getElementById('an-views-sub');
-          if (vs) vs.textContent = 'Top 5: ' + (m.vistas_solo_top5 || 0).toLocaleString('es-CL') + ' · Orgánico 100%';
-          document.getElementById('an-inter').textContent = (m.interacciones_totales_cuenta ?? 0).toLocaleString('es-CL');
-          document.getElementById('an-noseg').textContent = (m.interacciones_no_seguidores_pct || 0) + '% No Seguidores · ' + (m.interacciones_reels_pct || 0) + '% Reels';
-          const reachEl = document.getElementById('an-reach');
-          if (reachEl) reachEl.textContent = (m.cuentas_alcanzadas || m.cuentas_que_interactuaron || 0).toLocaleString('es-CL');
-          const reachSub = document.getElementById('an-reach-sub');
-          if (reachSub) reachSub.textContent = (m.publicaciones_feed || 36) + ' posts en grilla · ' + (lc.radar_artistas_vivo || 212) + ' cuentas CL';
-
-          // YouTube exact KPIs
-          const ytSubsEl = document.getElementById('an-yt-subs');
-          if (ytSubsEl) ytSubsEl.textContent = (ytSnap.suscriptores || 28).toLocaleString('es-CL');
-          document.getElementById('an-yt-kpi').textContent = (ytSnap.vistas_48h || 1112).toLocaleString('es-CL');
-          document.getElementById('an-yt-sub').textContent = '1,073+ en Shorts · 20 en Episodios';
-          const ytHoursEl = document.getElementById('an-yt-hours');
-          if (ytHoursEl) ytHoursEl.textContent = (ytSnap.horas_reproduccion || 1.3) + ' h';
-          const ytCatEl = document.getElementById('an-yt-cat');
-          if (ytCatEl) ytCatEl.textContent = '3 Eps · ' + (ytSnap.shorts_empaquetados || 24) + ' Shorts';
-
-          // YouTube Top 5 Shorts Bar Chart
-          const ytShorts = ytSnap.top_shorts || [
-            { titulo: 'Galee Galee — ÉNFASIS (Lyric)', vistas: 539 },
-            { titulo: 'Galee Galee — DEJA (Lyric)', vistas: 311 },
-            { titulo: 'TOP 3 Canciones de Maiky MF', vistas: 88 },
-            { titulo: 'Piero 47 — VISAJE (Lyric)', vistas: 36 },
-            { titulo: 'Galee Galee — WITHOUT LIES', vistas: 24 },
-          ];
-          const maxYT = Math.max(...ytShorts.map((s) => s.vistas || 1), 1);
-          const ytBarsEl = document.getElementById('an-yt-shorts-bars');
-          if (ytBarsEl) {
-            ytBarsEl.innerHTML = ytShorts.map((s) => {
-              const pct = Math.max(5, Math.round(((s.vistas || 0) / maxYT) * 100));
-              return `<div>
-                <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;gap:6px;">
-                  <strong>${s.titulo}</strong>
-                  <span style="font-family:'JetBrains Mono',monospace;color:#ff3b5c;">${(s.vistas || 0).toLocaleString('es-CL')} vistas</span>
-                </div>
-                <div style="height:10px;background:rgba(255,255,255,0.08);border-radius:999px;overflow:hidden;">
-                  <div style="width:${pct}%;height:100%;background:linear-gradient(90deg,#ff0033,#f59e0b);border-radius:999px;"></div>
-                </div>
-              </div>`;
-            }).join('');
-          }
-
-          // Growth tracker ("En qué estamos subiendo")
-          const growthEl = document.getElementById('an-growth-list');
-          if (growthEl) {
-            const growthItems = analytics.en_que_estamos_subiendo || [
-              '📸 Instagram Seguidores: 77 → ' + (m.seguidores_total || 132) + ' (+' + (m.seguidores_nuevos_hoy || 55) + ' en 24h)',
-              '📸 Instagram Vistas Totales: 10,393 → ' + (m.vistas_totales_ig || 40000).toLocaleString('es-CL') + ' (x4 en 24h!)',
-              '▶ YouTube @elpasajecl: 0 → ' + (ytSnap.vistas_48h || 1112).toLocaleString('es-CL') + ' vistas en primeras 48h',
-              '🔥 Motor #1 IG: Guaracha & DJs + Listas Abiertas Emergentes + Posts 4:5 (91%-95% no seguidores)',
-              '🔥 Motor #1 YouTube: Shorts de Lyrics + Top 3 (1,073+ vistas en 24h)'
-            ];
-            growthEl.innerHTML = growthItems.map((g) => `<li>${g}</li>`).join('');
-          }
-
-          // Bar chart 1: Performance by Format
-          const fmts = analytics.rendimiento_por_formato || [];
-          const maxF = Math.max(...fmts.map((x) => x.vistas_promedio || 1), 1);
-          document.getElementById('an-format-bars').innerHTML = fmts.map((f) => {
-            const pct = Math.max(4, Math.round(((f.vistas_promedio || 0) / maxF) * 100));
-            return `<div>
-              <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;gap:6px;">
-                <strong>${f.formato}</strong>
-                <span style="font-family:'JetBrains Mono',monospace;color:${f.color || '#38bdf8'};">${(f.vistas_promedio || 0).toLocaleString('es-CL')} · ${f.nivel}</span>
-              </div>
-              <div style="height:10px;background:rgba(255,255,255,0.08);border-radius:999px;overflow:hidden;">
-                <div style="width:${pct}%;height:100%;background:${f.color || '#38bdf8'};border-radius:999px;"></div>
-              </div>
-            </div>`;
-          }).join('');
-
-          // Bar chart 2: Performance by Pillar
-          const pillars = analytics.rendimiento_por_pilar || [];
-          document.getElementById('an-pillar-bars').innerHTML = pillars.map((p) => {
-            return `<div>
-              <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;gap:6px;">
-                <strong>${p.pilar}</strong>
-                <span style="font-family:'JetBrains Mono',monospace;color:#f59e0b;">${p.score}/100</span>
-              </div>
-              <div style="height:10px;background:rgba(255,255,255,0.08);border-radius:999px;overflow:hidden;margin-bottom:2px;">
-                <div style="width:${p.score}%;height:100%;background:linear-gradient(90deg,#e63946,#f59e0b);border-radius:999px;"></div>
-              </div>
-              <div style="font-size:11px;color:var(--muted);">${p.nota}</div>
-            </div>`;
-          }).join('');
-
-          // Bar chart 3: Top 5 content
-          const top = analytics.top_5_contenido || [];
-          const maxV = Math.max(...top.map((x) => x.vistas || 1), 1);
-          document.getElementById('an-bars').innerHTML = top.map((item) => {
-            const pct = Math.round(((item.vistas || 0) / maxV) * 100);
-            return `<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:12px 14px;">
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px;flex-wrap:wrap;">
-                <strong>#${item.puesto} · [${item.tipo}] ${item.titulo}</strong>
-                <span style="font-family:'JetBrains Mono',monospace;color:#38bdf8;font-weight:700;">${(item.vistas || 0).toLocaleString('es-CL')} vistas · ${item.interacciones || 0} int. · +${item.seguidores_ganados || 0} seg.</span>
-              </div>
-              <div style="height:10px;background:rgba(255,255,255,0.1);border-radius:999px;overflow:hidden;margin-bottom:6px;">
-                <div style="width:${pct}%;height:100%;background:linear-gradient(90deg,#e63946,#38bdf8);"></div>
-              </div>
-              <div style="font-size:12px;color:var(--muted);">No seguidores: <strong style="color:#fff;">${item.no_seguidores_pct || 0}%</strong> · Espectadores: ${(item.espectadores || 0).toLocaleString('es-CL')} · Código: <a href="https://www.instagram.com/elpasaje.cl/${item.tipo.includes('Reel') ? 'reel' : 'p'}/${item.codigo}/" target="_blank" style="color:var(--sand);">${item.codigo} ↗</a></div>
-            </div>`;
-          }).join('');
-
-          // YouTube LIVE Box
-          document.getElementById('an-youtube-box').innerHTML = `
-            <div style="font-size:13px;line-height:1.65;">
-              <div><strong>Canal:</strong> <a href="${ytSnap.url || 'https://www.youtube.com/@elpasajecl'}" target="_blank">${ytSnap.handle || '@elpasajecl'} ↗</a> (${ytSnap.suscriptores || 27} suscriptores)</div>
-              <div><strong>Ep. #01 PUBLICADO:</strong> <a href="${ytSnap.episodio_1_url || 'https://youtu.be/0q_u3J6BHZc'}" target="_blank">Ver en YouTube ↗</a></div>
-              <div style="margin-top:8px;color:var(--sand);"><strong>Listos para subir en <code>exportar/youtube/</code>:</strong></div>
-              <ul style="padding-left:18px;margin-top:4px;color:#fff;">
-                ${(ytSnap.episodios_listos_para_subir || []).map((e) => `<li>${e}</li>`).join('')}
-                <li><strong>${lc.yt_shorts_listos || ytSnap.shorts_empaquetados || 33} YouTube Shorts</strong> renombrados con <code>#Shorts</code></li>
-              </ul>
-            </div>`;
-
-          // Ideas & Hooks Bank
-          const hooks = (banco.hooks_musica_cl || banco.hooks_virales_escena_cl || []).slice(0, 8);
-          const ideasExtra = (banco.tareas_manana_prioridad || []).map((t) => '🔥 ' + t.titulo);
-          document.getElementById('an-ideas-list').innerHTML = [...ideasExtra, ...hooks.map((h) => (typeof h === 'string' ? h : (h.adaptado || h.hook || h.titulo)))]
-            .slice(0, 10)
-            .map((txt) => `<li>${txt}</li>`).join('');
-
-          // Story-box Requests
-          const reqs = banco.pedidos_caja_historias_manana || [];
-          document.getElementById('an-requests-list').innerHTML = reqs
-            .map((rq) => `<li><strong>${rq.de || rq.handle || rq}</strong>${rq.pedido ? ' — ' + rq.pedido : ''}</li>`).join('') || '<li>@younghundred_, @elpalabreomaflaite, @achobeimusic × @dlionfreshh, @legendaryrichh, @3.2benji.black__</li>';
-
-          document.getElementById('an-scene-follows').innerHTML = (analytics.artistas_y_escena_que_siguieron_hoy || [])
-            .map((h) => `<span class="pill crecimiento" style="font-family:'JetBrains Mono',monospace;">${h}</span>`).join('');
-
-          document.getElementById('an-rules').innerHTML = (analytics.reglas_validadas_por_datos || [])
-            .map((r) => `<li>${r}</li>`).join('');
-        } catch (_) {}
-      }
-      document.getElementById('btn-refresh-analytics').addEventListener('click', loadAnalytics);
-      setInterval(loadAnalytics, 30000);
-
-      renderArtists();
-      renderReleases();
-      hydrateFromDisk();
-      loadAnalytics();
+      loadAll(false);
     </script>
   </body>
 </html>
