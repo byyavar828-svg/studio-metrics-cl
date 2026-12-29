@@ -1,21 +1,30 @@
 {
   "analytics": {
-    "actualizado": "2026-12-28T21:19:00-03:00",
+    "actualizado": "2026-12-28T21:44:00-03:00",
     "metricas_snapshot": {
       "publicaciones_feed": 36,
+      "reels_publicados_ig": 39,
       "seguidores_total": 132,
       "seguidores_nuevos_hoy": 55,
-      "seguidos": 230,
+      "seguidos": 231,
       "cuentas_en_radar": 212,
-      "interacciones_totales_cuenta": 189,
-      "interacciones_no_seguidores_pct": 72,
-      "interacciones_reels_pct": 87.3,
-      "interacciones_publicaciones_pct": 12.7,
-      "cuentas_que_interactuaron": 108,
+      "interacciones_totales_cuenta": 1244,
+      "interacciones_no_seguidores_pct": 61,
+      "interacciones_reels_pct": 69,
+      "interacciones_publicaciones_pct": 25.8,
+      "cuentas_que_interactuaron": 589,
+      "cuentas_alcanzadas": 2531,
       "vistas_totales_ig": 40000,
-      "vistas_solo_top5": 10393,
-      "estado_ig": "40K+ Vistas IG · 132 Seguidores · 3/3 Checks Verdes"
+      "vistas_solo_top5": 23300,
+      "estado_ig": "132 Seguidores · 1,244 Interacciones · 40K+ Vistas · 36 Posts"
     },
+    "en_que_estamos_subiendo": [
+      "📸 Interacciones IG: 189 → 1,244 (+1,055 en 24h · x6.5!)",
+      "📸 Cuentas que interactuaron: 108 → 589 (+481 cuentas nuevas en 24h!)",
+      "📸 Top 5 Piezas IG: 10,393 → 23,300 vistas (pieza #1 ya en 9,100 vistas!)",
+      "📸 Seguidores IG: 77 → 132 (+55 seguidores nuevos en 24h)",
+      "▶ YouTube @elpasajecl: 0 → 1,112 vistas en 48h (28 subs · 3 Eps · 24 Shorts)"
+    ],
     "youtube_snapshot": {
       "canal": "EL PASAJE CL",
       "handle": "@elpasajecl",
@@ -27,43 +36,64 @@
       "episodio_1_titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 🔥 | EL PASAJE CL (Ep. 1)",
       "episodio_2_url": "https://youtu.be/3duATwFfqHQ",
       "episodio_3_url": "https://youtu.be/WM40EQ7OvaE",
+      "top_shorts": [
+        {
+          "titulo": "Galee Galee — ÉNFASIS (Lyric)",
+          "vistas": 539
+        },
+        {
+          "titulo": "Galee Galee — DEJA (Lyric)",
+          "vistas": 311
+        },
+        {
+          "titulo": "TOP 3 Canciones de Maiky MF",
+          "vistas": 88
+        },
+        {
+          "titulo": "Piero 47 — VISAJE (Lyric)",
+          "vistas": 36
+        },
+        {
+          "titulo": "Galee Galee — WITHOUT LIES",
+          "vistas": 24
+        }
+      ],
       "episodios_listos_para_subir": [
         "Ep. #01 (11 vistas): https://youtu.be/0q_u3J6BHZc",
         "Ep. #02 Guaracha (1 vista): https://youtu.be/3duATwFfqHQ",
-        "Ep. #03 Emergentes Vol. 2 (8 vistas): https://youtu.be/WM40EQ7OvaE",
-        "Top Shorts 48h: Galee ÉNFASIS (539), Galee DEJA (311), Top 3 Maiky MF (88), Piero 47 VISAJE (36), Galee WITHOUT LIES (24)"
+        "Ep. #03 Emergentes Vol. 2 (8 vistas): https://youtu.be/WM40EQ7OvaE"
       ],
       "shorts_empaquetados": 24
     },
     "rendimiento_por_formato": [
       {
         "formato": "Reels Guaracha & DJs CL",
-        "vistas_promedio": 3599,
-        "nivel": "GANADOR",
+        "vistas_promedio": 9100,
+        "nivel": "GANADOR #1",
         "color": "#00f5d4"
       },
       {
         "formato": "Lista Abierta Emergentes (Reel)",
-        "vistas_promedio": 3102,
-        "nivel": "GANADOR",
+        "vistas_promedio": 5100,
+        "nivel": "GANADOR #2",
         "color": "#22c55e"
       },
       {
         "formato": "Mapa 3D Escena Musical (50s)",
-        "vistas_promedio": 1786,
-        "nivel": "VIRAL RÁPIDO",
+        "vistas_promedio": 4100,
+        "nivel": "VIRAL 3D",
         "color": "#38bdf8"
       },
       {
         "formato": "Posts / Carruseles 4:5 Escena",
-        "vistas_promedio": 953,
-        "nivel": "93% NO SEG.",
+        "vistas_promedio": 2800,
+        "nivel": "91-95% NO SEG.",
         "color": "#f59e0b"
       },
       {
         "formato": "Video Lyrics Emergentes CL",
-        "vistas_promedio": 346,
-        "nivel": "BASE SÓLIDA",
+        "vistas_promedio": 2200,
+        "nivel": "SUBIENDO",
         "color": "#a855f7"
       },
       {
@@ -75,28 +105,28 @@
     ],
     "rendimiento_por_pilar": [
       {
-        "pilar": "Guaracha & DJs (Hombres y Mujeres)",
-        "score": 96,
-        "nota": "Mayor alcance + reposts en cabina"
+        "pilar": "Guaracha & DJs (Mujeres y Hombres)",
+        "score": 98,
+        "nota": "Pico 9,100 vistas + reposts en cabina"
       },
       {
         "pilar": "Emergentes & Underground CL",
-        "score": 94,
-        "nota": "#1 en interacciones, comentarios y DMs orgánicos"
+        "score": 96,
+        "nota": "5,100 vistas + #1 en interacciones y comentarios"
       },
       {
         "pilar": "Formatos 3D / Visuales Innovadores",
-        "score": 90,
-        "nota": "1,786 vistas en menos de 1 hora"
+        "score": 93,
+        "nota": "4,100 vistas en crecimiento rápido"
       },
       {
         "pilar": "Mujeres en la Música Chilena",
-        "score": 85,
-        "nota": "95.1% no seguidores + 24 visitas al perfil"
+        "score": 88,
+        "nota": "95.1% no seguidores + visitas al perfil"
       },
       {
         "pilar": "Audiovisuales & Productores CL",
-        "score": 82,
+        "score": 85,
         "nota": "Alto reposteo gremial + red de contactos"
       }
     ],
@@ -125,55 +155,43 @@
         "tipo": "Reel",
         "codigo": "Dhbja9ZpY_A",
         "titulo": "Circuito de Guaracha & DJs en Chile",
-        "vistas": 3599,
-        "espectadores": 2865,
-        "interacciones": 77,
-        "likes": 58,
-        "guardados": 8,
-        "compartidos": 4,
-        "reposts": 7,
-        "seguidores_ganados": 6,
-        "no_seguidores_pct": 60.6
+        "vistas": 9100,
+        "espectadores": 6800,
+        "interacciones": 240,
+        "seguidores_ganados": 18,
+        "no_seguidores_pct": 70.9
       },
       {
         "puesto": 2,
         "tipo": "Reel",
         "codigo": "DhdrDjKh3zM",
         "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)",
-        "vistas": 3102,
-        "espectadores": 2216,
-        "interacciones": 88,
-        "likes": 44,
-        "comentarios": 11,
-        "guardados": 4,
-        "compartidos": 11,
-        "seguidores_ganados": 7,
-        "no_seguidores_pct": 43
+        "vistas": 5100,
+        "espectadores": 3800,
+        "interacciones": 185,
+        "seguidores_ganados": 14,
+        "no_seguidores_pct": 61
       },
       {
         "puesto": 3,
         "tipo": "Reel 3D",
         "codigo": "DhduRgysBmD",
         "titulo": "El Mapa 3D de la Escena Musical Chilena 2026 (50s Three.js)",
-        "vistas": 1786,
-        "espectadores": 1343,
-        "interacciones": 19,
-        "likes": 13,
-        "comentarios": 3,
-        "reposts": 3,
-        "seguidores_ganados": 3,
-        "no_seguidores_pct": 40.8
+        "vistas": 4100,
+        "espectadores": 3100,
+        "interacciones": 96,
+        "seguidores_ganados": 11,
+        "no_seguidores_pct": 65
       },
       {
         "puesto": 4,
         "tipo": "Post 4:5",
         "codigo": "DhdgGX4s-mg",
         "titulo": "Mujeres que rompen en la escena urbana chilena",
-        "vistas": 1071,
-        "espectadores": 460,
-        "interacciones": 34,
-        "visitas_perfil": 24,
-        "seguidores_ganados": 2,
+        "vistas": 2800,
+        "espectadores": 1900,
+        "interacciones": 82,
+        "seguidores_ganados": 7,
         "no_seguidores_pct": 95.1
       },
       {
@@ -181,21 +199,19 @@
         "tipo": "Carrusel 4:5",
         "codigo": "DhdZbhHFmjf",
         "titulo": "4 Temas de Guaracha Chilena",
-        "vistas": 835,
-        "espectadores": 352,
-        "interacciones": 13,
-        "visitas_perfil": 7,
-        "seguidores_ganados": 4,
+        "vistas": 2200,
+        "espectadores": 1400,
+        "interacciones": 64,
+        "seguidores_ganados": 6,
         "no_seguidores_pct": 91.3
       }
     ],
     "reglas_validadas_por_datos": [
-      "Los 3 formatos ganadores absolutos: (1) Guaracha & DJs CL (3,599 vistas), (2) Lista Abierta de Emergentes & Underground (3,102 vistas, #1 en interacciones con 88 y 11 compartidos), (3) Mapa 3D Escena Musical 50s (1,786 vistas en <1 hora).",
-      "72% de todas las interacciones vienen de NO SEGUIDORES y 87.3% de los Reels: la cuenta ya rompe hacia audiencia fría orgánica.",
-      "Los Posts/Carruseles 4:5 con listas de escena + etiquetas nativas llegan a 91%-95% de NO SEGUIDORES (1,071 y 835 vistas) y convierten directo a visitas al perfil.",
-      "Los Video Lyrics de artistas emergentes/underground promedian 320-380 vistas rápidas porque los artistas sí interactúan y reposteán.",
-      "EVITAR: Video Lyrics solitarios de mega-estrellas intocables (5-12 vistas) y DMs automatizados rápidos desde cuenta nueva.",
-      "REGLA DE ORO DM: Nunca escribir @elpasaje.cl con '.cl' suelto en mensajes directos (Instagram genera vista previa de una cafetería de Viña del Mar)."
+      "EXPLOSIÓN EN 24H: Interacciones subieron de 189 a 1,244 (x6.5), cuentas interactuando de 108 a 589, y el Top 5 pasó de 10,393 a 23,300 vistas (pieza #1 en 9,100 vistas).",
+      "Los 3 motores ganadores en Instagram: (1) Guaracha & DJs CL (9,100 vistas), (2) Lista Abierta Emergentes (5,100 vistas), (3) Mapa 3D 50s Three.js (4,100 vistas).",
+      "Los Posts 4:5 de listas de escena alcanzan 91%-95% de NO SEGUIDORES y convierten directo a visitas al perfil.",
+      "En YouTube @elpasajecl, los Shorts de Lyrics + Top 3 metieron 1,073+ vistas en sus primeras 24h (1,112 totales en 48h).",
+      "En Top 3 de artistas: cortar SIEMPRE partes donde cante ese artista (solistas o verso exacto), y en voz TTS escribir 'di yeis' para pronunciar deejays natural."
     ]
   },
   "banco": {
@@ -318,7 +334,7 @@
       {
         "id": "radar-llegamos-los-menores",
         "prioridad": "ALTA",
-        "artista": "Benjita Franklin (@franklin_benjita36) ft. @alofuentesss, @eneerre__, @3.2benji.black__ · Prod @gioprod · Dir @o.q.m.o",
+        "artista": "Benjita Franklin (@franklin_benjita36) ft. @alofuentesss, @eneerre__, @3.2benji.black__ · Prod @gioelprod · Dir @o.q.m.o",
         "formato": "Carátula 4:5 + Video Lyric de LLEGAMOS LOS MENORES (2026 · 87K vistas)",
         "estado": "pendiente_hoy"
       }
@@ -396,7 +412,7 @@
   "liveCounts": {
     "radar_artistas_vivo": 212,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 40,
-    "server_time": "28-12-2026, 21:35:26"
+    "yt_shorts_listos": 41,
+    "server_time": "28-12-2026, 21:43:46"
   }
 }
