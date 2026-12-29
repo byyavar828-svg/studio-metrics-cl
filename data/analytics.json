@@ -1,12 +1,13 @@
 {
   "analytics": {
-    "actualizado": "2026-12-28T22:01:00-03:00",
+    "actualizado": "2026-12-29T03:18:00-03:00",
     "metricas_snapshot": {
-      "publicaciones_feed": 36,
-      "reels_publicados_ig": 51,
-      "seguidores_total": 137,
-      "seguidores_nuevos_hoy": 60,
-      "seguidos": 233,
+      "publicaciones_feed": 42,
+      "filas_grilla": 14,
+      "reels_publicados_ig": 52,
+      "seguidores_total": 168,
+      "seguidores_nuevos_48h": 91,
+      "seguidos": 257,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "interacciones_no_seguidores_pct": 61,
@@ -16,15 +17,45 @@
       "cuentas_alcanzadas": 2531,
       "vistas_totales_ig": 40000,
       "vistas_solo_top5": 19953,
-      "estado_ig": "137 Seguidores · 51 Reels · 36 Posts · 1,244 Interacciones"
+      "estado_ig": "168 Seguidores · 42 Posts (14×3) · 52 Reels · 1,244 Interacciones"
     },
     "en_que_estamos_subiendo": [
-      "📸 Seguidores IG: 77 → 137 (+60 seguidores nuevos en 24h!)",
-      "📸 Interacciones IG: 189 → 1,244 (x6.5 en 24h · 589 cuentas interactuando!)",
-      "📸 Reel #1 (6 Emergentes): 3,102 → 9,226 vistas (25 reposts · 27 compartidos!)",
-      "📸 Reel #2 (Mapa 3D Pt 1): 1,786 → 5,157 vistas (x3 en 24h!)",
-      "📸 Reel #3 (Lyric Benji Black): 2,918 vistas en su primer día!",
-      "▶ YouTube @elpasajecl: 1,112 vistas en 48h · 28 subs · 3 Eps · 24 Shorts"
+      "📸 Seguidores IG: 77 → 168 (+91 seguidores reales en 48h!)",
+      "📸 Cuadrícula IG cuadrada en 42 posts exactos (14 filas de 3 ✅)",
+      "📸 Colaboraciones activas: @jacob.flyy y @djtrake_ ya aceptaron; invitados @dj.bizcochito, @el_jokerdj, @djsofiita y @maiky_mf",
+      "📸 Reel #1 (6 Emergentes): 9,226 vistas (25 reposts · 27 compartidos)",
+      "📸 Reel #2 (Mapa 3D Pt. 1): 5,157 vistas · Reel #3 (Benji Black): 2,918 vistas",
+      "▶ YouTube @elpasajecl: 1,112 vistas en 48h · 28 subs · 3 Eps 16:9 · 24 Shorts arriba"
+    ],
+    "ultimas_publicaciones_ig": [
+      {
+        "tipo": "Post 4:5",
+        "codigo": "DhhZ7ATs80F",
+        "titulo": "EL PASAJE DATA: Top 5 Maiky MF (2.39M+ vistas YT)",
+        "colab": "@maiky_mf",
+        "url": "https://www.instagram.com/p/DhhZ7ATs80F/"
+      },
+      {
+        "tipo": "Reel 9:16",
+        "codigo": "DhhZNUROzcU",
+        "titulo": "3 DJs Emergentes Seguidores (Bizcochito · El Joker · Sofiita)",
+        "colab": "@dj.bizcochito · @el_jokerdj · @djsofiita",
+        "url": "https://www.instagram.com/reel/DhhZNUROzcU/"
+      },
+      {
+        "tipo": "Post 4:5",
+        "codigo": "DhhDiuCBUCD",
+        "titulo": "EL PASAJE DATA: Top 5 Zaglulsito (292K+ vistas)",
+        "colab": "@zaglulsito",
+        "url": "https://www.instagram.com/p/DhhDiuCBUCD/"
+      },
+      {
+        "tipo": "Post 4:5",
+        "codigo": "DhhDUqdh_fr",
+        "titulo": "EL PASAJE DATA: Top 5 Guaracha Semana 22–28 Dic",
+        "colab": "Ranking semanal",
+        "url": "https://www.instagram.com/p/DhhDUqdh_fr/"
+      }
     ],
     "youtube_snapshot": {
       "canal": "EL PASAJE CL",
@@ -33,10 +64,26 @@
       "suscriptores": 28,
       "vistas_48h": 1112,
       "horas_reproduccion": 1.3,
-      "episodio_1_url": "https://youtu.be/0q_u3J6BHZc",
-      "episodio_1_titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 🔥 | EL PASAJE CL (Ep. 1)",
-      "episodio_2_url": "https://youtu.be/3duATwFfqHQ",
-      "episodio_3_url": "https://youtu.be/WM40EQ7OvaE",
+      "episodios_publicos": [
+        {
+          "num": "Ep. #01",
+          "titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026",
+          "vistas": 11,
+          "url": "https://youtu.be/0q_u3J6BHZc"
+        },
+        {
+          "num": "Ep. #02",
+          "titulo": "TOP 6 GUARACHA CHILENA & DJS EN VIVO 2026",
+          "vistas": 1,
+          "url": "https://youtu.be/3duATwFfqHQ"
+        },
+        {
+          "num": "Ep. #03",
+          "titulo": "TOP 10 EMERGENTES & CALLE CHILENA 2026 (VOL. 2)",
+          "vistas": 8,
+          "url": "https://youtu.be/WM40EQ7OvaE"
+        }
+      ],
       "top_shorts": [
         {
           "titulo": "Galee Galee — ÉNFASIS (Lyric)",
@@ -59,12 +106,7 @@
           "vistas": 24
         }
       ],
-      "episodios_listos_para_subir": [
-        "Ep. #01 (11 vistas): https://youtu.be/0q_u3J6BHZc",
-        "Ep. #02 Guaracha (1 vista): https://youtu.be/3duATwFfqHQ",
-        "Ep. #03 Emergentes Vol. 2 (8 vistas): https://youtu.be/WM40EQ7OvaE"
-      ],
-      "shorts_empaquetados": 24
+      "shorts_publicados": 24
     },
     "rendimiento_por_formato": [
       {
@@ -104,77 +146,23 @@
         "color": "#ef4444"
       }
     ],
-    "rendimiento_por_pilar": [
-      {
-        "pilar": "Emergentes & Underground CL",
-        "score": 99,
-        "nota": "9,226 vistas + 25 reposts + 27 compartidos"
-      },
-      {
-        "pilar": "Formatos 3D / Visuales Innovadores",
-        "score": 95,
-        "nota": "5,157 vistas y subiendo sin parar"
-      },
-      {
-        "pilar": "Video Lyrics de Emergentes Activos",
-        "score": 92,
-        "nota": "2,918 (Benji Black), 733 (Dlion×Achobei), 657 (Tayl0rkid)"
-      },
-      {
-        "pilar": "Guaracha & DJs (Mujeres y Hombres)",
-        "score": 88,
-        "nota": "901+ vistas + comunidad fiel en cabina"
-      },
-      {
-        "pilar": "Productores & Audiovisuales CL",
-        "score": 86,
-        "nota": "695 vistas + conversación activa en comentarios"
-      }
-    ],
-    "artistas_y_escena_que_siguieron_hoy": [
-      "@norambuenamusic",
-      "@dj.jemj",
-      "@bartolo_brr",
-      "@cexuardo",
-      "@shotbygs07",
-      "@kristtelo",
-      "@dj.jonax",
-      "@jppreciadoofficial",
-      "@moevzy.oficial",
-      "@baby.unick",
-      "@alofuentesss",
-      "@tayl0rkid",
-      "@7siciliano77",
-      "@dearbeba",
-      "@3.2benji.black__",
-      "@maiky_mf",
-      "@eneerre__",
-      "@yosse_quintana_oficial",
-      "@visioninmortal",
-      "@kisaki97_",
-      "@gioielloprod"
-    ],
     "top_5_contenido": [
       {
         "puesto": 1,
         "tipo": "Reel",
         "codigo": "DhdrDjKh3zM",
-        "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)",
+        "titulo": "6 Emergentes y Underground CL Luchándola 2026",
         "vistas": 9226,
-        "espectadores": 6800,
         "interacciones": 147,
-        "seguidores_ganados": 22,
         "no_seguidores_pct": 70.9
       },
       {
         "puesto": 2,
         "tipo": "Reel 3D",
         "codigo": "DhduRgysBmD",
-        "titulo": "El Mapa 3D de la Escena Musical Chilena 2026 (50s Three.js)",
+        "titulo": "El Mapa 3D de la Escena Musical Chilena 2026",
         "vistas": 5157,
-        "espectadores": 3900,
         "interacciones": 30,
-        "seguidores_ganados": 14,
         "no_seguidores_pct": 65
       },
       {
@@ -183,20 +171,16 @@
         "codigo": "Dhf__cGvygh",
         "titulo": "Benji Black — Jaja Pa Los Malotes (Video Lyric)",
         "vistas": 2918,
-        "espectadores": 2100,
         "interacciones": 85,
-        "seguidores_ganados": 12,
         "no_seguidores_pct": 72
       },
       {
         "puesto": 4,
         "tipo": "Reel",
         "codigo": "DhdlZjGhx_0",
-        "titulo": "3 Artistas Underground de Chile que suben sin freno 2026",
+        "titulo": "3 Artistas Underground de Chile que suben sin freno",
         "vistas": 1751,
-        "espectadores": 1250,
         "interacciones": 54,
-        "seguidores_ganados": 8,
         "no_seguidores_pct": 68
       },
       {
@@ -205,219 +189,39 @@
         "codigo": "DhdXyFihGKH",
         "titulo": "4 Temas de Guaracha Chilena que revientan hoy",
         "vistas": 901,
-        "espectadores": 680,
         "interacciones": 36,
-        "seguidores_ganados": 5,
         "no_seguidores_pct": 74
       }
     ],
-    "reglas_validadas_por_datos": [
-      "GANADOR ABSOLUTO #1: Listas Abiertas de Emergentes & Underground (9,226 vistas, 25 reposts, 27 compartidos, 16 comentarios).",
-      "GANADOR #2: Mapa 3D 50s Three.js (5,157 vistas y sigue creciendo).",
-      "GANADOR #3: Video Lyrics de Emergentes con comunidad hambrienta (Benji Black 2,918 · Dlion×Achobei 733 · Tayl0rkid 657 · Benjita Franklin 614 · Jacob Flyy 580).",
-      "PEDIDOS NUEVOS EN COMENTARIOS: @7siciliano77 (Dodge Ram), @yosse_quintana_oficial (prod), @visioninmortal, @kisaki97_, @tinxo__, @xanderonice, @babyfazu23.",
-      "EVITAR: Mega-estrellas solas que no reposteán + revisar siempre que el audio salga nítido y normalizado (-14 LUFS)."
-    ]
-  },
-  "banco": {
-    "marca": "@elpasaje.cl",
-    "enfoque": "100% Música Chilena (Artistas, Underground, Mujeres CL, Guaracha/DJs, Productores y Directores Audiovisuales)",
-    "actualizado": "2026-12-27",
-    "hooks_musica_cl": [
+    "proximas_tandas": [
       {
-        "id": 1,
-        "base": "Nadie está hablando de esto",
-        "adaptado": "Nadie está hablando de los directores audiovisuales que están haciendo que los videos chilenos se vean de película."
+        "prioridad": "01",
+        "titulo": "Tanda 3 Posts 4:5 — EL PASAJE DATA · Spotify First",
+        "detalle": "@zaglulsito + @3.2benji.black__ + Guaracha CL (abre fila 15 completa)"
       },
       {
-        "id": 2,
-        "base": "Ojalá me lo hubieran dicho",
-        "adaptado": "Ojalá me hubieran dicho antes que estos 5 productores chilenos hicieron casi todos tus temas favoritos."
+        "prioridad": "02",
+        "titulo": "Tanda 3 Reels DJs Seguidores con Colaboración",
+        "detalle": "@joseignaci0.__dj · @abito.cl · @djmartinignacio / @dj.korsito"
       },
       {
-        "id": 3,
-        "base": "Déjame ahorrarte tiempo",
-        "adaptado": "Déjame ahorrarte horas buscando música nueva: estos 5 estrenos chilenos de 2026 van directo a tu playlist."
+        "prioridad": "03",
+        "titulo": "Subir lote de Shorts nuevos a YouTube Studio",
+        "detalle": "74 Shorts .mp4 listos en exportar/youtube/shorts/"
       },
       {
-        "id": 4,
-        "base": "La verdad, aunque duela",
-        "adaptado": "Te voy a decir la verdad aunque duela: sin un buen director audiovisual y un buen beatmaker, tu tema se queda en 200 vistas."
-      },
-      {
-        "id": 5,
-        "base": "Agárrate de mi mano",
-        "adaptado": "Agárrate para lo que viene en la guaracha chilena este 2027: estos 4 DJs ya se tomaron las discos."
-      },
-      {
-        "id": 6,
-        "base": "Igual y no estás de acuerdo",
-        "adaptado": "Igual no estás de acuerdo conmigo, pero el underground chileno hoy está sonando más fresco que el Top 50."
-      },
-      {
-        "id": 7,
-        "base": "Me acabo de dar cuenta",
-        "adaptado": "Me acabo de dar cuenta de un detalle en los últimos 3 videoclips virales de Chile que casi nadie vio."
-      },
-      {
-        "id": 8,
-        "base": "De X a X en tanto tiempo",
-        "adaptado": "Cómo el sonido urbano y la guaracha chilena pasaron de sonar en pasajes a dominar rankings enteros en menos de un año."
-      },
-      {
-        "id": 9,
-        "base": "Esto no te va a gustar",
-        "adaptado": "Esto no te va a gustar si eres artista emergente, pero el 80% se cae en el mismo error al lanzar su videoclip."
-      },
-      {
-        "id": 10,
-        "base": "¿Te has dado cuenta de que...?",
-        "adaptado": "¿Te has dado cuenta de que las mujeres en Chile están sacando los conceptos visuales más duros de 2026?"
-      }
-    ],
-    "reels_virales_listos": [
-      {
-        "id": "reel_iq_escena_flashcards",
-        "formato": "IQ Escena / Flashcards Pause-Bait (Ref Video 3)",
-        "titulo": "IQ Urbano Chileno: ¿Sabes quién está detrás de cada hit?",
-        "hook": "Vamos a ver si realmente sabes de música chilena: 10 nombres detrás de los hits.",
-        "mecanismo": "10 tarjetas densas estilo pizarra blanco/negro a 1.5s c/u (Artista/Productor/Audiovisual + Hit + Clave) para disparar pausas y guardados.",
-        "cta": "Guárdalo si conocías menos de 7 y comenta cuántos acertaste."
-      },
-      {
-        "id": "reel_iceberg_detras_de_camara",
-        "formato": "Iceberg / 5 Niveles (Ref Video 2)",
-        "titulo": "El Iceberg de los Productores y Audiovisuales en Chile",
-        "hook": "5 niveles de gente detrás de cámara que hacen posible el urbano chileno — del Nivel 1 al Nivel Dios.",
-        "mecanismo": "Barra superior de 5 niveles + cortes de videoclips reales + alternancia oscuro/blanco.",
-        "cta": "Comenta EQUIPO y te etiquetamos en la Parte 2 de productores y directores."
-      },
-      {
-        "id": "reel_lista_abierta_10_temas",
-        "formato": "Lista Abierta 1-10 (Ref Video 1)",
-        "titulo": "10 temas chilenos de 2026 que no pueden faltar en tu playlist",
-        "hook": "Estos son 10 temas chilenos de 2026 que siempre prenden.",
-        "mecanismo": "Lista fija numerada 1-10 a la izquierda llenándose al ritmo de snippets de 2.5s de cada canción.",
-        "cta": "Comenta PLAYLIST y te mandamos la lista completa."
-      },
-      {
-        "id": "reel_faceless_timeline_hit",
-        "formato": "Faceless Motion Graphics / Timeline DAW (Ref Video 4)",
-        "titulo": "Anatomía de un hit chileno: Beat + Voz + Dirección Visual",
-        "hook": "Así se arma un lanzamiento chileno que pasa de 0 a viral en 24 horas.",
-        "mecanismo": "Estética de timeline real (beat.wav, voz.mp3, color_grade.mp4) + cajas tipo Figma + drops reales.",
-        "cta": "Mándaselo a tu productor o director audiovisual de confianza."
-      }
-    ],
-    "tandas_posts_4_5": [
-      {
-        "tanda": "Tanda A — 3 Carátulas de Singles (4:5)",
-        "items": [
-          "CARÁTULA · @akribb — partedemipartedeti (2026)",
-          "CARÁTULA · @soulfia — SUPERESTRELLA (2026)",
-          "CARÁTULA · @loyaltty.cl — GUARACHEETAH"
-        ]
-      },
-      {
-        "tanda": "Tanda B — 3 Fichas / Carruseles de Escena & Behind The Scenes (4:5)",
-        "items": [
-          "CARRUSEL · Los Productores que están definiendo el sonido CL 2026 (@_taiko, @magicenelbeat, @cexuardo, @tripper.als, @symphony.als)",
-          "CARRUSEL · Directores Audiovisuales que subieron el nivel del videoclip en Chile (@ignaciocruzenefilms, @enefilms, @by.yavar, @pepegarrido, @shotbygs07, @g27percy)",
-          "CARRUSEL · 5 DJs de Guaracha que mandan en las discos de Chile (@djnemj, @djdiegopablo, @djtrake_, @norambuenamusic, @dj.jonax)"
-        ]
-      }
-    ],
-    "tareas_hoy_prioridad": [
-      {
-        "id": "dm-maiky-top3",
-        "prioridad": "ALTA (Pedido directo por DM)",
-        "artista": "Maiky MF (@maiky_mf)",
-        "formato": "Reel Viral dedicado (Top 3 Canciones de Maiky MF con pedacitos reales + voz IA + etiqueta nativa)",
-        "estado": "pendiente_hoy",
-        "nota": "Maiky MF escribió al DM tras ver nuestro Reel 3 Underground Subiendo Sin Freno pidiendo un Top 3 solo de sus canciones."
-      },
-      {
-        "id": "radar-llegamos-los-menores",
-        "prioridad": "ALTA",
-        "artista": "Benjita Franklin (@franklin_benjita36) ft. @alofuentesss, @eneerre__, @3.2benji.black__ · Prod @gioelprod · Dir @o.q.m.o",
-        "formato": "Carátula 4:5 + Video Lyric de LLEGAMOS LOS MENORES (2026 · 87K vistas)",
-        "estado": "pendiente_hoy"
-      }
-    ],
-    "tareas_manana_prioridad": [
-      {
-        "id": "top3-benjiblack",
-        "formato": "Reel / Post 4:5",
-        "titulo": "Top 3 Canciones de Benji Black (@3.2benji.black__)",
-        "nota": "Con pedacitos reales + etiqueta nativa"
-      },
-      {
-        "id": "3-artistas-rompiendo",
-        "formato": "Reel / Post 4:5",
-        "titulo": "3 Artistas Emergentes que la Están Rompiendo en Chile",
-        "nota": "Rotación fresca sin repetir temas de hoy"
-      },
-      {
-        "id": "3-videoclips-mas-visitas",
-        "formato": "Reel / Post 4:5",
-        "titulo": "3 Videoclips Chilenos con Más Visitas",
-        "nota": "Destacando tanto a los artistas como a los directores audiovisuales"
-      },
-      {
-        "id": "reel-3d-parte2",
-        "formato": "Reel 3D Three.js (50s) — Formato Ganador (#3 con 1,786 vistas en <1h)",
-        "titulo": "El Mapa 3D de la Escena Musical Chilena — Parte 2 (caras y canciones 100% nuevas)",
-        "nota": "Incluye nuevos emergentes, mujeres, DJs guaracha (hombres y mujeres), productores y audiovisuales (@raki_omega, @3.2benji.black__, @riki_lah, @g27hashim, etc.)"
-      },
-      {
-        "id": "rave-v2-djs-guaracha",
-        "formato": "Reels 1-por-1 Estilo El Pasaje Rave v2 (DJs Guaracha hombres y mujeres con sus sets)",
-        "titulo": "Tanda DJs Guaracha CL 1-por-1 (Sets en vivo)",
-        "nota": "Evolución visual 100% firma EL PASAJE CL (sin nombres de terceros). Sumar a @joseto__dj."
-      },
-      {
-        "id": "versus-mezclas-raras-pt1",
-        "formato": "Reel / YouTube Short — '[Carátula Tema A] VS [?]' → 'Atentos al cambio 👀' → Revelación Tema B",
-        "titulo": "Tal Tema VS Tal Tema · Mezclas & Versus de la Escena CL (Pt. 1)",
-        "nota": "Inspirado en @joseto__dj ('Mezclas raras que funcionan · ¿Pega o no pega?'). Dos versiones: (1) Mashup/transición DJ clásico vs underground/guaracha CL, (2) Versus directo de 2 temazos chilenos para explotar comentarios."
-      }
-    ],
-    "expansion_youtube_largo": {
-      "idea": "Canal YouTube EL PASAJE CL — Videos Largos 16:9 (4 a 8 min): Top 10 / Top 15 Canciones Urbanas, Underground, Mujeres y Guaracha de Chile",
-      "sinergia": "Cada video largo de YouTube se recorta en 3 a 5 Reels/Shorts verticales para Instagram y TikTok (1 producción alimenta 3 plataformas).",
-      "primeros_episodios": [
-        "TOP 15 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 (Que nadie puede saltarse)",
-        "TOP 10 SETS & TEMAS DE GUARACHA CHILENA QUE REVIENTAN LAS DISCOS",
-        "TOP 10 VIDEOCLIPS CHILENOS MEJOR DIRIGIDOS DEL AÑO (Especial Audiovisuales CL)"
-      ]
-    },
-    "pedidos_caja_historias_manana": [
-      {
-        "de": "@younghundred_",
-        "pedido": "Video Lyric de @younghundred_"
-      },
-      {
-        "de": "@elpalabreomaflaite",
-        "pedido": "Video Lyric de @elpalabreomaflaite"
-      },
-      {
-        "de": "@achobeimusic",
-        "pedido": "Video Lyric de @achobeimusic × @dlionfreshh"
-      },
-      {
-        "de": "@legendaryrichh",
-        "pedido": "Video Lyric de @legendaryrichh"
-      },
-      {
-        "de": "@21newmozs",
-        "pedido": "Top 3 / Video Lyric de Benji Black (@3.2benji.black__)"
+        "prioridad": "04",
+        "titulo": "Rehacer Lyrics solistas verificados",
+        "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
     ]
   },
   "liveCounts": {
-    "radar_artistas_vivo": 212,
+    "radar_artistas_vivo": 211,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 46,
-    "server_time": "28-12-2026, 22:01:07"
+    "yt_shorts_listos": 74,
+    "posts_ig_generados": 47,
+    "synced_at": "29-12-2026, 03:17:56",
+    "synced_iso": "2026-12-29T06:17:56.703Z"
   }
 }
