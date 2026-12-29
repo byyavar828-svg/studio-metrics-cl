@@ -1,13 +1,13 @@
 {
   "analytics": {
-    "actualizado": "2026-12-28T21:44:00-03:00",
+    "actualizado": "2026-12-28T22:01:00-03:00",
     "metricas_snapshot": {
       "publicaciones_feed": 36,
-      "reels_publicados_ig": 39,
-      "seguidores_total": 132,
-      "seguidores_nuevos_hoy": 55,
-      "seguidos": 231,
-      "cuentas_en_radar": 212,
+      "reels_publicados_ig": 51,
+      "seguidores_total": 137,
+      "seguidores_nuevos_hoy": 60,
+      "seguidos": 233,
+      "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "interacciones_no_seguidores_pct": 61,
       "interacciones_reels_pct": 69,
@@ -15,15 +15,16 @@
       "cuentas_que_interactuaron": 589,
       "cuentas_alcanzadas": 2531,
       "vistas_totales_ig": 40000,
-      "vistas_solo_top5": 23300,
-      "estado_ig": "132 Seguidores · 1,244 Interacciones · 40K+ Vistas · 36 Posts"
+      "vistas_solo_top5": 19953,
+      "estado_ig": "137 Seguidores · 51 Reels · 36 Posts · 1,244 Interacciones"
     },
     "en_que_estamos_subiendo": [
-      "📸 Interacciones IG: 189 → 1,244 (+1,055 en 24h · x6.5!)",
-      "📸 Cuentas que interactuaron: 108 → 589 (+481 cuentas nuevas en 24h!)",
-      "📸 Top 5 Piezas IG: 10,393 → 23,300 vistas (pieza #1 ya en 9,100 vistas!)",
-      "📸 Seguidores IG: 77 → 132 (+55 seguidores nuevos en 24h)",
-      "▶ YouTube @elpasajecl: 0 → 1,112 vistas en 48h (28 subs · 3 Eps · 24 Shorts)"
+      "📸 Seguidores IG: 77 → 137 (+60 seguidores nuevos en 24h!)",
+      "📸 Interacciones IG: 189 → 1,244 (x6.5 en 24h · 589 cuentas interactuando!)",
+      "📸 Reel #1 (6 Emergentes): 3,102 → 9,226 vistas (25 reposts · 27 compartidos!)",
+      "📸 Reel #2 (Mapa 3D Pt 1): 1,786 → 5,157 vistas (x3 en 24h!)",
+      "📸 Reel #3 (Lyric Benji Black): 2,918 vistas en su primer día!",
+      "▶ YouTube @elpasajecl: 1,112 vistas en 48h · 28 subs · 3 Eps · 24 Shorts"
     ],
     "youtube_snapshot": {
       "canal": "EL PASAJE CL",
@@ -67,34 +68,34 @@
     },
     "rendimiento_por_formato": [
       {
-        "formato": "Reels Guaracha & DJs CL",
-        "vistas_promedio": 9100,
-        "nivel": "GANADOR #1",
-        "color": "#00f5d4"
-      },
-      {
         "formato": "Lista Abierta Emergentes (Reel)",
-        "vistas_promedio": 5100,
-        "nivel": "GANADOR #2",
+        "vistas_promedio": 9226,
+        "nivel": "GANADOR #1",
         "color": "#22c55e"
       },
       {
         "formato": "Mapa 3D Escena Musical (50s)",
-        "vistas_promedio": 4100,
-        "nivel": "VIRAL 3D",
+        "vistas_promedio": 5157,
+        "nivel": "GANADOR #2",
         "color": "#38bdf8"
       },
       {
-        "formato": "Posts / Carruseles 4:5 Escena",
-        "vistas_promedio": 2800,
-        "nivel": "91-95% NO SEG.",
-        "color": "#f59e0b"
+        "formato": "Video Lyrics Emergentes (Benji Black)",
+        "vistas_promedio": 2918,
+        "nivel": "EXPLOSIVO",
+        "color": "#a855f7"
       },
       {
-        "formato": "Video Lyrics Emergentes CL",
-        "vistas_promedio": 2200,
-        "nivel": "SUBIENDO",
-        "color": "#a855f7"
+        "formato": "Top 3 Underground Subiendo",
+        "vistas_promedio": 1751,
+        "nivel": "GANADOR",
+        "color": "#00f5d4"
+      },
+      {
+        "formato": "Guaracha & DJs / Productores",
+        "vistas_promedio": 901,
+        "nivel": "BASE SÓLIDA",
+        "color": "#f59e0b"
       },
       {
         "formato": "Lyrics Mega-Estrellas Solos",
@@ -105,29 +106,29 @@
     ],
     "rendimiento_por_pilar": [
       {
-        "pilar": "Guaracha & DJs (Mujeres y Hombres)",
-        "score": 98,
-        "nota": "Pico 9,100 vistas + reposts en cabina"
-      },
-      {
         "pilar": "Emergentes & Underground CL",
-        "score": 96,
-        "nota": "5,100 vistas + #1 en interacciones y comentarios"
+        "score": 99,
+        "nota": "9,226 vistas + 25 reposts + 27 compartidos"
       },
       {
         "pilar": "Formatos 3D / Visuales Innovadores",
-        "score": 93,
-        "nota": "4,100 vistas en crecimiento rápido"
+        "score": 95,
+        "nota": "5,157 vistas y subiendo sin parar"
       },
       {
-        "pilar": "Mujeres en la Música Chilena",
+        "pilar": "Video Lyrics de Emergentes Activos",
+        "score": 92,
+        "nota": "2,918 (Benji Black), 733 (Dlion×Achobei), 657 (Tayl0rkid)"
+      },
+      {
+        "pilar": "Guaracha & DJs (Mujeres y Hombres)",
         "score": 88,
-        "nota": "95.1% no seguidores + visitas al perfil"
+        "nota": "901+ vistas + comunidad fiel en cabina"
       },
       {
-        "pilar": "Audiovisuales & Productores CL",
-        "score": 85,
-        "nota": "Alto reposteo gremial + red de contactos"
+        "pilar": "Productores & Audiovisuales CL",
+        "score": 86,
+        "nota": "695 vistas + conversación activa en comentarios"
       }
     ],
     "artistas_y_escena_que_siguieron_hoy": [
@@ -147,71 +148,75 @@
       "@dearbeba",
       "@3.2benji.black__",
       "@maiky_mf",
-      "@eneerre__"
+      "@eneerre__",
+      "@yosse_quintana_oficial",
+      "@visioninmortal",
+      "@kisaki97_",
+      "@gioielloprod"
     ],
     "top_5_contenido": [
       {
         "puesto": 1,
         "tipo": "Reel",
-        "codigo": "Dhbja9ZpY_A",
-        "titulo": "Circuito de Guaracha & DJs en Chile",
-        "vistas": 9100,
+        "codigo": "DhdrDjKh3zM",
+        "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)",
+        "vistas": 9226,
         "espectadores": 6800,
-        "interacciones": 240,
-        "seguidores_ganados": 18,
+        "interacciones": 147,
+        "seguidores_ganados": 22,
         "no_seguidores_pct": 70.9
       },
       {
         "puesto": 2,
-        "tipo": "Reel",
-        "codigo": "DhdrDjKh3zM",
-        "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)",
-        "vistas": 5100,
-        "espectadores": 3800,
-        "interacciones": 185,
-        "seguidores_ganados": 14,
-        "no_seguidores_pct": 61
-      },
-      {
-        "puesto": 3,
         "tipo": "Reel 3D",
         "codigo": "DhduRgysBmD",
         "titulo": "El Mapa 3D de la Escena Musical Chilena 2026 (50s Three.js)",
-        "vistas": 4100,
-        "espectadores": 3100,
-        "interacciones": 96,
-        "seguidores_ganados": 11,
+        "vistas": 5157,
+        "espectadores": 3900,
+        "interacciones": 30,
+        "seguidores_ganados": 14,
         "no_seguidores_pct": 65
       },
       {
+        "puesto": 3,
+        "tipo": "Reel Lyric",
+        "codigo": "Dhf__cGvygh",
+        "titulo": "Benji Black — Jaja Pa Los Malotes (Video Lyric)",
+        "vistas": 2918,
+        "espectadores": 2100,
+        "interacciones": 85,
+        "seguidores_ganados": 12,
+        "no_seguidores_pct": 72
+      },
+      {
         "puesto": 4,
-        "tipo": "Post 4:5",
-        "codigo": "DhdgGX4s-mg",
-        "titulo": "Mujeres que rompen en la escena urbana chilena",
-        "vistas": 2800,
-        "espectadores": 1900,
-        "interacciones": 82,
-        "seguidores_ganados": 7,
-        "no_seguidores_pct": 95.1
+        "tipo": "Reel",
+        "codigo": "DhdlZjGhx_0",
+        "titulo": "3 Artistas Underground de Chile que suben sin freno 2026",
+        "vistas": 1751,
+        "espectadores": 1250,
+        "interacciones": 54,
+        "seguidores_ganados": 8,
+        "no_seguidores_pct": 68
       },
       {
         "puesto": 5,
-        "tipo": "Carrusel 4:5",
-        "codigo": "DhdZbhHFmjf",
-        "titulo": "4 Temas de Guaracha Chilena",
-        "vistas": 2200,
-        "espectadores": 1400,
-        "interacciones": 64,
-        "seguidores_ganados": 6,
-        "no_seguidores_pct": 91.3
+        "tipo": "Reel",
+        "codigo": "DhdXyFihGKH",
+        "titulo": "4 Temas de Guaracha Chilena que revientan hoy",
+        "vistas": 901,
+        "espectadores": 680,
+        "interacciones": 36,
+        "seguidores_ganados": 5,
+        "no_seguidores_pct": 74
       }
     ],
     "reglas_validadas_por_datos": [
-      "EXPLOSIÓN EN 24H: Interacciones subieron de 189 a 1,244 (x6.5), cuentas interactuando de 108 a 589, y el Top 5 pasó de 10,393 a 23,300 vistas (pieza #1 en 9,100 vistas).",
-      "Los 3 motores ganadores en Instagram: (1) Guaracha & DJs CL (9,100 vistas), (2) Lista Abierta Emergentes (5,100 vistas), (3) Mapa 3D 50s Three.js (4,100 vistas).",
-      "Los Posts 4:5 de listas de escena alcanzan 91%-95% de NO SEGUIDORES y convierten directo a visitas al perfil.",
-      "En YouTube @elpasajecl, los Shorts de Lyrics + Top 3 metieron 1,073+ vistas en sus primeras 24h (1,112 totales en 48h).",
-      "En Top 3 de artistas: cortar SIEMPRE partes donde cante ese artista (solistas o verso exacto), y en voz TTS escribir 'di yeis' para pronunciar deejays natural."
+      "GANADOR ABSOLUTO #1: Listas Abiertas de Emergentes & Underground (9,226 vistas, 25 reposts, 27 compartidos, 16 comentarios).",
+      "GANADOR #2: Mapa 3D 50s Three.js (5,157 vistas y sigue creciendo).",
+      "GANADOR #3: Video Lyrics de Emergentes con comunidad hambrienta (Benji Black 2,918 · Dlion×Achobei 733 · Tayl0rkid 657 · Benjita Franklin 614 · Jacob Flyy 580).",
+      "PEDIDOS NUEVOS EN COMENTARIOS: @7siciliano77 (Dodge Ram), @yosse_quintana_oficial (prod), @visioninmortal, @kisaki97_, @tinxo__, @xanderonice, @babyfazu23.",
+      "EVITAR: Mega-estrellas solas que no reposteán + revisar siempre que el audio salga nítido y normalizado (-14 LUFS)."
     ]
   },
   "banco": {
@@ -412,7 +417,7 @@
   "liveCounts": {
     "radar_artistas_vivo": 212,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 41,
-    "server_time": "28-12-2026, 21:43:46"
+    "yt_shorts_listos": 46,
+    "server_time": "28-12-2026, 22:01:07"
   }
 }
