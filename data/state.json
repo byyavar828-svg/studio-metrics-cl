@@ -2,6 +2,15 @@
   "brand": "EL PASAJE CL",
   "artists": [
     {
+      "id": "add-diego-mdc",
+      "name": "Diego MDC",
+      "ig": "@diego_m_d_c",
+      "tier": "Underground CL",
+      "genre": "Urbano / Trap CL",
+      "city": "La Caro, Santiago",
+      "note": "Handle oficial verificado @diego_m_d_c (NO @diego_mdc) · 66.2K+ Spotify · Muero de Ganas, Prada, 4 Babys, K&D, Nagasaki"
+    },
+    {
       "id": "add-21newmozs",
       "name": "21Newmozs",
       "ig": "@21newmozs",
@@ -1381,7 +1390,12 @@
       "level": "Underground",
       "sub": "Trap / Las Trenches (22.3K IG)",
       "ig": "@eluneeeeeey",
-      "source": "Circuito Underground CL"
+      "source": "Circuito Underground CL",
+      "id": "add-eluneeeeeey",
+      "tier": "Underground CL",
+      "genre": "Urbano / Trap CL",
+      "city": "Puente Alto, Santiago",
+      "note": "Las Trench · 44.7K+ Spotify×YT · Escuchando al Galee, Kiero Mah, Puente City, Gracias a Dios"
     },
     {
       "name": "Johandela17",
