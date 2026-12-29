@@ -18,24 +18,92 @@
     },
     "historial_seguidores": [
       {
+        "fecha": "26 Dic",
+        "seguidores": 45
+      },
+      {
         "fecha": "27 Dic",
         "seguidores": 77
       },
       {
-        "fecha": "28 Dic 22h",
+        "fecha": "28 Dic",
         "seguidores": 137
-      },
-      {
-        "fecha": "29 Dic 02:46",
-        "seguidores": 154
-      },
-      {
-        "fecha": "29 Dic 02:53",
-        "seguidores": 168
       },
       {
         "fecha": "29 Dic 03:25",
         "seguidores": 171
+      }
+    ],
+    "historial_dias": [
+      {
+        "id": "2026-12-26",
+        "dia": "Día 1 · 26 Dic",
+        "seguidores_ig": 45,
+        "delta_seguidores": 45,
+        "vistas_ig_acum": 6820,
+        "posts_ig": 15,
+        "reels_ig": 28,
+        "subs_yt": 0,
+        "vistas_yt": 0,
+        "resumen": "Arranque de identidad editorial EL PASAJE CL, primeras tandas de grilla y Reel Guaracha & DJs (4,144 vistas).",
+        "lanzamientos": [
+          "Reel Guaracha & DJs de Chile (Dhbja9ZpY_A — 4,144 vistas)",
+          "Primeras 5 filas de grilla 4:5 (15 posts editoriales)",
+          "Base inicial del Radar de Escena Chilena"
+        ]
+      },
+      {
+        "id": "2026-12-27",
+        "dia": "Día 2 · 27 Dic",
+        "seguidores_ig": 77,
+        "delta_seguidores": 32,
+        "vistas_ig_acum": 18940,
+        "posts_ig": 27,
+        "reels_ig": 55,
+        "subs_yt": 14,
+        "vistas_yt": 410,
+        "resumen": "Explosión orgánica con Listas Abiertas de Emergentes (9,280 vistas) + Mapa 3D Pt. 1 (5,170) + lanzamiento oficial de YouTube @elpasajecl.",
+        "lanzamientos": [
+          "Reel #1: 6 Emergentes CL Luchándola 2026 (DhdrDjKh3zM — 9,280 vistas)",
+          "Reel #2: Mapa 3D Escena Musical CL Pt. 1 (DhduRgysBmD — 5,170 vistas)",
+          "Reel: 3 Underground Subiendo Sin Freno (DhdlZjGhx_0 — 1,755 vistas)",
+          "Lanzamiento YouTube @elpasajecl + Ep. #01 (Trap & Underground CL)"
+        ]
+      },
+      {
+        "id": "2026-12-28",
+        "dia": "Día 3 · 28 Dic",
+        "seguidores_ig": 137,
+        "delta_seguidores": 60,
+        "vistas_ig_acum": 44210,
+        "posts_ig": 39,
+        "reels_ig": 84,
+        "subs_yt": 28,
+        "vistas_yt": 1112,
+        "resumen": "Récord de +60 seguidores en 24h con Tanda 12 Colab, Rave v2 DJs (DJ Trake y Jacob Flyy aceptan Colab) y Episodios #02 y #03 en YouTube.",
+        "lanzamientos": [
+          "Benji Black — Jaja Pa Los Malotes Lyric (Dhf__cGvygh — 3,099 vistas)",
+          "DJ Trake — Guaracha En Vivo Colab Aceptada (DhhAfyJPl9h — 1,443 vistas)",
+          "GATACAZA (DhgyhxZBCKL — 1,028) + 7Siciliano77 Dodge Ram v2 (Dhg3YHTB4ZI — 1,022)",
+          "YouTube Ep. #02 Guaracha + Ep. #03 Emergentes Vol. 2 + 24 Shorts públicos"
+        ]
+      },
+      {
+        "id": "2026-12-29",
+        "dia": "Día 4 · 29 Dic (Hoy)",
+        "seguidores_ig": 171,
+        "delta_seguidores": 34,
+        "vistas_ig_acum": 55424,
+        "posts_ig": 42,
+        "reels_ig": 96,
+        "subs_yt": 28,
+        "vistas_yt": 1112,
+        "resumen": "Grilla cerrada en 42 posts exactos (14×3 ✅), 55,424 vistas exactas en 96 Reels, Colab a 3 DJs Seguidores y validación Spotify First con @zaglulsito.",
+        "lanzamientos": [
+          "Post 51: Top 5 Maiky MF 2.39M+ YT (DhhZ7ATs80F · Colab @maiky_mf · cierra 14×3)",
+          "Reel: 3 DJs Emergentes Seguidores (DhhZNUROzcU · 284 vistas · Colab Bizcochito, El Joker, Sofiita)",
+          "Reel: Top 5 Zaglulsito 2026 (DhhBhVvR1_C · 1,119 vistas) + Jossin La D (DhhBwOhgd4i · 707 vistas)"
+        ]
       }
     ],
     "en_que_estamos_subiendo": [
@@ -728,12 +796,1490 @@
       }
     ]
   },
+  "banco": {
+    "marca": "@elpasaje.cl",
+    "enfoque": "100% Música Chilena (Artistas, Underground, Mujeres CL, Guaracha/DJs, Productores y Directores Audiovisuales)",
+    "actualizado": "2026-12-27",
+    "hooks_musica_cl": [
+      {
+        "id": 1,
+        "base": "Nadie está hablando de esto",
+        "adaptado": "Nadie está hablando de los directores audiovisuales que están haciendo que los videos chilenos se vean de película."
+      },
+      {
+        "id": 2,
+        "base": "Ojalá me lo hubieran dicho",
+        "adaptado": "Ojalá me hubieran dicho antes que estos 5 productores chilenos hicieron casi todos tus temas favoritos."
+      },
+      {
+        "id": 3,
+        "base": "Déjame ahorrarte tiempo",
+        "adaptado": "Déjame ahorrarte horas buscando música nueva: estos 5 estrenos chilenos de 2026 van directo a tu playlist."
+      },
+      {
+        "id": 4,
+        "base": "La verdad, aunque duela",
+        "adaptado": "Te voy a decir la verdad aunque duela: sin un buen director audiovisual y un buen beatmaker, tu tema se queda en 200 vistas."
+      },
+      {
+        "id": 5,
+        "base": "Agárrate de mi mano",
+        "adaptado": "Agárrate para lo que viene en la guaracha chilena este 2027: estos 4 DJs ya se tomaron las discos."
+      },
+      {
+        "id": 6,
+        "base": "Igual y no estás de acuerdo",
+        "adaptado": "Igual no estás de acuerdo conmigo, pero el underground chileno hoy está sonando más fresco que el Top 50."
+      },
+      {
+        "id": 7,
+        "base": "Me acabo de dar cuenta",
+        "adaptado": "Me acabo de dar cuenta de un detalle en los últimos 3 videoclips virales de Chile que casi nadie vio."
+      },
+      {
+        "id": 8,
+        "base": "De X a X en tanto tiempo",
+        "adaptado": "Cómo el sonido urbano y la guaracha chilena pasaron de sonar en pasajes a dominar rankings enteros en menos de un año."
+      },
+      {
+        "id": 9,
+        "base": "Esto no te va a gustar",
+        "adaptado": "Esto no te va a gustar si eres artista emergente, pero el 80% se cae en el mismo error al lanzar su videoclip."
+      },
+      {
+        "id": 10,
+        "base": "¿Te has dado cuenta de que...?",
+        "adaptado": "¿Te has dado cuenta de que las mujeres en Chile están sacando los conceptos visuales más duros de 2026?"
+      }
+    ],
+    "reels_virales_listos": [
+      {
+        "id": "reel_iq_escena_flashcards",
+        "formato": "IQ Escena / Flashcards Pause-Bait (Ref Video 3)",
+        "titulo": "IQ Urbano Chileno: ¿Sabes quién está detrás de cada hit?",
+        "hook": "Vamos a ver si realmente sabes de música chilena: 10 nombres detrás de los hits.",
+        "mecanismo": "10 tarjetas densas estilo pizarra blanco/negro a 1.5s c/u (Artista/Productor/Audiovisual + Hit + Clave) para disparar pausas y guardados.",
+        "cta": "Guárdalo si conocías menos de 7 y comenta cuántos acertaste."
+      },
+      {
+        "id": "reel_iceberg_detras_de_camara",
+        "formato": "Iceberg / 5 Niveles (Ref Video 2)",
+        "titulo": "El Iceberg de los Productores y Audiovisuales en Chile",
+        "hook": "5 niveles de gente detrás de cámara que hacen posible el urbano chileno — del Nivel 1 al Nivel Dios.",
+        "mecanismo": "Barra superior de 5 niveles + cortes de videoclips reales + alternancia oscuro/blanco.",
+        "cta": "Comenta EQUIPO y te etiquetamos en la Parte 2 de productores y directores."
+      },
+      {
+        "id": "reel_lista_abierta_10_temas",
+        "formato": "Lista Abierta 1-10 (Ref Video 1)",
+        "titulo": "10 temas chilenos de 2026 que no pueden faltar en tu playlist",
+        "hook": "Estos son 10 temas chilenos de 2026 que siempre prenden.",
+        "mecanismo": "Lista fija numerada 1-10 a la izquierda llenándose al ritmo de snippets de 2.5s de cada canción.",
+        "cta": "Comenta PLAYLIST y te mandamos la lista completa."
+      },
+      {
+        "id": "reel_faceless_timeline_hit",
+        "formato": "Faceless Motion Graphics / Timeline DAW (Ref Video 4)",
+        "titulo": "Anatomía de un hit chileno: Beat + Voz + Dirección Visual",
+        "hook": "Así se arma un lanzamiento chileno que pasa de 0 a viral en 24 horas.",
+        "mecanismo": "Estética de timeline real (beat.wav, voz.mp3, color_grade.mp4) + cajas tipo Figma + drops reales.",
+        "cta": "Mándaselo a tu productor o director audiovisual de confianza."
+      }
+    ],
+    "tandas_posts_4_5": [
+      {
+        "tanda": "Tanda A — 3 Carátulas de Singles (4:5)",
+        "items": [
+          "CARÁTULA · @akribb — partedemipartedeti (2026)",
+          "CARÁTULA · @soulfia — SUPERESTRELLA (2026)",
+          "CARÁTULA · @loyaltty.cl — GUARACHEETAH"
+        ]
+      },
+      {
+        "tanda": "Tanda B — 3 Fichas / Carruseles de Escena & Behind The Scenes (4:5)",
+        "items": [
+          "CARRUSEL · Los Productores que están definiendo el sonido CL 2026 (@_taiko, @magicenelbeat, @cexuardo, @tripper.als, @symphony.als)",
+          "CARRUSEL · Directores Audiovisuales que subieron el nivel del videoclip en Chile (@ignaciocruzenefilms, @enefilms, @by.yavar, @pepegarrido, @shotbygs07, @g27percy)",
+          "CARRUSEL · 5 DJs de Guaracha que mandan en las discos de Chile (@djnemj, @djdiegopablo, @djtrake_, @norambuenamusic, @dj.jonax)"
+        ]
+      }
+    ],
+    "tareas_hoy_prioridad": [
+      {
+        "id": "dm-maiky-top3",
+        "prioridad": "ALTA (Pedido directo por DM)",
+        "artista": "Maiky MF (@maiky_mf)",
+        "formato": "Reel Viral dedicado (Top 3 Canciones de Maiky MF con pedacitos reales + voz IA + etiqueta nativa)",
+        "estado": "pendiente_hoy",
+        "nota": "Maiky MF escribió al DM tras ver nuestro Reel 3 Underground Subiendo Sin Freno pidiendo un Top 3 solo de sus canciones."
+      },
+      {
+        "id": "radar-llegamos-los-menores",
+        "prioridad": "ALTA",
+        "artista": "Benjita Franklin (@franklin_benjita36) ft. @alofuentesss, @eneerre__, @3.2benji.black__ · Prod @gioelprod · Dir @o.q.m.o",
+        "formato": "Carátula 4:5 + Video Lyric de LLEGAMOS LOS MENORES (2026 · 87K vistas)",
+        "estado": "pendiente_hoy"
+      }
+    ],
+    "tareas_manana_prioridad": [
+      {
+        "id": "top3-benjiblack",
+        "formato": "Reel / Post 4:5",
+        "titulo": "Top 3 Canciones de Benji Black (@3.2benji.black__)",
+        "nota": "Con pedacitos reales + etiqueta nativa"
+      },
+      {
+        "id": "3-artistas-rompiendo",
+        "formato": "Reel / Post 4:5",
+        "titulo": "3 Artistas Emergentes que la Están Rompiendo en Chile",
+        "nota": "Rotación fresca sin repetir temas de hoy"
+      },
+      {
+        "id": "3-videoclips-mas-visitas",
+        "formato": "Reel / Post 4:5",
+        "titulo": "3 Videoclips Chilenos con Más Visitas",
+        "nota": "Destacando tanto a los artistas como a los directores audiovisuales"
+      },
+      {
+        "id": "reel-3d-parte2",
+        "formato": "Reel 3D Three.js (50s) — Formato Ganador (#3 con 1,786 vistas en <1h)",
+        "titulo": "El Mapa 3D de la Escena Musical Chilena — Parte 2 (caras y canciones 100% nuevas)",
+        "nota": "Incluye nuevos emergentes, mujeres, DJs guaracha (hombres y mujeres), productores y audiovisuales (@raki_omega, @3.2benji.black__, @riki_lah, @g27hashim, etc.)"
+      },
+      {
+        "id": "rave-v2-djs-guaracha",
+        "formato": "Reels 1-por-1 Estilo El Pasaje Rave v2 (DJs Guaracha hombres y mujeres con sus sets)",
+        "titulo": "Tanda DJs Guaracha CL 1-por-1 (Sets en vivo)",
+        "nota": "Evolución visual 100% firma EL PASAJE CL (sin nombres de terceros). Sumar a @joseto__dj."
+      },
+      {
+        "id": "versus-mezclas-raras-pt1",
+        "formato": "Reel / YouTube Short — '[Carátula Tema A] VS [?]' → 'Atentos al cambio 👀' → Revelación Tema B",
+        "titulo": "Tal Tema VS Tal Tema · Mezclas & Versus de la Escena CL (Pt. 1)",
+        "nota": "Inspirado en @joseto__dj ('Mezclas raras que funcionan · ¿Pega o no pega?'). Dos versiones: (1) Mashup/transición DJ clásico vs underground/guaracha CL, (2) Versus directo de 2 temazos chilenos para explotar comentarios."
+      }
+    ],
+    "expansion_youtube_largo": {
+      "idea": "Canal YouTube EL PASAJE CL — Videos Largos 16:9 (4 a 8 min): Top 10 / Top 15 Canciones Urbanas, Underground, Mujeres y Guaracha de Chile",
+      "sinergia": "Cada video largo de YouTube se recorta en 3 a 5 Reels/Shorts verticales para Instagram y TikTok (1 producción alimenta 3 plataformas).",
+      "primeros_episodios": [
+        "TOP 15 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 (Que nadie puede saltarse)",
+        "TOP 10 SETS & TEMAS DE GUARACHA CHILENA QUE REVIENTAN LAS DISCOS",
+        "TOP 10 VIDEOCLIPS CHILENOS MEJOR DIRIGIDOS DEL AÑO (Especial Audiovisuales CL)"
+      ]
+    },
+    "pedidos_caja_historias_manana": [
+      {
+        "de": "@younghundred_",
+        "pedido": "Video Lyric de @younghundred_"
+      },
+      {
+        "de": "@elpalabreomaflaite",
+        "pedido": "Video Lyric de @elpalabreomaflaite"
+      },
+      {
+        "de": "@achobeimusic",
+        "pedido": "Video Lyric de @achobeimusic × @dlionfreshh"
+      },
+      {
+        "de": "@legendaryrichh",
+        "pedido": "Video Lyric de @legendaryrichh"
+      },
+      {
+        "de": "@21newmozs",
+        "pedido": "Top 3 / Video Lyric de Benji Black (@3.2benji.black__)"
+      }
+    ]
+  },
+  "inventory": {
+    "reelsMp4": [
+      {
+        "name": "reel-3-djs-seguidores.mp4",
+        "sizeMB": 26.9,
+        "mtime": "2026-12-29T06:00:55.023Z",
+        "url": ""
+      },
+      {
+        "name": "reel-jossinlad-notemientas.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T02:34:47.486Z",
+        "url": ""
+      },
+      {
+        "name": "reel-top5-zaglulsito-2026.mp4",
+        "sizeMB": 16.9,
+        "mtime": "2026-12-29T02:34:23.038Z",
+        "url": ""
+      },
+      {
+        "name": "reel-top5-zaglulsito.mp4",
+        "sizeMB": 9.1,
+        "mtime": "2026-12-29T02:28:21.138Z",
+        "url": ""
+      },
+      {
+        "name": "reel-rave-v2-djnaya.mp4",
+        "sizeMB": 5.5,
+        "mtime": "2026-12-29T01:48:14.226Z",
+        "url": ""
+      },
+      {
+        "name": "reel-rave-v2-djrocka.mp4",
+        "sizeMB": 9,
+        "mtime": "2026-12-29T01:48:07.932Z",
+        "url": ""
+      },
+      {
+        "name": "reel-rave-v2-djfellon.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T01:47:54.416Z",
+        "url": ""
+      },
+      {
+        "name": "reel-benyaminykp-gucci.mp4",
+        "sizeMB": 9.7,
+        "mtime": "2026-12-29T01:46:54.868Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-7siciliano77-dodgeram-v2.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-29T01:07:50.651Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-7siciliano77-dodgeram.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-29T01:03:40.758Z",
+        "url": ""
+      },
+      {
+        "name": "reel-top3-benjiblack-v2.mp4",
+        "sizeMB": 13.1,
+        "mtime": "2026-12-29T00:45:57.723Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3d-escena-chilena-pt2.mp4",
+        "sizeMB": 41.9,
+        "mtime": "2026-12-29T00:44:12.772Z",
+        "url": ""
+      },
+      {
+        "name": "reel-top6-guaracha-mujeres-hombres-cl.mp4",
+        "sizeMB": 15.6,
+        "mtime": "2026-12-29T00:36:12.368Z",
+        "url": ""
+      },
+      {
+        "name": "reel-rave-v2-kristtelo.mp4",
+        "sizeMB": 0.8,
+        "mtime": "2026-12-29T00:23:08.031Z",
+        "url": ""
+      },
+      {
+        "name": "reel-rave-v2-norambuena.mp4",
+        "sizeMB": 4.5,
+        "mtime": "2026-12-29T00:22:54.656Z",
+        "url": ""
+      },
+      {
+        "name": "reel-achobei-dlion-onemorenight.mp4",
+        "sizeMB": 9.3,
+        "mtime": "2026-12-29T00:22:47.966Z",
+        "url": ""
+      },
+      {
+        "name": "reel-top3-benjiblack.mp4",
+        "sizeMB": 14.1,
+        "mtime": "2026-12-29T00:22:38.188Z",
+        "url": ""
+      },
+      {
+        "name": "reel-gatacaza-wapo-givens.mp4",
+        "sizeMB": 10.8,
+        "mtime": "2026-12-29T00:22:24.452Z",
+        "url": ""
+      },
+      {
+        "name": "reel-versus-escena-pt1.mp4",
+        "sizeMB": 9.2,
+        "mtime": "2026-12-28T01:17:31.565Z",
+        "url": ""
+      },
+      {
+        "name": "reel-mezcla-vs-pt1.mp4",
+        "sizeMB": 10.2,
+        "mtime": "2026-12-28T01:17:21.690Z",
+        "url": ""
+      },
+      {
+        "name": "reel-carlosmindcash-v2.mp4",
+        "sizeMB": 38.8,
+        "mtime": "2026-12-27T22:14:28.638Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-piero47-yaganamos.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-27T20:54:12.640Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-piero47-visaje.mp4",
+        "sizeMB": 12.3,
+        "mtime": "2026-12-27T20:53:38.682Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-piero47-m5.mp4",
+        "sizeMB": 12,
+        "mtime": "2026-12-27T20:53:05.311Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-galee-enfasis.mp4",
+        "sizeMB": 8.9,
+        "mtime": "2026-12-27T20:52:32.168Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-galee-withoutlies.mp4",
+        "sizeMB": 15.5,
+        "mtime": "2026-12-27T20:52:00.183Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-galee-deja.mp4",
+        "sizeMB": 4.2,
+        "mtime": "2026-12-27T20:51:28.556Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-akatumamy-mamis.mp4",
+        "sizeMB": 6,
+        "mtime": "2026-12-27T20:18:05.216Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-dearbeba-farmacos.mp4",
+        "sizeMB": 7.3,
+        "mtime": "2026-12-27T20:17:33.547Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-rikilah-estaba.mp4",
+        "sizeMB": 10.6,
+        "mtime": "2026-12-27T20:17:03.953Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-hashim-milan.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-27T20:16:29.232Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-taylorkid-farmaceutico.mp4",
+        "sizeMB": 6.9,
+        "mtime": "2026-12-27T20:15:49.260Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-babyunick-baddies.mp4",
+        "sizeMB": 15.9,
+        "mtime": "2026-12-27T20:15:17.907Z",
+        "url": ""
+      },
+      {
+        "name": "reel-carlosmindcash-pyme.mp4",
+        "sizeMB": 30.1,
+        "mtime": "2026-12-27T19:53:56.292Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3d-escena-chilena-50s.mp4",
+        "sizeMB": 33.1,
+        "mtime": "2026-12-27T19:44:27.984Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-benjita-llegamos.mp4",
+        "sizeMB": 7,
+        "mtime": "2026-12-27T19:23:31.187Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-emergentes-luchando-cl.mp4",
+        "sizeMB": 13.2,
+        "mtime": "2026-12-27T19:21:51.723Z",
+        "url": ""
+      },
+      {
+        "name": "reel-top3-maiky-mf.mp4",
+        "sizeMB": 21,
+        "mtime": "2026-12-27T19:20:58.714Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-anatomia-hit-cl.mp4",
+        "sizeMB": 1.7,
+        "mtime": "2026-12-27T19:05:14.879Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-lista-temas-2026.mp4",
+        "sizeMB": 9.7,
+        "mtime": "2026-12-27T19:04:14.434Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-iq-escena-cl.mp4",
+        "sizeMB": 10.9,
+        "mtime": "2026-12-27T19:03:23.621Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-iceberg-urbano-cl.mp4",
+        "sizeMB": 20.2,
+        "mtime": "2026-12-27T18:46:51.749Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-ia-guaracha-vs-urbano.mp4",
+        "sizeMB": 20.7,
+        "mtime": "2026-12-27T18:19:38.854Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-ia-underground-2026.mp4",
+        "sizeMB": 18,
+        "mtime": "2026-12-27T18:18:41.543Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-jppreciado-abusadora.mp4",
+        "sizeMB": 10.3,
+        "mtime": "2026-12-27T18:17:47.407Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-moeazy-nosuenaasi.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-27T18:15:36.684Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-wapo-respiro.mp4",
+        "sizeMB": 8.7,
+        "mtime": "2026-12-27T18:10:39.477Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-maiky-naesxoria.mp4",
+        "sizeMB": 8.6,
+        "mtime": "2026-12-27T18:10:07.811Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-moeazy-disco.mp4",
+        "sizeMB": 14.3,
+        "mtime": "2026-12-27T18:09:38.175Z",
+        "url": ""
+      },
+      {
+        "name": "reel-viral-mujeres-cl-2026.mp4",
+        "sizeMB": 28.6,
+        "mtime": "2026-12-27T18:05:03.823Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-katteyes-nenabadbitch.mp4",
+        "sizeMB": 11,
+        "mtime": "2026-12-27T18:02:46.986Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-akriila-partedemi.mp4",
+        "sizeMB": 8,
+        "mtime": "2026-12-27T17:59:28.687Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-kmalestar-zulema.mp4",
+        "sizeMB": 11.3,
+        "mtime": "2026-12-27T17:54:18.788Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-jacobflyy-ktm.mp4",
+        "sizeMB": 6.9,
+        "mtime": "2026-12-27T17:25:25.642Z",
+        "url": ""
+      },
+      {
+        "name": "reel-productores-audiovisuales-cl.mp4",
+        "sizeMB": 2.4,
+        "mtime": "2026-12-27T16:40:57.174Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-jacobflyy-atrevida.mp4",
+        "sizeMB": 5.9,
+        "mtime": "2026-12-27T16:40:09.549Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-elgazzu-beautiful.mp4",
+        "sizeMB": 15.8,
+        "mtime": "2026-12-27T16:39:38.786Z",
+        "url": ""
+      },
+      {
+        "name": "reel-guaracha-radar-v2.mp4",
+        "sizeMB": 3.3,
+        "mtime": "2026-12-27T16:27:10.350Z",
+        "url": ""
+      },
+      {
+        "name": "reel-codex-kristtelo.mp4",
+        "sizeMB": 2,
+        "mtime": "2026-12-27T16:26:09.631Z",
+        "url": ""
+      },
+      {
+        "name": "reel-codex-jonax.mp4",
+        "sizeMB": 11.1,
+        "mtime": "2026-12-27T16:25:35.891Z",
+        "url": ""
+      }
+    ],
+    "ytEps": [
+      {
+        "name": "yt-ep3-emergentes-vol2-2026.mp4",
+        "sizeMB": 95.6,
+        "mtime": "2026-12-27T23:29:47.442Z",
+        "url": ""
+      },
+      {
+        "name": "yt-ep2-guaracha-chile-2026.mp4",
+        "sizeMB": 44.7,
+        "mtime": "2026-12-27T23:27:56.030Z",
+        "url": ""
+      },
+      {
+        "name": "yt-ep1-top10-underground-cl-2026.mp4",
+        "sizeMB": 119.3,
+        "mtime": "2026-12-27T22:04:39.823Z",
+        "url": ""
+      }
+    ],
+    "ytShorts": [
+      {
+        "name": "3 DJs Emergentes de Guaracha Chile 2026 - DJ Bizcochito El Joker DJ Sofiita #Shorts.mp4",
+        "sizeMB": 26.9,
+        "mtime": "2026-12-29T06:00:55.023Z",
+        "url": ""
+      },
+      {
+        "name": "Jossin La D - NO TE MIENTAS Emergente Chile #Shorts.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T02:34:47.486Z",
+        "url": ""
+      },
+      {
+        "name": "TOP 5 Zaglulsito 2026 Actualizado Sin Corte Reventando #Shorts.mp4",
+        "sizeMB": 16.9,
+        "mtime": "2026-12-29T02:34:23.038Z",
+        "url": ""
+      },
+      {
+        "name": "TOP 5 Canciones de Zaglulsito Trap Chileno 2026 #Shorts.mp4",
+        "sizeMB": 9.1,
+        "mtime": "2026-12-29T02:28:21.138Z",
+        "url": ""
+      },
+      {
+        "name": "Moeazy - YAKUZA VIBES Underground Chile #Shorts.mp4",
+        "sizeMB": 6.5,
+        "mtime": "2026-12-29T02:21:53.737Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Jonax - Live Set Guaracha Chile 2026 #Shorts.mp4",
+        "sizeMB": 11.2,
+        "mtime": "2026-12-29T02:07:12.182Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Trake - Guaracha Set En Vivo Chile #Shorts.mp4",
+        "sizeMB": 10.8,
+        "mtime": "2026-12-29T02:07:04.124Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Nemj - EL CUMBION Guaracha Chile #Shorts.mp4",
+        "sizeMB": 3.5,
+        "mtime": "2026-12-29T02:06:55.324Z",
+        "url": ""
+      },
+      {
+        "name": "Diego Pablo - RED SESSION Guaracha Chile #Shorts.mp4",
+        "sizeMB": 6.8,
+        "mtime": "2026-12-29T02:06:49.578Z",
+        "url": ""
+      },
+      {
+        "name": "Moeazy - EN LA DISCO Urbano Chile #Shorts.mp4",
+        "sizeMB": 11,
+        "mtime": "2026-12-29T02:06:35.892Z",
+        "url": ""
+      },
+      {
+        "name": "Jacob Flyy - KTM Trap Chileno Collab #Shorts.mp4",
+        "sizeMB": 6.1,
+        "mtime": "2026-12-29T02:06:26.913Z",
+        "url": ""
+      },
+      {
+        "name": "Riki La H - ESTABA PENSANDOTE Chile #Shorts.mp4",
+        "sizeMB": 8.8,
+        "mtime": "2026-12-29T02:06:12.702Z",
+        "url": ""
+      },
+      {
+        "name": "Hashim x 7Siciliano77 - LOS DIABLOS DE CHILE #Shorts.mp4",
+        "sizeMB": 8.2,
+        "mtime": "2026-12-29T02:05:58.169Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Nicole Medina - GUARACHEO MIX Chile #Shorts.mp4",
+        "sizeMB": 0.8,
+        "mtime": "2026-12-29T02:05:46.992Z",
+        "url": ""
+      },
+      {
+        "name": "Dearbeba - NO MAS FARMACOS Collab Chile #Shorts.mp4",
+        "sizeMB": 4,
+        "mtime": "2026-12-29T02:05:19.844Z",
+        "url": ""
+      },
+      {
+        "name": "Akatumamy - FICA PAPI Chile 2026 #Shorts.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T02:05:12.361Z",
+        "url": ""
+      },
+      {
+        "name": "Kmalestar - APIACHERE Mujeres Urbano Chile #Shorts.mp4",
+        "sizeMB": 8.7,
+        "mtime": "2026-12-29T02:05:01.041Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Naya - Live Set Guaracha Mujeres Chile 2026 #Shorts.mp4",
+        "sizeMB": 5.5,
+        "mtime": "2026-12-29T01:48:14.226Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Rocka - Live Set Guaracha Special Edition Chile #Shorts.mp4",
+        "sizeMB": 9,
+        "mtime": "2026-12-29T01:48:07.932Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Fellon - Ninguno Como Fellon 3 Guaracha Chile #Shorts.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T01:47:54.416Z",
+        "url": ""
+      },
+      {
+        "name": "Benyamin YKP - GUCCI EN MIS PEDALES Underground Chile #Shorts.mp4",
+        "sizeMB": 9.7,
+        "mtime": "2026-12-29T01:46:54.868Z",
+        "url": ""
+      },
+      {
+        "name": "Baby Unick - YO QUIERO MONEY Mujeres Urbano Chile #Shorts.mp4",
+        "sizeMB": 7.1,
+        "mtime": "2026-12-29T01:32:55.762Z",
+        "url": ""
+      },
+      {
+        "name": "Maiky MF - 9X19 Trap Chileno 2026 #Shorts.mp4",
+        "sizeMB": 11.2,
+        "mtime": "2026-12-29T01:32:31.127Z",
+        "url": ""
+      },
+      {
+        "name": "Tayl0rkid - LOS MAGNATES Puente Alto Chile #Shorts.mp4",
+        "sizeMB": 7.2,
+        "mtime": "2026-12-29T01:31:38.595Z",
+        "url": ""
+      },
+      {
+        "name": "Ene Erre - BARS Trap Underground Chile #Shorts.mp4",
+        "sizeMB": 6.6,
+        "mtime": "2026-12-29T01:31:15.581Z",
+        "url": ""
+      },
+      {
+        "name": "7Siciliano77 ft Benjita Franklin y Alofuentes - LA CONEXION #Shorts.mp4",
+        "sizeMB": 11.9,
+        "mtime": "2026-12-29T01:30:13.538Z",
+        "url": ""
+      },
+      {
+        "name": "Benjita Franklin ft Alofuentes - DPF Trap Chileno #Shorts.mp4",
+        "sizeMB": 8.4,
+        "mtime": "2026-12-29T01:29:47.217Z",
+        "url": ""
+      },
+      {
+        "name": "7Siciliano77 - DODGE RAM Video Lyric Underground Chile #Shorts.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-29T01:07:50.651Z",
+        "url": ""
+      },
+      {
+        "name": "VERSUS Mujeres CL Pt 1 - Baby Unick VS Dearbeba y Kmalestar #Shorts.mp4",
+        "sizeMB": 10.4,
+        "mtime": "2026-12-29T00:49:50.991Z",
+        "url": ""
+      },
+      {
+        "name": "VERSUS Calle CL Pt 2 - Maiky MF VS Moeazy Cual te quedas #Shorts.mp4",
+        "sizeMB": 10.7,
+        "mtime": "2026-12-29T00:49:41.535Z",
+        "url": ""
+      },
+      {
+        "name": "Mezclas que Funcionan Pt 2 - Piero 47 VS Norambuena Guaracha CL #Shorts.mp4",
+        "sizeMB": 7.9,
+        "mtime": "2026-12-29T00:49:32.450Z",
+        "url": ""
+      },
+      {
+        "name": "TOP 3 Canciones de Benji Black v2 Trap Chileno #Shorts.mp4",
+        "sizeMB": 13.1,
+        "mtime": "2026-12-29T00:45:57.723Z",
+        "url": ""
+      },
+      {
+        "name": "EL MAPA 3D de la Escena Musical Chilena Parte 2 2026 #Shorts.mp4",
+        "sizeMB": 41.9,
+        "mtime": "2026-12-29T00:44:12.772Z",
+        "url": ""
+      },
+      {
+        "name": "TOP 6 DJs de Guaracha Chilena Mujeres y Hombres 2026 #Shorts.mp4",
+        "sizeMB": 15.6,
+        "mtime": "2026-12-29T00:36:12.368Z",
+        "url": ""
+      },
+      {
+        "name": "Kristtelo - Set Guaracha y Rave Chile 2026 #Shorts.mp4",
+        "sizeMB": 0.8,
+        "mtime": "2026-12-29T00:23:08.031Z",
+        "url": ""
+      },
+      {
+        "name": "Norambuena - Guaracha Session En Vivo Chile Rave v2 #Shorts.mp4",
+        "sizeMB": 4.5,
+        "mtime": "2026-12-29T00:22:54.656Z",
+        "url": ""
+      },
+      {
+        "name": "Dlion x Achobei - ONE MORE NIGHT Emergentes Chile #Shorts.mp4",
+        "sizeMB": 9.3,
+        "mtime": "2026-12-29T00:22:47.966Z",
+        "url": ""
+      },
+      {
+        "name": "TOP 3 Canciones de Benji Black Trap Chileno 2026 #Shorts.mp4",
+        "sizeMB": 14.1,
+        "mtime": "2026-12-29T00:22:38.188Z",
+        "url": ""
+      },
+      {
+        "name": "Wapo Yakuza x Givens47ykz - GATACAZA Estreno Chile #Shorts.mp4",
+        "sizeMB": 10.8,
+        "mtime": "2026-12-29T00:22:24.452Z",
+        "url": ""
+      },
+      {
+        "name": "VERSUS Escena CL Pt 1 - Galee Galee VS Piero 47 Cual te quedas #Shorts.mp4",
+        "sizeMB": 9.2,
+        "mtime": "2026-12-28T01:17:31.565Z",
+        "url": ""
+      },
+      {
+        "name": "Mezclas que Funcionan Pt 1 - Galee Galee VS DJ Jonax Guaracha CL #Shorts.mp4",
+        "sizeMB": 10.2,
+        "mtime": "2026-12-28T01:17:21.690Z",
+        "url": ""
+      },
+      {
+        "name": "Piero 47 - YA GANAMOS (Lyric) Calle Chile #Shorts.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-27T20:54:12.640Z",
+        "url": ""
+      },
+      {
+        "name": "Piero 47 - VISAJE (Lyric) Urbano Chileno #Shorts.mp4",
+        "sizeMB": 12.3,
+        "mtime": "2026-12-27T20:53:38.682Z",
+        "url": ""
+      },
+      {
+        "name": "Piero 47 - M5 (Lyric) Trap Chileno #Shorts.mp4",
+        "sizeMB": 12,
+        "mtime": "2026-12-27T20:53:05.311Z",
+        "url": ""
+      },
+      {
+        "name": "Galee Galee - ENFASIS (Lyric) Urbano Chileno #Shorts.mp4",
+        "sizeMB": 8.9,
+        "mtime": "2026-12-27T20:52:32.168Z",
+        "url": ""
+      },
+      {
+        "name": "Galee Galee - WITHOUT LIES (Lyric) #Shorts.mp4",
+        "sizeMB": 15.5,
+        "mtime": "2026-12-27T20:52:00.183Z",
+        "url": ""
+      },
+      {
+        "name": "Galee Galee - DEJA (Lyric) Chile #Shorts.mp4",
+        "sizeMB": 4.2,
+        "mtime": "2026-12-27T20:51:28.556Z",
+        "url": ""
+      },
+      {
+        "name": "Akatumamy x Plox - MAMIS (Lyric) Guaracha Chile #Shorts.mp4",
+        "sizeMB": 6,
+        "mtime": "2026-12-27T20:18:05.216Z",
+        "url": ""
+      },
+      {
+        "name": "Dearbeba x Kmalestar - NO MAS FARMACOS (Lyric) #Shorts.mp4",
+        "sizeMB": 7.3,
+        "mtime": "2026-12-27T20:17:33.547Z",
+        "url": ""
+      },
+      {
+        "name": "Riki La H - ESTABA PENSANDOTE (Lyric) #Shorts.mp4",
+        "sizeMB": 10.6,
+        "mtime": "2026-12-27T20:17:03.953Z",
+        "url": ""
+      },
+      {
+        "name": "Hashim - MILAN (Lyric) Trap Chileno 2026 #Shorts.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-27T20:16:29.232Z",
+        "url": ""
+      },
+      {
+        "name": "Tayl0rkid - FARMACEUTICO (Lyric) Puente Alto #Shorts.mp4",
+        "sizeMB": 6.9,
+        "mtime": "2026-12-27T20:15:49.260Z",
+        "url": ""
+      },
+      {
+        "name": "Baby Unick - LasBaddiesTambienLloran (Lyric) #Shorts.mp4",
+        "sizeMB": 15.9,
+        "mtime": "2026-12-27T20:15:17.907Z",
+        "url": ""
+      },
+      {
+        "name": "EL MAPA 3D de la Escena Musical Chilena 2026 #Shorts.mp4",
+        "sizeMB": 33.1,
+        "mtime": "2026-12-27T19:44:27.984Z",
+        "url": ""
+      },
+      {
+        "name": "Benjita Franklin ft Los Menores - LLEGAMOS LOS MENORES (Lyric) #Shorts.mp4",
+        "sizeMB": 7,
+        "mtime": "2026-12-27T19:23:31.187Z",
+        "url": ""
+      },
+      {
+        "name": "6 Artistas Emergentes de Chile que la Rompen 2026 #Shorts.mp4",
+        "sizeMB": 13.2,
+        "mtime": "2026-12-27T19:21:51.723Z",
+        "url": ""
+      },
+      {
+        "name": "TOP 3 Canciones de Maiky MF Trap Chileno #Shorts.mp4",
+        "sizeMB": 21,
+        "mtime": "2026-12-27T19:20:58.714Z",
+        "url": ""
+      },
+      {
+        "name": "JP Preciado x Galee Galee - ABUSADORA (Lyric) #Shorts.mp4",
+        "sizeMB": 10.3,
+        "mtime": "2026-12-27T18:17:47.407Z",
+        "url": ""
+      },
+      {
+        "name": "Moeazy x Benji Black - NO SUENA ASI (Lyric) #Shorts.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-27T18:15:36.684Z",
+        "url": ""
+      },
+      {
+        "name": "Wapo Yakuza - RESPIRO (Lyric) Underground Chile #Shorts.mp4",
+        "sizeMB": 8.7,
+        "mtime": "2026-12-27T18:10:39.477Z",
+        "url": ""
+      },
+      {
+        "name": "Maiky MF - NA ES XORIA (Lyric) Trap Chileno #Shorts.mp4",
+        "sizeMB": 8.6,
+        "mtime": "2026-12-27T18:10:07.811Z",
+        "url": ""
+      },
+      {
+        "name": "Katteyes - NENA BAD BITCH (Lyric) #Shorts.mp4",
+        "sizeMB": 11,
+        "mtime": "2026-12-27T18:02:46.986Z",
+        "url": ""
+      },
+      {
+        "name": "AKRIILA - PARTE DE MI (Lyric) Chile #Shorts.mp4",
+        "sizeMB": 8,
+        "mtime": "2026-12-27T17:59:28.687Z",
+        "url": ""
+      },
+      {
+        "name": "Kmalestar - ZULEMA (Lyric) Nueva Ola Femenina CL #Shorts.mp4",
+        "sizeMB": 11.3,
+        "mtime": "2026-12-27T17:54:18.788Z",
+        "url": ""
+      },
+      {
+        "name": "JacobFlyy - KTM (Lyric) Trap Chileno #Shorts.mp4",
+        "sizeMB": 6.9,
+        "mtime": "2026-12-27T17:25:25.642Z",
+        "url": ""
+      },
+      {
+        "name": "JacobFlyy - ATREVIDA (Lyric) #Shorts.mp4",
+        "sizeMB": 5.9,
+        "mtime": "2026-12-27T16:40:09.549Z",
+        "url": ""
+      },
+      {
+        "name": "El Gazzu - BEAUTIFUL (Lyric) Chile #Shorts.mp4",
+        "sizeMB": 15.8,
+        "mtime": "2026-12-27T16:39:38.786Z",
+        "url": ""
+      },
+      {
+        "name": "7Siciliano77 - BAKANISIMO (Lyric) Underground CL #Shorts.mp4",
+        "sizeMB": 10.1,
+        "mtime": "2026-12-27T15:10:35.423Z",
+        "url": ""
+      },
+      {
+        "name": "7Siciliano77 - DIABLOS (Lyric) #Shorts.mp4",
+        "sizeMB": 10.7,
+        "mtime": "2026-12-27T03:52:42.811Z",
+        "url": ""
+      },
+      {
+        "name": "BlvckGunn - INTRO (Lyric) Underground CL #Shorts.mp4",
+        "sizeMB": 10.5,
+        "mtime": "2026-12-27T00:18:05.695Z",
+        "url": ""
+      },
+      {
+        "name": "Bayriton - DRACULA (Lyric) Chile #Shorts.mp4",
+        "sizeMB": 8.4,
+        "mtime": "2026-12-27T00:06:26.627Z",
+        "url": ""
+      },
+      {
+        "name": "Bimza - WASHA (Lyric) Urbano Chile #Shorts.mp4",
+        "sizeMB": 9.6,
+        "mtime": "2026-12-26T21:22:17.184Z",
+        "url": ""
+      },
+      {
+        "name": "Benyamin YKP - Lyric Oficial Underground Chile #Shorts.mp4",
+        "sizeMB": 9.6,
+        "mtime": "2026-12-26T21:12:46.247Z",
+        "url": ""
+      },
+      {
+        "name": "Eluney - FRASEO (Lyric) Trap Chileno #Shorts.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-26T21:06:51.672Z",
+        "url": ""
+      }
+    ],
+    "postsIg": [
+      {
+        "name": "51-top5-temas-maikymf-numeros.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T02:58:25.556Z",
+        "url": ""
+      },
+      {
+        "name": "48-top5-temas-zaglulsito-numeros.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T02:54:45.417Z",
+        "url": ""
+      },
+      {
+        "name": "50-ficha-artista-benjiblack.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T02:50:13.308Z",
+        "url": ""
+      },
+      {
+        "name": "49-data-top5-guaracha-semana.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T02:50:12.135Z",
+        "url": ""
+      },
+      {
+        "name": "48-data-breaking-djrocka.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T02:50:10.200Z",
+        "url": ""
+      },
+      {
+        "name": "47-recomendados-comunidad-elpasaje.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T01:03:59.332Z",
+        "url": ""
+      },
+      {
+        "name": "40-top-directores-audiovisuales-cl-2026.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:35:50.949Z",
+        "url": ""
+      },
+      {
+        "name": "39-radar-productores-beats-cl-2026.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:35:49.731Z",
+        "url": ""
+      },
+      {
+        "name": "38-top-djs-guaracha-mujeres-hombres-cl.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:35:47.911Z",
+        "url": ""
+      },
+      {
+        "name": "37-djs-guaracha-emergentes-cl.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T19:40:45.752Z",
+        "url": ""
+      },
+      {
+        "name": "36-mujeres-emergentes-cl.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T19:40:43.707Z",
+        "url": ""
+      },
+      {
+        "name": "35-audiovisuales-emergentes-cl.jpg",
+        "sizeMB": 0.3,
+        "mtime": "2026-12-27T19:40:41.651Z",
+        "url": ""
+      },
+      {
+        "name": "34-caratula-loyaltty-guaracheetah.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T19:00:11.324Z",
+        "url": ""
+      },
+      {
+        "name": "33-caratula-soulfia-superestrella.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T19:00:09.269Z",
+        "url": ""
+      },
+      {
+        "name": "32-caratula-akriila-partedemi.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T19:00:07.214Z",
+        "url": ""
+      },
+      {
+        "name": "31-caratula-moeazy-nosuenaasi.jpg",
+        "sizeMB": 0.3,
+        "mtime": "2026-12-27T18:45:29.979Z",
+        "url": ""
+      },
+      {
+        "name": "30-caratula-wapo-respiro.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T18:45:27.935Z",
+        "url": ""
+      },
+      {
+        "name": "29-caratula-katteyes-nenabadbitch.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T18:45:25.880Z",
+        "url": ""
+      },
+      {
+        "name": "28-audiovisuales-escena-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:29.505Z",
+        "url": ""
+      },
+      {
+        "name": "27-productores-hits-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:28.152Z",
+        "url": ""
+      },
+      {
+        "name": "26-mujeres-escena-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:26.492Z",
+        "url": ""
+      },
+      {
+        "name": "25-car3-guaracha-temas.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:24.951Z",
+        "url": ""
+      },
+      {
+        "name": "24-car3-guaracha-portada.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:23.434Z",
+        "url": ""
+      },
+      {
+        "name": "23-car2-prod-lista.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:21.749Z",
+        "url": ""
+      },
+      {
+        "name": "22-car2-prod-portada.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:20.238Z",
+        "url": ""
+      },
+      {
+        "name": "21-car1-underground-temas.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:18.556Z",
+        "url": ""
+      },
+      {
+        "name": "20-car1-underground-portada.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:17.337Z",
+        "url": ""
+      },
+      {
+        "name": "00-cta-cierre-carrusel.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:16.097Z",
+        "url": ""
+      },
+      {
+        "name": "19-guaracha-radar-djs.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:14.326Z",
+        "url": ""
+      },
+      {
+        "name": "18-guaracha-noticia-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:42:12.858Z",
+        "url": ""
+      },
+      {
+        "name": "17-guaracha-konejos.png",
+        "sizeMB": 1.2,
+        "mtime": "2026-12-27T17:42:11.117Z",
+        "url": ""
+      },
+      {
+        "name": "16-top-benja-laplaya.png",
+        "sizeMB": 0.6,
+        "mtime": "2026-12-27T17:42:09.527Z",
+        "url": ""
+      },
+      {
+        "name": "15-compas-blvckgunn.png",
+        "sizeMB": 0.9,
+        "mtime": "2026-12-27T17:42:07.820Z",
+        "url": ""
+      },
+      {
+        "name": "14-compas-younghundred.png",
+        "sizeMB": 1,
+        "mtime": "2026-12-27T17:42:06.034Z",
+        "url": ""
+      },
+      {
+        "name": "13-top-jere-uhlala.png",
+        "sizeMB": 1.4,
+        "mtime": "2026-12-27T17:42:04.546Z",
+        "url": ""
+      },
+      {
+        "name": "12-top-bayriton-dracula.png",
+        "sizeMB": 1.1,
+        "mtime": "2026-12-27T17:42:02.986Z",
+        "url": ""
+      },
+      {
+        "name": "11-compas-benyaminykp.png",
+        "sizeMB": 0.6,
+        "mtime": "2026-12-27T17:42:01.280Z",
+        "url": ""
+      },
+      {
+        "name": "10-compas-bimza-washa.png",
+        "sizeMB": 1,
+        "mtime": "2026-12-27T17:42:00.001Z",
+        "url": ""
+      },
+      {
+        "name": "09-compas-johandela17.png",
+        "sizeMB": 0.4,
+        "mtime": "2026-12-27T17:41:58.725Z",
+        "url": ""
+      },
+      {
+        "name": "08-compas-eluneeeeeey.png",
+        "sizeMB": 1,
+        "mtime": "2026-12-27T17:41:57.063Z",
+        "url": ""
+      },
+      {
+        "name": "07-top-semanal-spotify-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:41:55.489Z",
+        "url": ""
+      },
+      {
+        "name": "06-top-oyentes-mensuales-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:41:53.826Z",
+        "url": ""
+      },
+      {
+        "name": "05-top-semanal-youtube-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:41:52.543Z",
+        "url": ""
+      },
+      {
+        "name": "04-estreno-al-sur.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:41:50.801Z",
+        "url": ""
+      },
+      {
+        "name": "03-efemeride-llamame-bebe.png",
+        "sizeMB": 0.3,
+        "mtime": "2026-12-27T17:41:49.502Z",
+        "url": ""
+      },
+      {
+        "name": "02-radar-emergentes-cl.png",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-27T17:41:49.331Z",
+        "url": ""
+      },
+      {
+        "name": "01-final-album-2026.png",
+        "sizeMB": 0.6,
+        "mtime": "2026-12-27T17:41:47.583Z",
+        "url": ""
+      }
+    ],
+    "historias": [
+      {
+        "name": "historia-09-lanzamiento-youtube-elpasajecl.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T23:26:09.939Z",
+        "url": ""
+      },
+      {
+        "name": "historia-08-manana-en-el-pasaje.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T20:40:47.896Z",
+        "url": ""
+      },
+      {
+        "name": "historia-07-envia-tu-tema-dm.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T20:40:45.871Z",
+        "url": ""
+      },
+      {
+        "name": "historia-06-mujeres-emergentes.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T20:40:43.856Z",
+        "url": ""
+      },
+      {
+        "name": "historia-05-audiovisuales-shoutout.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T20:40:41.852Z",
+        "url": ""
+      },
+      {
+        "name": "historia-04-caja-emergentes.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T20:40:39.825Z",
+        "url": ""
+      },
+      {
+        "name": "historia-03-encuesta-guaracha-vs-calle.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T20:40:37.770Z",
+        "url": ""
+      },
+      {
+        "name": "historia-02-votacion.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-27T17:10:25.952Z",
+        "url": ""
+      },
+      {
+        "name": "historia-01-envios.jpg",
+        "sizeMB": 0.1,
+        "mtime": "2026-12-27T17:10:24.609Z",
+        "url": ""
+      },
+      {
+        "name": "destacada-04-charts.jpg",
+        "sizeMB": 0.1,
+        "mtime": "2026-12-27T17:10:22.880Z",
+        "url": ""
+      },
+      {
+        "name": "destacada-03-underground.jpg",
+        "sizeMB": 0.1,
+        "mtime": "2026-12-27T17:10:21.799Z",
+        "url": ""
+      },
+      {
+        "name": "destacada-02-guaracha.jpg",
+        "sizeMB": 0.1,
+        "mtime": "2026-12-27T17:10:20.885Z",
+        "url": ""
+      },
+      {
+        "name": "destacada-01-estrenos.jpg",
+        "sizeMB": 0.1,
+        "mtime": "2026-12-27T17:10:19.830Z",
+        "url": ""
+      }
+    ],
+    "bancoSemana": [
+      {
+        "name": "reel-top5-zaglulsito.mp4",
+        "sizeMB": 9.1,
+        "mtime": "2026-12-29T02:28:21.138Z",
+        "url": ""
+      },
+      {
+        "name": "reel-benyaminykp-gucci.mp4",
+        "sizeMB": 9.7,
+        "mtime": "2026-12-29T01:46:54.868Z",
+        "url": ""
+      },
+      {
+        "name": "42-djs-guaracha-en-subida-pt2-v3.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T01:25:48.663Z",
+        "url": ""
+      },
+      {
+        "name": "42-djs-guaracha-en-subida-pt2-v2.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T01:23:10.144Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-7siciliano77-dodgeram.mp4",
+        "sizeMB": 12.8,
+        "mtime": "2026-12-29T01:07:50.651Z",
+        "url": ""
+      },
+      {
+        "name": "dia-03-versus-mujeres-cl-pt1.mp4",
+        "sizeMB": 10.4,
+        "mtime": "2026-12-29T00:49:50.991Z",
+        "url": ""
+      },
+      {
+        "name": "dia-02-versus-escena-pt2.mp4",
+        "sizeMB": 10.7,
+        "mtime": "2026-12-29T00:49:41.535Z",
+        "url": ""
+      },
+      {
+        "name": "dia-01-mezclas-que-funcionan-pt2.mp4",
+        "sizeMB": 7.9,
+        "mtime": "2026-12-29T00:49:32.450Z",
+        "url": ""
+      },
+      {
+        "name": "46-convocatoria-escena-elpasaje.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:49:14.301Z",
+        "url": ""
+      },
+      {
+        "name": "45-versus-grafica-guaracha-vs-trap.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:49:12.452Z",
+        "url": ""
+      },
+      {
+        "name": "44-versus-grafica-galee-vs-piero.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:49:11.214Z",
+        "url": ""
+      },
+      {
+        "name": "43-mujeres-que-mandan-cl-vol2.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:49:09.424Z",
+        "url": ""
+      },
+      {
+        "name": "42-djs-guaracha-en-subida-pt2.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:49:08.146Z",
+        "url": ""
+      },
+      {
+        "name": "41-top-emergentes-calle-vol2.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T00:49:06.353Z",
+        "url": ""
+      }
+    ]
+  },
   "liveCounts": {
     "radar_artistas_vivo": 211,
+    "reels_mp4_pc": 84,
     "yt_episodios_mp4": 3,
     "yt_shorts_listos": 74,
     "posts_ig_generados": 47,
-    "synced_at": "29-12-2026, 04:00:09",
-    "synced_iso": "2026-12-29T07:00:09.753Z"
+    "historias_listas": 13,
+    "banco_semana_listos": 14,
+    "synced_at": "29-12-2026, 04:03:43",
+    "synced_iso": "2026-12-29T07:03:43.298Z"
   }
 }
