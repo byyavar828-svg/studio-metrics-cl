@@ -7,13 +7,14 @@
     <meta http-equiv="Expires" content="0" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EL PASAJE STUDIO — Métricas en Vivo</title>
+    <title>EL PASAJE STUDIO — Números Reales y Gráficos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
       rel="stylesheet"
     />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
     <style>
       :root {
         --bg: #09090b;
@@ -26,7 +27,7 @@
         --green: #22c55e;
         --cyan: #00f5d4;
         --amber: #f59e0b;
-        --pink: #ec4899;
+        --blue: #38bdf8;
       }
       * { box-sizing: border-box; margin: 0; padding: 0; }
       body {
@@ -36,18 +37,16 @@
         min-height: 100vh;
         line-height: 1.45;
       }
-
-      /* Sticky Top Header */
       .topbar {
         position: sticky;
         top: 0;
         z-index: 40;
-        background: rgba(9, 9, 11, 0.92);
+        background: rgba(9, 9, 11, 0.94);
         backdrop-filter: blur(12px);
         border-bottom: 1px solid var(--border);
       }
       .topbar-inner {
-        max-width: 1120px;
+        max-width: 1180px;
         margin: 0 auto;
         padding: 14px 18px;
         display: flex;
@@ -56,56 +55,27 @@
         justify-content: space-between;
         gap: 12px;
       }
-      .brand {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-      }
+      .brand { display: flex; align-items: center; gap: 12px; }
       .brand img {
-        width: 40px;
-        height: 40px;
-        border-radius: 999px;
-        border: 2px solid var(--red);
-        object-fit: cover;
+        width: 40px; height: 40px; border-radius: 999px;
+        border: 2px solid var(--red); object-fit: cover;
       }
       .brand-title {
         font-family: 'Space Grotesk', sans-serif;
-        font-size: 18px;
-        font-weight: 700;
-        letter-spacing: -0.02em;
+        font-size: 18px; font-weight: 700; letter-spacing: -0.02em;
       }
       .brand-meta {
         font-family: 'JetBrains Mono', monospace;
-        font-size: 11px;
-        color: var(--muted);
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        margin-top: 2px;
+        font-size: 11px; color: var(--muted);
+        display: flex; align-items: center; gap: 8px; margin-top: 2px;
       }
-      .status-dot {
-        display: inline-block;
-        width: 8px;
-        height: 8px;
-        border-radius: 999px;
-        background: var(--green);
-      }
-      .actions {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        flex-wrap: wrap;
-      }
+      .status-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--green); display: inline-block; }
+      .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
       .btn {
-        background: var(--surface-2);
-        color: var(--text);
-        border: 1px solid var(--border);
-        padding: 8px 14px;
-        border-radius: 8px;
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 13px;
-        font-weight: 600;
-        cursor: pointer;
+        background: var(--surface-2); color: var(--text);
+        border: 1px solid var(--border); padding: 8px 14px;
+        border-radius: 8px; font-family: 'Space Grotesk', sans-serif;
+        font-size: 13px; font-weight: 600; cursor: pointer;
         transition: all 0.15s ease;
       }
       .btn:hover { background: #24242d; border-color: rgba(255, 255, 255, 0.22); }
@@ -113,203 +83,123 @@
       .btn-primary:hover { background: #cf2e3b; }
       .btn:disabled { opacity: 0.55; cursor: wait; }
 
-      /* Clean Horizontal Tab Bar */
       .tabs-wrap {
-        max-width: 1120px;
-        margin: 0 auto;
-        padding: 0 18px 12px;
-        display: flex;
-        gap: 8px;
-        overflow-x: auto;
-        scrollbar-width: none;
+        max-width: 1180px; margin: 0 auto; padding: 0 18px 12px;
+        display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
       }
       .tabs-wrap::-webkit-scrollbar { display: none; }
       .tab-btn {
-        background: transparent;
-        border: 1px solid var(--border);
-        color: var(--muted);
-        padding: 8px 15px;
-        border-radius: 999px;
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 13px;
-        font-weight: 600;
-        cursor: pointer;
-        white-space: nowrap;
-        transition: all 0.15s ease;
+        background: transparent; border: 1px solid var(--border);
+        color: var(--muted); padding: 8px 15px; border-radius: 999px;
+        font-family: 'Space Grotesk', sans-serif; font-size: 13px;
+        font-weight: 600; cursor: pointer; white-space: nowrap;
       }
-      .tab-btn:hover { color: var(--text); border-color: rgba(255, 255, 255, 0.22); }
+      .tab-btn:hover { color: var(--text); }
       .tab-btn.active {
-        background: rgba(230, 57, 70, 0.16);
-        border-color: var(--red);
-        color: #fff;
+        background: rgba(230, 57, 70, 0.16); border-color: var(--red); color: #fff;
       }
 
-      /* Main Container */
-      main {
-        max-width: 1120px;
-        margin: 0 auto;
-        padding: 20px 18px 64px;
-      }
+      main { max-width: 1180px; margin: 0 auto; padding: 20px 18px 64px; }
       .view { display: none; flex-direction: column; gap: 18px; }
       .view.active { display: flex; }
 
-      /* Cards & Grids */
       .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-      .kpi-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+      .kpi-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
       .card {
-        background: var(--surface);
-        border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 18px 20px;
+        background: var(--surface); border: 1px solid var(--border);
+        border-radius: 14px; padding: 18px 20px;
       }
       .card-head {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 10px;
-        margin-bottom: 12px;
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 10px; margin-bottom: 14px; flex-wrap: wrap;
       }
       .card-title {
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 17px;
-        font-weight: 700;
-        display: flex;
-        align-items: center;
-        gap: 8px;
+        font-family: 'Space Grotesk', sans-serif; font-size: 16px;
+        font-weight: 700; display: flex; align-items: center; gap: 8px;
       }
       .badge {
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 11px;
-        font-weight: 700;
-        padding: 4px 9px;
-        border-radius: 999px;
-        background: rgba(255, 255, 255, 0.06);
-        color: var(--muted);
+        font-family: 'JetBrains Mono', monospace; font-size: 11px;
+        font-weight: 700; padding: 4px 9px; border-radius: 999px;
+        background: rgba(255, 255, 255, 0.06); color: var(--muted);
         border: 1px solid var(--border);
       }
       .badge.green { color: var(--green); border-color: rgba(34, 197, 94, 0.35); background: rgba(34, 197, 94, 0.1); }
       .badge.red { color: #ff6b76; border-color: rgba(230, 57, 70, 0.4); background: rgba(230, 57, 70, 0.12); }
 
       .kpi-box {
-        background: var(--surface-2);
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        padding: 12px 13px;
+        background: var(--surface-2); border: 1px solid var(--border);
+        border-radius: 10px; padding: 12px 13px;
       }
       .kpi-lbl {
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 10px;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        color: var(--muted);
+        font-family: 'JetBrains Mono', monospace; font-size: 10px;
+        text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
       }
       .kpi-val {
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 26px;
-        font-weight: 700;
-        margin-top: 4px;
+        font-family: 'Space Grotesk', sans-serif; font-size: 26px;
+        font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums;
       }
       .kpi-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
 
-      /* Lists & Bars */
-      .win-list { display: flex; flex-direction: column; gap: 10px; }
+      .chart-box { position: relative; width: 100%; height: 270px; }
+      .chart-box.tall { height: 340px; }
+
+      .win-list { display: flex; flex-direction: column; gap: 8px; }
       .win-item {
-        background: var(--surface-2);
-        border: 1px solid var(--border);
-        border-left: 4px solid var(--green);
-        border-radius: 10px;
-        padding: 11px 14px;
-        font-size: 14px;
+        background: var(--surface-2); border: 1px solid var(--border);
+        border-left: 4px solid var(--green); border-radius: 10px;
+        padding: 10px 14px; font-size: 13.5px;
       }
 
-      .bar-list { display: flex; flex-direction: column; gap: 12px; }
-      .bar-item { display: flex; flex-direction: column; gap: 6px; }
-      .bar-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13px; }
-      .bar-name { font-weight: 600; color: var(--text); }
-      .bar-val { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
-      .bar-track { height: 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
-      .bar-fill { height: 100%; border-radius: 999px; background: var(--red); }
-
-      /* Clean Rows */
       .item-list { display: flex; flex-direction: column; gap: 10px; }
       .row-card {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-        background: var(--surface-2);
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        padding: 12px 14px;
+        display: flex; align-items: center; justify-content: space-between;
+        gap: 12px; background: var(--surface-2); border: 1px solid var(--border);
+        border-radius: 10px; padding: 12px 14px;
       }
       .row-card a {
-        color: var(--cyan);
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 12px;
-        text-decoration: none;
-        white-space: nowrap;
+        color: var(--cyan); font-family: 'JetBrains Mono', monospace;
+        font-size: 12px; text-decoration: none; white-space: nowrap;
       }
       .row-card a:hover { text-decoration: underline; }
       .row-title { font-size: 14px; font-weight: 600; }
       .row-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
 
-      /* Radar Search & Table */
-      .radar-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+      .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
       .search-input {
-        flex: 1;
-        min-width: 210px;
-        background: var(--surface-2);
-        border: 1px solid var(--border);
-        color: var(--text);
-        padding: 10px 13px;
-        border-radius: 8px;
-        font-size: 14px;
+        flex: 1; min-width: 200px; background: var(--surface-2);
+        border: 1px solid var(--border); color: var(--text);
+        padding: 9px 13px; border-radius: 8px; font-size: 13.5px;
       }
       .filter-select {
-        background: var(--surface-2);
-        border: 1px solid var(--border);
-        color: var(--text);
-        padding: 10px 12px;
-        border-radius: 8px;
-        font-size: 13px;
+        background: var(--surface-2); border: 1px solid var(--border);
+        color: var(--text); padding: 9px 12px; border-radius: 8px; font-size: 13px;
       }
-      .table-wrap { overflow-x: auto; }
+      .table-wrap { overflow-x: auto; max-height: 520px; overflow-y: auto; }
       table { width: 100%; border-collapse: collapse; font-size: 13px; }
       th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
       th {
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 11px;
-        color: var(--muted);
-        text-transform: uppercase;
+        position: sticky; top: 0; background: var(--surface);
+        font-family: 'JetBrains Mono', monospace; font-size: 11px;
+        color: var(--muted); text-transform: uppercase; z-index: 2;
       }
+      td.num { font-family: 'JetBrains Mono', monospace; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+      th.num { text-align: right; }
       .ig-link { color: var(--cyan); font-family: 'JetBrains Mono', monospace; text-decoration: none; }
       .ig-link:hover { text-decoration: underline; }
 
-      /* Toast */
       #toast {
-        position: fixed;
-        bottom: 20px;
-        right: 20px;
-        z-index: 80;
-        background: #18181f;
-        border: 1px solid var(--green);
-        color: #fff;
-        padding: 10px 16px;
-        border-radius: 10px;
-        font-size: 13px;
-        font-weight: 600;
-        opacity: 0;
-        pointer-events: none;
-        transform: translateY(8px);
-        transition: all 0.2s ease;
+        position: fixed; bottom: 20px; right: 20px; z-index: 80;
+        background: #18181f; border: 1px solid var(--green); color: #fff;
+        padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
+        opacity: 0; pointer-events: none; transform: translateY(8px); transition: all 0.2s ease;
       }
       #toast.show { opacity: 1; transform: translateY(0); }
 
-      @media (max-width: 780px) {
+      @media (max-width: 820px) {
         .grid-2 { grid-template-columns: 1fr; }
         .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .kpi-val { font-size: 22px; }
-        .topbar-inner { padding: 12px 14px; }
+        .chart-box { height: 230px; }
         main { padding: 14px 12px 48px; }
         .card { padding: 14px; }
       }
@@ -361,37 +251,37 @@
         </div>
       </div>
       <nav class="tabs-wrap">
-        <button class="tab-btn active" data-tab="resumen">📊 Resumen</button>
-        <button class="tab-btn" data-tab="instagram">📸 Instagram</button>
+        <button class="tab-btn active" data-tab="resumen">📊 Resumen &amp; Gráficos</button>
+        <button class="tab-btn" data-tab="instagram">📸 Instagram (96 Reels)</button>
         <button class="tab-btn" data-tab="youtube">▶ YouTube</button>
         <button class="tab-btn" data-tab="radar">🎯 Radar &amp; Tandas</button>
       </nav>
     </header>
 
     <main>
-      <!-- TAB 1: RESUMEN -->
+      <!-- TAB 1: RESUMEN & GRÁFICOS REALES -->
       <section id="view-resumen" class="view active">
         <div class="grid-2">
           <div class="card">
             <div class="card-head">
               <div class="card-title">📸 Instagram <span style="color:var(--muted);font-weight:500;">@elpasaje.cl</span></div>
-              <span class="badge green" id="ig-grid-badge">42 posts · 14×3</span>
+              <span class="badge green" id="ig-grid-badge">--</span>
             </div>
             <div class="kpi-row">
               <div class="kpi-box">
-                <div class="kpi-lbl">Seguidores</div>
+                <div class="kpi-lbl">Seguidores Reales</div>
                 <div class="kpi-val" id="ig-followers">--</div>
-                <div class="kpi-sub" id="ig-followers-sub">en vivo</div>
+                <div class="kpi-sub" id="ig-followers-sub">--</div>
               </div>
               <div class="kpi-box">
-                <div class="kpi-lbl">Reels</div>
+                <div class="kpi-lbl">Vistas Exactas Reels</div>
+                <div class="kpi-val" style="color:var(--green);" id="ig-views">--</div>
+                <div class="kpi-sub" id="ig-avg">-- prom. / Reel</div>
+              </div>
+              <div class="kpi-box">
+                <div class="kpi-lbl">Reels Publicados</div>
                 <div class="kpi-val" id="ig-reels">--</div>
-                <div class="kpi-sub">fuera de grilla</div>
-              </div>
-              <div class="kpi-box">
-                <div class="kpi-lbl">Vistas Est.</div>
-                <div class="kpi-val" id="ig-views">--</div>
-                <div class="kpi-sub" id="ig-inter">-- interacciones</div>
+                <div class="kpi-sub" id="ig-over1k">-- sobre 1,000 vistas</div>
               </div>
             </div>
           </div>
@@ -399,63 +289,93 @@
           <div class="card">
             <div class="card-head">
               <div class="card-title">▶ YouTube <span style="color:var(--muted);font-weight:500;">@elpasajecl</span></div>
-              <span class="badge red" id="yt-inv-badge">-- Shorts listos</span>
+              <span class="badge red" id="yt-inv-badge">--</span>
             </div>
             <div class="kpi-row">
               <div class="kpi-box">
                 <div class="kpi-lbl">Suscriptores</div>
                 <div class="kpi-val" id="yt-subs">--</div>
-                <div class="kpi-sub">canal oficial</div>
+                <div class="kpi-sub">exactos</div>
               </div>
               <div class="kpi-box">
-                <div class="kpi-lbl">Vistas 48h</div>
-                <div class="kpi-val" id="yt-views">--</div>
+                <div class="kpi-lbl">Vistas Exactas 48h</div>
+                <div class="kpi-val" style="color:var(--blue);" id="yt-views">--</div>
                 <div class="kpi-sub" id="yt-hours">-- h reprod.</div>
               </div>
               <div class="kpi-box">
-                <div class="kpi-lbl">Publicados</div>
+                <div class="kpi-lbl">Videos Públicos</div>
                 <div class="kpi-val" id="yt-pub">--</div>
-                <div class="kpi-sub">Eps + Shorts</div>
+                <div class="kpi-sub">Eps 16:9 + Shorts</div>
               </div>
             </div>
           </div>
         </div>
 
+        <!-- REAL CHARTS ROW -->
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">📈 Crecimiento Real de Seguidores IG</div>
+              <span class="badge green">Exacto</span>
+            </div>
+            <div class="chart-box"><canvas id="chart-followers"></canvas></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <div class="card-title">🍩 Distribución de Vistas (96 Reels)</div>
+              <span class="badge">Por tramo</span>
+            </div>
+            <div class="chart-box"><canvas id="chart-dist"></canvas></div>
+          </div>
+        </div>
+
         <div class="card">
           <div class="card-head">
-            <div class="card-title">📈 En qué estamos subiendo</div>
+            <div class="card-title">⚡ Qué está subiendo hoy (datos exactos)</div>
             <span class="badge" id="data-date">--</span>
           </div>
           <div class="win-list" id="wins-list"></div>
         </div>
       </section>
 
-      <!-- TAB 2: INSTAGRAM -->
+      <!-- TAB 2: INSTAGRAM 96 REELS REALES -->
       <section id="view-instagram" class="view">
-        <div class="grid-2">
-          <div class="card">
-            <div class="card-head">
-              <div class="card-title">🔥 Top 5 Reels Reales</div>
-              <span class="badge green">Orgánico IG</span>
-            </div>
-            <div class="bar-list" id="ig-top5"></div>
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">📊 Top 10 Reels Reales (Vistas Exactas)</div>
+            <span class="badge green" id="ig-top10-sum">--</span>
           </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="card-title">🎯 Rendimiento por Formato</div>
-              <span class="badge">Qué replicar</span>
-            </div>
-            <div class="bar-list" id="ig-formats"></div>
-          </div>
+          <div class="chart-box tall"><canvas id="chart-top10"></canvas></div>
         </div>
 
         <div class="card">
           <div class="card-head">
-            <div class="card-title">🆕 Últimas Publicaciones &amp; Colaboraciones</div>
-            <span class="badge">Verificadas</span>
+            <div class="card-title">📋 Tabla Completa de Todos los Reels Reales</div>
+            <span class="badge" id="reels-table-count">-- Reels</span>
           </div>
-          <div class="item-list" id="ig-recent"></div>
+          <div class="controls">
+            <input type="search" id="reel-search" class="search-input" placeholder="Buscar Reel por artista, título o código..." />
+            <select id="reel-sort" class="filter-select">
+              <option value="views_desc">Orden: Más vistos primero</option>
+              <option value="views_asc">Orden: Menos vistos primero</option>
+              <option value="recent">Orden: Más recientes primero</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Título / Portada</th>
+                  <th class="num">Vistas Exactas</th>
+                  <th class="num">% Total</th>
+                  <th>Link</th>
+                </tr>
+              </thead>
+              <tbody id="reels-tbody"></tbody>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -464,18 +384,18 @@
         <div class="grid-2">
           <div class="card">
             <div class="card-head">
-              <div class="card-title">📺 Episodios Largos 16:9</div>
-              <a href="https://www.youtube.com/@elpasajecl" target="_blank" rel="noopener" class="badge red" style="text-decoration:none;">Abrir Canal ↗</a>
+              <div class="card-title">📊 Top YouTube Shorts (Vistas Exactas)</div>
+              <span class="badge" id="yt-shorts-disk">--</span>
             </div>
-            <div class="item-list" id="yt-episodes"></div>
+            <div class="chart-box"><canvas id="chart-yt-shorts"></canvas></div>
           </div>
 
           <div class="card">
             <div class="card-head">
-              <div class="card-title">⚡ Top YouTube Shorts</div>
-              <span class="badge" id="yt-shorts-disk">-- listos en PC</span>
+              <div class="card-title">📺 Episodios Largos 16:9</div>
+              <a href="https://www.youtube.com/@elpasajecl" target="_blank" rel="noopener" class="badge red" style="text-decoration:none;">Abrir Canal ↗</a>
             </div>
-            <div class="bar-list" id="yt-shorts"></div>
+            <div class="item-list" id="yt-episodes"></div>
           </div>
         </div>
       </section>
@@ -495,7 +415,7 @@
             <div class="card-title">🎯 Radar Escena Chilena</div>
             <span class="badge" id="radar-count">0 cuentas</span>
           </div>
-          <div class="radar-controls">
+          <div class="controls">
             <input type="search" id="radar-search" class="search-input" placeholder="Buscar por nombre, @handle o estilo..." />
             <select id="radar-tier" class="filter-select">
               <option value="all">Todas las categorías</option>
@@ -522,7 +442,10 @@
 
     <script>
       const MODE = document.documentElement.dataset.mode || 'local';
+      let allReels = [];
+      let totalReelViews = 0;
       let allArtists = [];
+      const charts = {};
 
       function showToast(msg, isErr = false) {
         const t = document.getElementById('toast');
@@ -538,7 +461,12 @@
         return Number(n).toLocaleString('es-CL');
       }
 
-      // Tabs
+      function makeChart(id, config) {
+        if (charts[id]) charts[id].destroy();
+        const ctx = document.getElementById(id).getContext('2d');
+        charts[id] = new Chart(ctx, config);
+      }
+
       document.querySelectorAll('.tab-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
           document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
@@ -548,7 +476,6 @@
         });
       });
 
-      // Show PC -> Cloud sync button only when running on local PC server
       const syncBtn = document.getElementById('btn-sync-cloud');
       if (MODE === 'local') {
         document.getElementById('mode-label').textContent = 'PC LOCAL EN VIVO';
@@ -580,26 +507,56 @@
         return res.json();
       }
 
+      function renderReelsTable() {
+        const q = (document.getElementById('reel-search').value || '').toLowerCase().trim();
+        const sort = document.getElementById('reel-sort').value;
+        let rows = allReels.filter((r) => !q || `${r.titulo} ${r.codigo}`.toLowerCase().includes(q));
+        if (sort === 'views_desc') rows = [...rows].sort((a, b) => b.vistas - a.vistas);
+        else if (sort === 'views_asc') rows = [...rows].sort((a, b) => a.vistas - b.vistas);
+        else rows = [...rows].sort((a, b) => a.n - b.n);
+
+        document.getElementById('reels-table-count').textContent = `${rows.length} / ${allReels.length} Reels · ${fmtNum(rows.reduce((s, r) => s + r.vistas, 0))} vistas`;
+        document.getElementById('reels-tbody').innerHTML = rows
+          .map((r, idx) => {
+            const pct = totalReelViews ? ((r.vistas / totalReelViews) * 100).toFixed(1) : '0.0';
+            const color = r.vistas >= 1000 ? 'color:var(--green);' : r.vistas >= 500 ? 'color:var(--cyan);' : '';
+            return `
+              <tr>
+                <td style="color:var(--muted);font-family:'JetBrains Mono',monospace;">${idx + 1}</td>
+                <td><strong>${r.titulo}</strong></td>
+                <td class="num" style="${color}">${fmtNum(r.vistas)}</td>
+                <td class="num" style="color:var(--muted);">${pct}%</td>
+                <td><a class="ig-link" href="https://www.instagram.com/reel/${r.codigo}/" target="_blank" rel="noopener">Ver ↗</a></td>
+              </tr>`;
+          })
+          .join('');
+      }
+
       function renderAnalytics(payload) {
         const alg = payload.analytics || {};
         const live = payload.liveCounts || {};
         const ig = alg.metricas_snapshot || {};
         const yt = alg.youtube_snapshot || {};
 
+        allReels = Array.isArray(alg.reels_reales) ? alg.reels_reales : [];
+        totalReelViews = allReels.reduce((s, r) => s + (Number(r.vistas) || 0), 0) || ig.vistas_totales_ig || 0;
+        const avgViews = allReels.length ? Math.round(totalReelViews / allReels.length) : 0;
+        const over1k = allReels.filter((r) => r.vistas >= 1000).length;
+
         document.getElementById('sync-time').textContent = 'Act: ' + (live.synced_at || '--');
-        document.getElementById('data-date').textContent = (alg.actualizado || '').replace('T', ' ').slice(0, 16);
+        document.getElementById('data-date').textContent = 'Corte: ' + (alg.actualizado || '').replace('T', ' ').slice(0, 16);
 
-        // IG Summary
+        // IG exact KPIs (zero estimates!)
         document.getElementById('ig-followers').textContent = fmtNum(ig.seguidores_total);
-        document.getElementById('ig-followers-sub').textContent = ig.seguidores_nuevos_48h ? `+${ig.seguidores_nuevos_48h} en 48h` : 'seguidores';
-        document.getElementById('ig-reels').textContent = fmtNum(ig.reels_publicados_ig);
-        document.getElementById('ig-views').textContent = ig.vistas_totales_ig >= 1000 ? Math.round(ig.vistas_totales_ig / 1000) + 'K+' : fmtNum(ig.vistas_totales_ig);
-        document.getElementById('ig-inter').textContent = `${fmtNum(ig.interacciones_totales_cuenta)} interacciones`;
+        document.getElementById('ig-followers-sub').textContent = `+${ig.seguidores_nuevos_48h || 0} en 48h · ${fmtNum(ig.seguidos)} seguidos`;
+        document.getElementById('ig-views').textContent = fmtNum(totalReelViews);
+        document.getElementById('ig-avg').textContent = `${fmtNum(avgViews)} prom. / Reel`;
+        document.getElementById('ig-reels').textContent = fmtNum(allReels.length || ig.reels_publicados_ig);
+        document.getElementById('ig-over1k').textContent = `${over1k} Reels sobre 1,000 vistas`;
         const posts = ig.publicaciones_feed || 0;
-        const rows = Math.floor(posts / 3);
-        document.getElementById('ig-grid-badge').textContent = `${posts} posts · ${rows}×3 ${posts % 3 === 0 ? '✅' : '⚠️'}`;
+        document.getElementById('ig-grid-badge').textContent = `${posts} posts · ${Math.floor(posts / 3)}×3 ${posts % 3 === 0 ? '✅' : '⚠️'}`;
 
-        // YT Summary
+        // YT exact KPIs
         document.getElementById('yt-subs').textContent = fmtNum(yt.suscriptores);
         document.getElementById('yt-views').textContent = fmtNum(yt.vistas_48h);
         document.getElementById('yt-hours').textContent = `${yt.horas_reproduccion || 0} h reprod.`;
@@ -612,97 +569,140 @@
           .map((w) => `<div class="win-item">${w}</div>`)
           .join('');
 
-        // Top 5 IG Reels
-        const top5 = alg.top_5_contenido || [];
-        const maxV = Math.max(...top5.map((x) => x.vistas || 0), 1);
-        document.getElementById('ig-top5').innerHTML = top5
-          .map((item) => {
-            const pct = Math.max(8, Math.round((item.vistas / maxV) * 100));
-            return `
-              <div class="bar-item">
-                <div class="bar-top">
-                  <span class="bar-name">#${item.puesto} · ${item.titulo}</span>
-                  <span class="bar-val">${fmtNum(item.vistas)} vistas</span>
-                </div>
-                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:#e63946;"></div></div>
-              </div>`;
-          })
-          .join('');
+        // CHART 1: Followers Growth Line Chart
+        const hist = alg.historial_seguidores || [];
+        makeChart('chart-followers', {
+          type: 'line',
+          data: {
+            labels: hist.map((h) => h.fecha),
+            datasets: [{
+              label: 'Seguidores IG',
+              data: hist.map((h) => h.seguidores),
+              borderColor: '#e63946',
+              backgroundColor: 'rgba(230, 57, 70, 0.18)',
+              borderWidth: 3,
+              pointRadius: 5,
+              pointBackgroundColor: '#ffffff',
+              pointBorderColor: '#e63946',
+              fill: true,
+              tension: 0.3,
+            }],
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.05)' } },
+              y: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.06)' }, beginAtZero: false },
+            },
+          },
+        });
 
-        // Formats
-        const fmts = alg.rendimiento_por_formato || [];
-        const maxF = Math.max(...fmts.map((x) => x.vistas_promedio || 0), 1);
-        document.getElementById('ig-formats').innerHTML = fmts
-          .map((f) => {
-            const pct = Math.max(5, Math.round((f.vistas_promedio / maxF) * 100));
-            return `
-              <div class="bar-item">
-                <div class="bar-top">
-                  <span class="bar-name">${f.formato} <span style="color:${f.color};font-size:11px;font-family:'JetBrains Mono',monospace;">[${f.nivel}]</span></span>
-                  <span class="bar-val">${fmtNum(f.vistas_promedio)}</span>
-                </div>
-                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${f.color};"></div></div>
-              </div>`;
-          })
-          .join('');
+        // CHART 2: Distribution Doughnut
+        const b1k = allReels.filter((r) => r.vistas >= 1000).reduce((s, r) => s + r.vistas, 0);
+        const b500 = allReels.filter((r) => r.vistas >= 500 && r.vistas < 1000).reduce((s, r) => s + r.vistas, 0);
+        const b200 = allReels.filter((r) => r.vistas >= 200 && r.vistas < 500).reduce((s, r) => s + r.vistas, 0);
+        const bLow = allReels.filter((r) => r.vistas < 200).reduce((s, r) => s + r.vistas, 0);
+        makeChart('chart-dist', {
+          type: 'doughnut',
+          data: {
+            labels: [
+              `1,000+ vistas (${allReels.filter((r) => r.vistas >= 1000).length} Reels)`,
+              `500–999 (${allReels.filter((r) => r.vistas >= 500 && r.vistas < 1000).length} Reels)`,
+              `200–499 (${allReels.filter((r) => r.vistas >= 200 && r.vistas < 500).length} Reels)`,
+              `< 200 (${allReels.filter((r) => r.vistas < 200).length} Reels)`,
+            ],
+            datasets: [{
+              data: [b1k, b500, b200, bLow],
+              backgroundColor: ['#22c55e', '#00f5d4', '#f59e0b', '#e63946'],
+              borderColor: '#131317',
+              borderWidth: 3,
+            }],
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+              legend: { position: 'right', labels: { color: '#d4d4d8', boxWidth: 12, font: { size: 12 } } },
+            },
+          },
+        });
 
-        // Recent IG Posts
-        document.getElementById('ig-recent').innerHTML = (alg.ultimas_publicaciones_ig || [])
-          .map(
-            (p) => `
-            <div class="row-card">
-              <div>
-                <div class="row-title"><span class="badge" style="margin-right:6px;">${p.tipo}</span> ${p.titulo}</div>
-                <div class="row-sub">Colaboración / Etiquetas: ${p.colab}</div>
-              </div>
-              <a href="${p.url}" target="_blank" rel="noopener">Abrir ↗</a>
-            </div>`
-          )
-          .join('');
+        // CHART 3: Top 10 Reels Bar Chart
+        const top10 = [...allReels].sort((a, b) => b.vistas - a.vistas).slice(0, 10);
+        const top10Sum = top10.reduce((s, r) => s + r.vistas, 0);
+        document.getElementById('ig-top10-sum').textContent = `Top 10 suman ${fmtNum(top10Sum)} vistas (${Math.round((top10Sum / (totalReelViews || 1)) * 100)}%)`;
+        makeChart('chart-top10', {
+          type: 'bar',
+          data: {
+            labels: top10.map((r) => r.titulo.length > 34 ? r.titulo.slice(0, 34) + '…' : r.titulo),
+            datasets: [{
+              label: 'Vistas exactas',
+              data: top10.map((r) => r.vistas),
+              backgroundColor: ['#22c55e', '#38bdf8', '#00f5d4', '#a855f7', '#f59e0b', '#e63946', '#ec4899', '#60a5fa', '#34d399', '#fbbf24'],
+              borderRadius: 6,
+            }],
+          },
+          options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.06)' } },
+              y: { ticks: { color: '#f4f4f5', font: { size: 12 } }, grid: { display: false } },
+            },
+          },
+        });
 
-        // YT Episodes
+        // CHART 4: YouTube Top Shorts Bar Chart
+        const shorts = yt.top_shorts || [];
+        makeChart('chart-yt-shorts', {
+          type: 'bar',
+          data: {
+            labels: shorts.map((s) => s.titulo.length > 26 ? s.titulo.slice(0, 26) + '…' : s.titulo),
+            datasets: [{
+              label: 'Vistas exactas',
+              data: shorts.map((s) => s.vistas),
+              backgroundColor: '#38bdf8',
+              borderRadius: 6,
+            }],
+          },
+          options: {
+            indexAxis: 'y',
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false } },
+            scales: {
+              x: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.06)' } },
+              y: { ticks: { color: '#f4f4f5' }, grid: { display: false } },
+            },
+          },
+        });
+
         document.getElementById('yt-episodes').innerHTML = (yt.episodios_publicos || [])
-          .map(
-            (ep) => `
+          .map((ep) => `
             <div class="row-card">
               <div>
                 <div class="row-title">${ep.num} — ${ep.titulo}</div>
-                <div class="row-sub">${fmtNum(ep.vistas)} vistas</div>
+                <div class="row-sub">${fmtNum(ep.vistas)} vistas exactas</div>
               </div>
               <a href="${ep.url}" target="_blank" rel="noopener">Ver ↗</a>
-            </div>`
-          )
+            </div>`)
           .join('');
 
-        // YT Top Shorts
-        const shorts = yt.top_shorts || [];
-        const maxS = Math.max(...shorts.map((s) => s.vistas || 0), 1);
-        document.getElementById('yt-shorts').innerHTML = shorts
-          .map((s) => {
-            const pct = Math.max(8, Math.round((s.vistas / maxS) * 100));
-            return `
-              <div class="bar-item">
-                <div class="bar-top">
-                  <span class="bar-name">${s.titulo}</span>
-                  <span class="bar-val">${fmtNum(s.vistas)} vistas</span>
-                </div>
-                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:#38bdf8;"></div></div>
-              </div>`;
-          })
-          .join('');
-
-        // Next Batches
         document.getElementById('next-batches').innerHTML = (alg.proximas_tandas || [])
-          .map(
-            (t) => `
+          .map((t) => `
             <div class="row-card">
               <div>
                 <div class="row-title"><span class="badge red" style="margin-right:8px;">#${t.prioridad}</span>${t.titulo}</div>
                 <div class="row-sub">${t.detalle}</div>
               </div>
-            </div>`
-          )
+            </div>`)
           .join('');
+
+        renderReelsTable();
       }
 
       function renderRadar() {
@@ -729,6 +729,8 @@
           .join('');
       }
 
+      document.getElementById('reel-search').addEventListener('input', renderReelsTable);
+      document.getElementById('reel-sort').addEventListener('change', renderReelsTable);
       document.getElementById('radar-search').addEventListener('input', renderRadar);
       document.getElementById('radar-tier').addEventListener('change', renderRadar);
 
@@ -749,7 +751,7 @@
           tierSel.innerHTML = '<option value="all">Todas las categorías</option>' + tiers.map((t) => `<option value="${t}">${t}</option>`).join('');
           tierSel.value = tiers.includes(curTier) ? curTier : 'all';
           renderRadar();
-          if (notify) showToast('Datos actualizados en vivo ✓');
+          if (notify) showToast('Números exactos actualizados ✓');
         } catch (err) {
           showToast('Error al cargar datos: ' + err.message, true);
         } finally {
