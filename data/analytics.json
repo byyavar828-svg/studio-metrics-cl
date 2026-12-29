@@ -1,11 +1,11 @@
 {
   "analytics": {
-    "actualizado": "2026-12-27T22:15:00-03:00",
+    "actualizado": "2026-12-28T21:19:00-03:00",
     "metricas_snapshot": {
-      "publicaciones_feed": 33,
-      "seguidores_total": 77,
-      "seguidores_nuevos_hoy": 67,
-      "seguidos": 182,
+      "publicaciones_feed": 36,
+      "seguidores_total": 132,
+      "seguidores_nuevos_hoy": 55,
+      "seguidos": 230,
       "cuentas_en_radar": 212,
       "interacciones_totales_cuenta": 189,
       "interacciones_no_seguidores_pct": 72,
@@ -392,7 +392,7 @@
   "liveCounts": {
     "radar_artistas_vivo": 212,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 33,
-    "server_time": "27-12-2026, 22:14:34"
+    "yt_shorts_listos": 35,
+    "server_time": "28-12-2026, 21:19:00"
   }
 }
