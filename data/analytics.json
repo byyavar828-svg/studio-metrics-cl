@@ -4,10 +4,10 @@
     "metricas_snapshot": {
       "publicaciones_feed": 48,
       "filas_grilla": 16,
-      "reels_publicados_ig": 99,
-      "seguidores_total": 171,
-      "seguidores_nuevos_48h": 94,
-      "seguidos": 268,
+      "reels_publicados_ig": 104,
+      "seguidores_total": 217,
+      "seguidores_nuevos_48h": 140,
+      "seguidos": 303,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "cuentas_que_interactuaron": 589,
@@ -794,7 +794,11 @@
         "titulo": "Rehacer Lyrics solistas verificados",
         "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
-    ]
+    ],
+    "ultima_actualizacion": "2026-12-29T20:34:55.943Z",
+    "seguidores_ig": 233,
+    "publicaciones_grilla": 51,
+    "filas_grilla": 17
   },
   "banco": {
     "marca": "@elpasaje.cl",
@@ -993,6 +997,48 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "reel-3-djs-dm-tanda3.mp4",
+        "sizeMB": 30.9,
+        "mtime": "2026-12-29T20:22:59.612Z",
+        "url": ""
+      },
+      {
+        "name": "reel-noticia-jonax-tolyfu.mp4",
+        "sizeMB": 12.2,
+        "mtime": "2026-12-29T20:07:02.602Z",
+        "url": ""
+      },
+      {
+        "name": "reel-lyric-joaquin-jonax.mp4",
+        "sizeMB": 12.5,
+        "mtime": "2026-12-29T19:57:15.173Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-ceisy-lucete.mp4",
+        "sizeMB": 3.8,
+        "mtime": "2026-12-29T19:49:29.171Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-sarieldeejay.mp4",
+        "sizeMB": 4.3,
+        "mtime": "2026-12-29T19:46:58.363Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-3-djs-pt2.mp4",
+        "sizeMB": 17.9,
+        "mtime": "2026-12-29T19:37:47.169Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-jonax-mariachi.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T19:34:27.006Z",
+        "url": ""
+      },
       {
         "name": "MONTAJE FINAL - CON LYRICS COLOR CINE.mp4",
         "sizeMB": 885.1,
@@ -1310,48 +1356,6 @@
         "sizeMB": 8.6,
         "mtime": "2026-12-27T18:10:07.811Z",
         "url": ""
-      },
-      {
-        "name": "lyric-moeazy-disco.mp4",
-        "sizeMB": 14.3,
-        "mtime": "2026-12-27T18:09:38.175Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-mujeres-cl-2026.mp4",
-        "sizeMB": 28.6,
-        "mtime": "2026-12-27T18:05:03.823Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-katteyes-nenabadbitch.mp4",
-        "sizeMB": 11,
-        "mtime": "2026-12-27T18:02:46.986Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-akriila-partedemi.mp4",
-        "sizeMB": 8,
-        "mtime": "2026-12-27T17:59:28.687Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-kmalestar-zulema.mp4",
-        "sizeMB": 11.3,
-        "mtime": "2026-12-27T17:54:18.788Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-jacobflyy-ktm.mp4",
-        "sizeMB": 6.9,
-        "mtime": "2026-12-27T17:25:25.642Z",
-        "url": ""
-      },
-      {
-        "name": "reel-productores-audiovisuales-cl.mp4",
-        "sizeMB": 2.4,
-        "mtime": "2026-12-27T16:40:57.174Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1375,6 +1379,48 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "3 DJs Emergentes Sets al DM - DJ Ghost CVNIS DjAndresiito #Shorts.mp4",
+        "sizeMB": 30.9,
+        "mtime": "2026-12-29T20:22:59.612Z",
+        "url": ""
+      },
+      {
+        "name": "ULTIMO MINUTO DJ Jonax x Toly Fu Adelanto Viral Chile 2026 #Shorts.mp4",
+        "sizeMB": 12.2,
+        "mtime": "2026-12-29T20:07:02.602Z",
+        "url": ""
+      },
+      {
+        "name": "Joaquin El Mariachi x DJ Jonax - Estaba Aqui Pensando Video Lyric #Shorts.mp4",
+        "sizeMB": 12.5,
+        "mtime": "2026-12-29T19:57:15.173Z",
+        "url": ""
+      },
+      {
+        "name": "CEISY - Lucete Prod yungfixa Mujeres Urbano Chile 2026 #Shorts.mp4",
+        "sizeMB": 3.8,
+        "mtime": "2026-12-29T19:49:29.171Z",
+        "url": ""
+      },
+      {
+        "name": "Sariel Deejay - El Incomparable Vol 1 Guaracha Chile #Shorts.mp4",
+        "sizeMB": 4.3,
+        "mtime": "2026-12-29T19:46:58.363Z",
+        "url": ""
+      },
+      {
+        "name": "3 DJs con Sets En Vivo que Siguen a El Pasaje Pt 2 - DJ Claudito Prey Hunter Jose Ignacio #Shorts.mp4",
+        "sizeMB": 17.9,
+        "mtime": "2026-12-29T19:37:47.169Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Jonax x Joaquin El Mariachi - Estaba Aqui Pensando 720K Viral Chile #Shorts.mp4",
+        "sizeMB": 7.8,
+        "mtime": "2026-12-29T19:34:27.006Z",
+        "url": ""
+      },
       {
         "name": "3 DJs Emergentes de Guaracha Chile 2026 - DJ Bizcochito El Joker DJ Sofiita #Shorts.mp4",
         "sizeMB": 26.9,
@@ -1822,6 +1868,24 @@
     ],
     "postsIg": [
       {
+        "name": "61-comunidad-pide-artistas-calle.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T20:02:39.723Z",
+        "url": ""
+      },
+      {
+        "name": "60-comunidad-pide-djs-cabina.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T20:02:38.587Z",
+        "url": ""
+      },
+      {
+        "name": "59-comunidad-pide-prods-visuales.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T20:02:36.929Z",
+        "url": ""
+      },
+      {
         "name": "58-top5-diegomdc-spotify.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-29T16:54:06.098Z",
@@ -2102,24 +2166,6 @@
         "sizeMB": 1,
         "mtime": "2026-12-27T17:41:57.063Z",
         "url": ""
-      },
-      {
-        "name": "07-top-semanal-spotify-cl.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:41:55.489Z",
-        "url": ""
-      },
-      {
-        "name": "06-top-oyentes-mensuales-cl.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:41:53.826Z",
-        "url": ""
-      },
-      {
-        "name": "05-top-semanal-youtube-cl.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:41:52.543Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2291,13 +2337,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 212,
-    "reels_mp4_pc": 89,
+    "reels_mp4_pc": 96,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 74,
-    "posts_ig_generados": 54,
+    "yt_shorts_listos": 81,
+    "posts_ig_generados": 57,
     "historias_listas": 13,
     "banco_semana_listos": 14,
-    "synced_at": "29-12-2026, 14:48:06",
-    "synced_iso": "2026-12-29T17:48:06.375Z"
+    "synced_at": "29-12-2026, 17:34:56",
+    "synced_iso": "2026-12-29T20:34:56.259Z"
   }
 }
