@@ -576,17 +576,6 @@
       "notes": "DJ escena Guaracha Chile."
     },
     {
-      "id": "ig-djjemj-1798386553261",
-      "name": "DJ JEMJ",
-      "ig": "@dj.jemj",
-      "tier": "Guaracha / DJ CL",
-      "genre": "Guaracha / Remixer CL",
-      "city": "Chile",
-      "source": "Seguidos @elpasaje.cl",
-      "status": "Prioritario",
-      "notes": "Jorge Matamala - DJ JEMJ Remixer."
-    },
-    {
       "id": "ig-djfranciz-1798386553261",
       "name": "DJ Franciz",
       "ig": "@djfranciz_",
@@ -1738,40 +1727,6 @@
       "sub": "Eventos / Escena Underground",
       "ig": "@trapcitycl",
       "source": "Circuito Underground CL"
-    }
-  ],
-  "releases": [
-    {
-      "date": "2026-12-25",
-      "artist": "3PunkDogg ft. FLEX'D",
-      "title": "Al Sur (Single + Video)",
-      "format": "Post 4:5 Estreno",
-      "metrics": "Detectado en ElGeneroChile",
-      "status": "Por publicar"
-    },
-    {
-      "date": "2026-12-25",
-      "artist": "Jere Klein vs Catti",
-      "title": "Final Ãlbum del AÃ±o 2026 (JEREMIAS vs La J)",
-      "format": "Carrusel 5 LÃ¡minas",
-      "metrics": "Detectado en Trap2Day",
-      "status": "Por publicar"
-    },
-    {
-      "date": "2026-12-24",
-      "artist": "Cris MJ, Pailita, Young Cister",
-      "title": "4to Aniversario LlÃ¡mame BebÃ©",
-      "format": "Post 4:5 EfemÃ©ride",
-      "metrics": "Detectado en ElGenero7",
-      "status": "Por publicar"
-    },
-    {
-      "date": "2026-12-23",
-      "artist": "Negro Sepu",
-      "title": "Te LlevarÃ© a las Estrellas",
-      "format": "Post 4:5 Emergente",
-      "metrics": "Detectado en ElGeneroChile",
-      "status": "Por publicar"
     }
   ]
 }
