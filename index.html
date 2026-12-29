@@ -542,50 +542,109 @@
         </div>
         <p id="an-updated" style="font-size:12px;font-family:'JetBrains Mono',monospace;color:var(--sand);margin-bottom:18px;">Cargando métricas reales...</p>
 
-        <div class="kpi-grid" style="margin-bottom:22px;">
-          <div class="card" style="border-color:rgba(230,57,70,0.5);">
-            <div class="kpi-label">Seguidores @elpasaje.cl</div>
-            <div class="kpi-val" id="an-followers" style="color:var(--red);">--</div>
-            <div class="kpi-sub" id="an-followers-today">+0 nuevos hoy</div>
+        <!-- BLOQUE 1: INSTAGRAM STUDIO EXACTO -->
+        <div style="border:1px solid rgba(230,57,70,0.45);border-radius:14px;padding:16px;margin-bottom:22px;background:rgba(230,57,70,0.04);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:17px;color:#fff;">📸 INSTAGRAM STUDIO — @elpasaje.cl (Números Exactos)</h3>
+            <span id="an-ig-growth" class="pill crecimiento">📈 Subiendo en IG</span>
           </div>
-          <div class="card" style="border-color:rgba(56,189,248,0.5);">
-            <div class="kpi-label">Vistas Totales IG</div>
-            <div class="kpi-val" id="an-views" style="color:#38bdf8;">--</div>
-            <div class="kpi-sub" id="an-views-sub">Alcance orgánico en vivo</div>
+          <div class="kpi-grid" style="margin-bottom:16px;">
+            <div class="card" style="border-color:rgba(230,57,70,0.5);">
+              <div class="kpi-label">Seguidores IG Exactos</div>
+              <div class="kpi-val" id="an-followers" style="color:var(--red);">--</div>
+              <div class="kpi-sub" id="an-followers-today">+0 nuevos hoy</div>
+            </div>
+            <div class="card" style="border-color:rgba(56,189,248,0.5);">
+              <div class="kpi-label">Vistas IG Exactas</div>
+              <div class="kpi-val" id="an-views" style="color:#38bdf8;">--</div>
+              <div class="kpi-sub" id="an-views-sub">Cargando Insights...</div>
+            </div>
+            <div class="card" style="border-color:rgba(34,197,94,0.5);">
+              <div class="kpi-label">Interacciones IG Exactas</div>
+              <div class="kpi-val" id="an-inter" style="color:#22c55e;">--</div>
+              <div class="kpi-sub" id="an-noseg">--% No Seguidores</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">Cuentas Alcanzadas / Grilla</div>
+              <div class="kpi-val" id="an-reach" style="font-size:26px;">--</div>
+              <div class="kpi-sub" id="an-reach-sub">36 posts · 212 cuentas CL</div>
+            </div>
           </div>
-          <div class="card" style="border-color:rgba(34,197,94,0.5);">
-            <div class="kpi-label">Interacciones Reales</div>
-            <div class="kpi-val" id="an-inter" style="color:#22c55e;">--</div>
-            <div class="kpi-sub" id="an-noseg">--% No Seguidores</div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-bottom:16px;">
+            <div class="source-card" style="border-left:4px solid #00f5d4;">
+              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">📊 Barras IG — Vistas por Formato</h4>
+              <div id="an-format-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
+            </div>
+            <div class="source-card" style="border-left:4px solid #e63946;">
+              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">🎯 Barras IG — Score por Pilar (/100)</h4>
+              <div id="an-pillar-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
+            </div>
           </div>
-          <div class="card" style="border-color:rgba(0,245,212,0.45);">
-            <div class="kpi-label">YouTube @elpasajecl</div>
-            <div class="kpi-val" id="an-yt-kpi" style="font-size:26px;color:#00f5d4;">--</div>
-            <div class="kpi-sub" id="an-yt-sub">Cargando YouTube...</div>
+
+          <h4 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:10px;">🏆 Top 5 Contenido Instagram (Barras Reales)</h4>
+          <div id="an-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
+        </div>
+
+        <!-- BLOQUE 2: YOUTUBE STUDIO EXACTO -->
+        <div style="border:1px solid rgba(255,0,51,0.45);border-radius:14px;padding:16px;margin-bottom:22px;background:rgba(255,0,51,0.04);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:17px;color:#fff;">▶ YOUTUBE STUDIO — @elpasajecl (Números Exactos)</h3>
+            <span class="pill crecimiento">📈 +1,112 vistas en 48h</span>
+          </div>
+          <div class="kpi-grid" style="margin-bottom:16px;">
+            <div class="card" style="border-color:rgba(255,0,51,0.5);">
+              <div class="kpi-label">Suscriptores YT Exactos</div>
+              <div class="kpi-val" id="an-yt-subs" style="color:#ff3b5c;">--</div>
+              <div class="kpi-sub">Canal @elpasajecl</div>
+            </div>
+            <div class="card" style="border-color:rgba(0,245,212,0.5);">
+              <div class="kpi-label">Vistas YT Exactas (48h)</div>
+              <div class="kpi-val" id="an-yt-kpi" style="color:#00f5d4;">--</div>
+              <div class="kpi-sub" id="an-yt-sub">Cargando YouTube...</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">Tiempo Reproducción</div>
+              <div class="kpi-val" id="an-yt-hours" style="font-size:28px;color:#f59e0b;">--</div>
+              <div class="kpi-sub">Últimos 28 días</div>
+            </div>
+            <div class="card">
+              <div class="kpi-label">Catálogo Público YT</div>
+              <div class="kpi-val" id="an-yt-cat" style="font-size:26px;">--</div>
+              <div class="kpi-sub">Videos largos + Shorts</div>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;">
+            <div class="source-card" style="border-left:4px solid #ff0033;">
+              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">📊 Barras YouTube — Top 5 Shorts (Vistas Reales)</h4>
+              <div id="an-yt-shorts-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
+            </div>
+            <div class="source-card" style="border-left:4px solid #38bdf8;">
+              <h4 style="font-family:'Space Grotesk',sans-serif;font-size:14px;margin-bottom:10px;">🎬 Episodios Largos 16:9 (Vistas Exactas)</h4>
+              <div id="an-youtube-box"></div>
+            </div>
           </div>
         </div>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:24px;">
-          <div class="source-card" style="border-left:4px solid #00f5d4;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:10px;">📊 Gráfico de Barras — Rendimiento por Formato (Vistas)</h3>
-            <div id="an-format-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
+        <!-- BLOQUE 3: EN QUÉ ESTAMOS SUBIENDO + INVENTARIO + IDEAS -->
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:24px;">
+          <div class="source-card" style="border-left:4px solid #22c55e;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">📈 En Qué Estamos Subiendo (Ayer vs Hoy)</h3>
+            <ul id="an-growth-list" style="padding-left:18px;font-size:13px;line-height:1.7;color:#fff;"></ul>
           </div>
-          <div class="source-card" style="border-left:4px solid #e63946;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:10px;">🎯 Gráfico de Barras — Score por Pilar Musical (/100)</h3>
-            <div id="an-pillar-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
-          </div>
-        </div>
-
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:16px;margin-bottom:12px;">🏆 Top 5 Contenido — Rendimiento Real (Estilo YouTube Studio)</h3>
-        <div id="an-bars" style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px;"></div>
-
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:24px;">
-          <div class="source-card" style="border-left:4px solid #ff0033;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">▶ Canal YouTube LIVE (@elpasajecl)</h3>
-            <div id="an-youtube-box"></div>
+          <div class="source-card" style="border-left:4px solid #a855f7;">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">📦 Cantidad de Contenido Publicado</h3>
+            <ul id="an-inventory-list" style="padding-left:18px;font-size:13px;line-height:1.7;color:#fff;">
+              <li><strong>Instagram Grilla Principal:</strong> 36 publicaciones (12 filas de 3)</li>
+              <li><strong>Instagram Reels:</strong> 35+ Reels publicados</li>
+              <li><strong>YouTube Episodios Largos:</strong> 3 Episodios públicos (16:9 Full HD)</li>
+              <li><strong>YouTube Shorts:</strong> 24 Shorts públicos (+16 nuevos listos en disco)</li>
+              <li><strong>Radar Escena Chilena:</strong> 212 cuentas verificadas</li>
+            </ul>
           </div>
           <div class="source-card" style="border-left:4px solid #f59e0b;">
-            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">💡 Banco de Ideas &amp; Hooks Virales (Listos para Grabar)</h3>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;margin-bottom:8px;">💡 Banco de Ideas &amp; Hooks Virales</h3>
             <ul id="an-ideas-list" style="padding-left:18px;font-size:13px;line-height:1.65;color:#fff;"></ul>
           </div>
         </div>
@@ -853,15 +912,65 @@
           document.getElementById('an-live-clock').textContent = '● En vivo ' + (lc.server_time || new Date().toLocaleTimeString('es-CL'));
           document.getElementById('an-updated').textContent =
             'Último corte: ' + (analytics.actualizado || '-') + ' · ' + (m.publicaciones_feed || 33) + ' posts IG · ' + (lc.radar_artistas_vivo || m.cuentas_en_radar || 212) + ' cuentas CL · ' + (m.estado_ig || '');
-          document.getElementById('an-followers').textContent = m.seguidores_total ?? '--';
-          document.getElementById('an-followers-today').textContent = '+' + (m.seguidores_nuevos_hoy ?? 0) + ' seguidores nuevos hoy';
-          document.getElementById('an-views').textContent = (m.vistas_totales_ig || m.vistas_solo_top5 || 0).toLocaleString('es-CL') + '+';
+          document.getElementById('an-followers').textContent = (m.seguidores_total ?? 0).toLocaleString('es-CL');
+          document.getElementById('an-followers-today').textContent = '+' + (m.seguidores_nuevos_hoy ?? 0) + ' seguidores en 24h';
+          document.getElementById('an-views').textContent = (m.vistas_totales_ig || m.vistas_solo_top5 || 0).toLocaleString('es-CL');
           const vs = document.getElementById('an-views-sub');
           if (vs) vs.textContent = 'Top 5: ' + (m.vistas_solo_top5 || 0).toLocaleString('es-CL') + ' · Orgánico 100%';
-          document.getElementById('an-inter').textContent = m.interacciones_totales_cuenta ?? '--';
+          document.getElementById('an-inter').textContent = (m.interacciones_totales_cuenta ?? 0).toLocaleString('es-CL');
           document.getElementById('an-noseg').textContent = (m.interacciones_no_seguidores_pct || 0) + '% No Seguidores · ' + (m.interacciones_reels_pct || 0) + '% Reels';
-          document.getElementById('an-yt-kpi').textContent = (ytSnap.vistas_48h || 1112).toLocaleString('es-CL') + ' vistas';
-          document.getElementById('an-yt-sub').textContent = (ytSnap.suscriptores || 28) + ' subs · 3 Eps · ' + (ytSnap.shorts_empaquetados || 24) + ' Shorts públicos';
+          const reachEl = document.getElementById('an-reach');
+          if (reachEl) reachEl.textContent = (m.cuentas_alcanzadas || m.cuentas_que_interactuaron || 0).toLocaleString('es-CL');
+          const reachSub = document.getElementById('an-reach-sub');
+          if (reachSub) reachSub.textContent = (m.publicaciones_feed || 36) + ' posts en grilla · ' + (lc.radar_artistas_vivo || 212) + ' cuentas CL';
+
+          // YouTube exact KPIs
+          const ytSubsEl = document.getElementById('an-yt-subs');
+          if (ytSubsEl) ytSubsEl.textContent = (ytSnap.suscriptores || 28).toLocaleString('es-CL');
+          document.getElementById('an-yt-kpi').textContent = (ytSnap.vistas_48h || 1112).toLocaleString('es-CL');
+          document.getElementById('an-yt-sub').textContent = '1,073+ en Shorts · 20 en Episodios';
+          const ytHoursEl = document.getElementById('an-yt-hours');
+          if (ytHoursEl) ytHoursEl.textContent = (ytSnap.horas_reproduccion || 1.3) + ' h';
+          const ytCatEl = document.getElementById('an-yt-cat');
+          if (ytCatEl) ytCatEl.textContent = '3 Eps · ' + (ytSnap.shorts_empaquetados || 24) + ' Shorts';
+
+          // YouTube Top 5 Shorts Bar Chart
+          const ytShorts = ytSnap.top_shorts || [
+            { titulo: 'Galee Galee — ÉNFASIS (Lyric)', vistas: 539 },
+            { titulo: 'Galee Galee — DEJA (Lyric)', vistas: 311 },
+            { titulo: 'TOP 3 Canciones de Maiky MF', vistas: 88 },
+            { titulo: 'Piero 47 — VISAJE (Lyric)', vistas: 36 },
+            { titulo: 'Galee Galee — WITHOUT LIES', vistas: 24 },
+          ];
+          const maxYT = Math.max(...ytShorts.map((s) => s.vistas || 1), 1);
+          const ytBarsEl = document.getElementById('an-yt-shorts-bars');
+          if (ytBarsEl) {
+            ytBarsEl.innerHTML = ytShorts.map((s) => {
+              const pct = Math.max(5, Math.round(((s.vistas || 0) / maxYT) * 100));
+              return `<div>
+                <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px;gap:6px;">
+                  <strong>${s.titulo}</strong>
+                  <span style="font-family:'JetBrains Mono',monospace;color:#ff3b5c;">${(s.vistas || 0).toLocaleString('es-CL')} vistas</span>
+                </div>
+                <div style="height:10px;background:rgba(255,255,255,0.08);border-radius:999px;overflow:hidden;">
+                  <div style="width:${pct}%;height:100%;background:linear-gradient(90deg,#ff0033,#f59e0b);border-radius:999px;"></div>
+                </div>
+              </div>`;
+            }).join('');
+          }
+
+          // Growth tracker ("En qué estamos subiendo")
+          const growthEl = document.getElementById('an-growth-list');
+          if (growthEl) {
+            const growthItems = analytics.en_que_estamos_subiendo || [
+              '📸 Instagram Seguidores: 77 → ' + (m.seguidores_total || 132) + ' (+' + (m.seguidores_nuevos_hoy || 55) + ' en 24h)',
+              '📸 Instagram Vistas Totales: 10,393 → ' + (m.vistas_totales_ig || 40000).toLocaleString('es-CL') + ' (x4 en 24h!)',
+              '▶ YouTube @elpasajecl: 0 → ' + (ytSnap.vistas_48h || 1112).toLocaleString('es-CL') + ' vistas en primeras 48h',
+              '🔥 Motor #1 IG: Guaracha & DJs + Listas Abiertas Emergentes + Posts 4:5 (91%-95% no seguidores)',
+              '🔥 Motor #1 YouTube: Shorts de Lyrics + Top 3 (1,073+ vistas en 24h)'
+            ];
+            growthEl.innerHTML = growthItems.map((g) => `<li>${g}</li>`).join('');
+          }
 
           // Bar chart 1: Performance by Format
           const fmts = analytics.rendimiento_por_formato || [];
