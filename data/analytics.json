@@ -998,6 +998,54 @@
   "inventory": {
     "reelsMp4": [
       {
+        "name": "reel-3-djs-dm-vol3.mp4",
+        "sizeMB": 28.3,
+        "mtime": "2026-12-29T22:53:32.316Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-kiddatom-ratatam.mp4",
+        "sizeMB": 15.6,
+        "mtime": "2026-12-29T22:52:29.293Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-kiddvoodoo-minnie2.mp4",
+        "sizeMB": 5.2,
+        "mtime": "2026-12-29T20:52:16.867Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-soulfia-pantera.mp4",
+        "sizeMB": 10.3,
+        "mtime": "2026-12-29T20:52:07.446Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-palomamami-noteenamores.mp4",
+        "sizeMB": 14.1,
+        "mtime": "2026-12-29T20:51:54.012Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-floyymenor-peligrosa.mp4",
+        "sizeMB": 9,
+        "mtime": "2026-12-29T20:51:38.263Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-crismj-sinoescontigo.mp4",
+        "sizeMB": 10.7,
+        "mtime": "2026-12-29T20:51:25.849Z",
+        "url": ""
+      },
+      {
+        "name": "lyric-galee-bigcut.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-29T20:51:13.768Z",
+        "url": ""
+      },
+      {
         "name": "reel-3-djs-dm-tanda3.mp4",
         "sizeMB": 30.9,
         "mtime": "2026-12-29T20:22:59.612Z",
@@ -1308,54 +1356,6 @@
         "sizeMB": 9.7,
         "mtime": "2026-12-27T19:04:14.434Z",
         "url": ""
-      },
-      {
-        "name": "reel-viral-iq-escena-cl.mp4",
-        "sizeMB": 10.9,
-        "mtime": "2026-12-27T19:03:23.621Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-iceberg-urbano-cl.mp4",
-        "sizeMB": 20.2,
-        "mtime": "2026-12-27T18:46:51.749Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-ia-guaracha-vs-urbano.mp4",
-        "sizeMB": 20.7,
-        "mtime": "2026-12-27T18:19:38.854Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-ia-underground-2026.mp4",
-        "sizeMB": 18,
-        "mtime": "2026-12-27T18:18:41.543Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-jppreciado-abusadora.mp4",
-        "sizeMB": 10.3,
-        "mtime": "2026-12-27T18:17:47.407Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-moeazy-nosuenaasi.mp4",
-        "sizeMB": 12.6,
-        "mtime": "2026-12-27T18:15:36.684Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-wapo-respiro.mp4",
-        "sizeMB": 8.7,
-        "mtime": "2026-12-27T18:10:39.477Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-maiky-naesxoria.mp4",
-        "sizeMB": 8.6,
-        "mtime": "2026-12-27T18:10:07.811Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1379,6 +1379,54 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "3 DJs Emergentes Sets al DM Vol 3 - DJ Kore DJ Alejandro DJ Tatix #Shorts.mp4",
+        "sizeMB": 28.3,
+        "mtime": "2026-12-29T22:53:32.316Z",
+        "url": ""
+      },
+      {
+        "name": "Kidd Atom x Trunkss OG - Ratatam 1.5M Spotify Chile #Shorts.mp4",
+        "sizeMB": 15.6,
+        "mtime": "2026-12-29T22:52:29.293Z",
+        "url": ""
+      },
+      {
+        "name": "Kidd Voodoo x Cris MJ - Minnie 2 Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 5.2,
+        "mtime": "2026-12-29T20:52:16.867Z",
+        "url": ""
+      },
+      {
+        "name": "Soulfia - Pantera Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 10.3,
+        "mtime": "2026-12-29T20:52:07.446Z",
+        "url": ""
+      },
+      {
+        "name": "Paloma Mami - No Te Enamores Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 14.1,
+        "mtime": "2026-12-29T20:51:54.012Z",
+        "url": ""
+      },
+      {
+        "name": "FloyyMenor - Peligrosa Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 9,
+        "mtime": "2026-12-29T20:51:38.263Z",
+        "url": ""
+      },
+      {
+        "name": "Cris MJ - Si No Es Contigo Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 10.7,
+        "mtime": "2026-12-29T20:51:25.849Z",
+        "url": ""
+      },
+      {
+        "name": "Galee Galee - Big Cut Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-29T20:51:13.768Z",
+        "url": ""
+      },
       {
         "name": "3 DJs Emergentes Sets al DM - DJ Ghost CVNIS DjAndresiito #Shorts.mp4",
         "sizeMB": 30.9,
@@ -1868,6 +1916,24 @@
     ],
     "postsIg": [
       {
+        "name": "64-radar-escena-comentarios.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T22:02:28.118Z",
+        "url": ""
+      },
+      {
+        "name": "63-radar-djs-pedidos-vol2.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T22:02:27.893Z",
+        "url": ""
+      },
+      {
+        "name": "62-noticia-kiddatom-spotify.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T22:02:26.156Z",
+        "url": ""
+      },
+      {
         "name": "61-comunidad-pide-artistas-calle.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-29T20:02:39.723Z",
@@ -2148,24 +2214,6 @@
         "sizeMB": 0.6,
         "mtime": "2026-12-27T17:42:01.280Z",
         "url": ""
-      },
-      {
-        "name": "10-compas-bimza-washa.png",
-        "sizeMB": 1,
-        "mtime": "2026-12-27T17:42:00.001Z",
-        "url": ""
-      },
-      {
-        "name": "09-compas-johandela17.png",
-        "sizeMB": 0.4,
-        "mtime": "2026-12-27T17:41:58.725Z",
-        "url": ""
-      },
-      {
-        "name": "08-compas-eluneeeeeey.png",
-        "sizeMB": 1,
-        "mtime": "2026-12-27T17:41:57.063Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2336,14 +2384,14 @@
     ]
   },
   "liveCounts": {
-    "radar_artistas_vivo": 212,
-    "reels_mp4_pc": 96,
+    "radar_artistas_vivo": 211,
+    "reels_mp4_pc": 104,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 81,
-    "posts_ig_generados": 57,
+    "yt_shorts_listos": 89,
+    "posts_ig_generados": 60,
     "historias_listas": 13,
     "banco_semana_listos": 14,
-    "synced_at": "29-12-2026, 17:34:56",
-    "synced_iso": "2026-12-29T20:34:56.259Z"
+    "synced_at": "29-12-2026, 20:25:57",
+    "synced_iso": "2026-12-29T23:25:57.360Z"
   }
 }
