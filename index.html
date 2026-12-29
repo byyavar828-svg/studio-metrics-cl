@@ -549,9 +549,9 @@
             <div class="kpi-sub" id="an-followers-today">+0 nuevos hoy</div>
           </div>
           <div class="card" style="border-color:rgba(56,189,248,0.5);">
-            <div class="kpi-label">Vistas Top 5 Contenido</div>
+            <div class="kpi-label">Vistas Totales IG</div>
             <div class="kpi-val" id="an-views" style="color:#38bdf8;">--</div>
-            <div class="kpi-sub">Alcance orgánico en vivo</div>
+            <div class="kpi-sub" id="an-views-sub">Alcance orgánico en vivo</div>
           </div>
           <div class="card" style="border-color:rgba(34,197,94,0.5);">
             <div class="kpi-label">Interacciones Reales</div>
@@ -855,11 +855,13 @@
             'Último corte: ' + (analytics.actualizado || '-') + ' · ' + (m.publicaciones_feed || 33) + ' posts IG · ' + (lc.radar_artistas_vivo || m.cuentas_en_radar || 212) + ' cuentas CL · ' + (m.estado_ig || '');
           document.getElementById('an-followers').textContent = m.seguidores_total ?? '--';
           document.getElementById('an-followers-today').textContent = '+' + (m.seguidores_nuevos_hoy ?? 0) + ' seguidores nuevos hoy';
-          document.getElementById('an-views').textContent = (m.vistas_solo_top5 || 0).toLocaleString('es-CL');
+          document.getElementById('an-views').textContent = (m.vistas_totales_ig || m.vistas_solo_top5 || 0).toLocaleString('es-CL') + '+';
+          const vs = document.getElementById('an-views-sub');
+          if (vs) vs.textContent = 'Top 5: ' + (m.vistas_solo_top5 || 0).toLocaleString('es-CL') + ' · Orgánico 100%';
           document.getElementById('an-inter').textContent = m.interacciones_totales_cuenta ?? '--';
           document.getElementById('an-noseg').textContent = (m.interacciones_no_seguidores_pct || 0) + '% No Seguidores · ' + (m.interacciones_reels_pct || 0) + '% Reels';
-          document.getElementById('an-yt-kpi').textContent = (ytSnap.suscriptores || 27) + ' subs · ' + (lc.yt_episodios_mp4 || 3) + ' Eps';
-          document.getElementById('an-yt-sub').textContent = (lc.yt_shorts_listos || ytSnap.shorts_empaquetados || 33) + ' Shorts listos en exportar/youtube/shorts';
+          document.getElementById('an-yt-kpi').textContent = (ytSnap.vistas_48h || 1112).toLocaleString('es-CL') + ' vistas';
+          document.getElementById('an-yt-sub').textContent = (ytSnap.suscriptores || 28) + ' subs · 3 Eps · ' + (ytSnap.shorts_empaquetados || 24) + ' Shorts públicos';
 
           // Bar chart 1: Performance by Format
           const fmts = analytics.rendimiento_por_formato || [];
