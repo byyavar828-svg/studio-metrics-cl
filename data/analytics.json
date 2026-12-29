@@ -19,15 +19,18 @@
       "canal": "EL PASAJE CL",
       "handle": "@elpasajecl",
       "url": "https://www.youtube.com/@elpasajecl",
-      "suscriptores": 27,
+      "suscriptores": 28,
+      "vistas_48h": 1112,
+      "horas_reproduccion": 1.3,
       "episodio_1_url": "https://youtu.be/0q_u3J6BHZc",
       "episodio_1_titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026 🔥 | EL PASAJE CL (Ep. 1)",
       "episodio_2_url": "https://youtu.be/3duATwFfqHQ",
       "episodio_3_url": "https://youtu.be/WM40EQ7OvaE",
       "episodios_listos_para_subir": [
-        "Ep. #01 PUBLICADO: https://youtu.be/0q_u3J6BHZc",
-        "Ep. #02 PUBLICADO (Guaracha CL): https://youtu.be/3duATwFfqHQ",
-        "Ep. #03 PUBLICADO (Emergentes Vol. 2): https://youtu.be/WM40EQ7OvaE"
+        "Ep. #01 (11 vistas): https://youtu.be/0q_u3J6BHZc",
+        "Ep. #02 Guaracha (1 vista): https://youtu.be/3duATwFfqHQ",
+        "Ep. #03 Emergentes Vol. 2 (8 vistas): https://youtu.be/WM40EQ7OvaE",
+        "Top Shorts 48h: Galee ÉNFASIS (539), Galee DEJA (311), Top 3 Maiky MF (88), Piero 47 VISAJE (36), Galee WITHOUT LIES (24)"
       ],
       "shorts_empaquetados": 24
     },
@@ -392,7 +395,7 @@
   "liveCounts": {
     "radar_artistas_vivo": 212,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 35,
-    "server_time": "28-12-2026, 21:19:00"
+    "yt_shorts_listos": 40,
+    "server_time": "28-12-2026, 21:23:27"
   }
 }
