@@ -2,9 +2,9 @@
   "analytics": {
     "actualizado": "2026-12-29T03:25:45-03:00",
     "metricas_snapshot": {
-      "publicaciones_feed": 42,
-      "filas_grilla": 14,
-      "reels_publicados_ig": 96,
+      "publicaciones_feed": 48,
+      "filas_grilla": 16,
+      "reels_publicados_ig": 99,
       "seguidores_total": 171,
       "seguidores_nuevos_48h": 94,
       "seguidos": 268,
@@ -771,7 +771,7 @@
           "vistas": 24
         }
       ],
-      "shorts_publicados": 24
+      "shorts_publicados": 54
     },
     "proximas_tandas": [
       {
@@ -993,6 +993,36 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "MONTAJE FINAL - CON LYRICS COLOR CINE.mp4",
+        "sizeMB": 885.1,
+        "mtime": "2026-12-29T16:46:40.836Z",
+        "url": ""
+      },
+      {
+        "name": "MONTAJE FINAL - CON LYRICS.mp4",
+        "sizeMB": 684.7,
+        "mtime": "2026-12-29T16:39:09.985Z",
+        "url": ""
+      },
+      {
+        "name": "cabina-os-ep3-dj.mp4",
+        "sizeMB": 6.1,
+        "mtime": "2026-12-29T16:33:18.488Z",
+        "url": ""
+      },
+      {
+        "name": "cabina-os-ep2-artista.mp4",
+        "sizeMB": 6,
+        "mtime": "2026-12-29T16:32:47.663Z",
+        "url": ""
+      },
+      {
+        "name": "cabina-os-ep1-productor.mp4",
+        "sizeMB": 7.2,
+        "mtime": "2026-12-29T16:25:48.517Z",
+        "url": ""
+      },
       {
         "name": "reel-3-djs-seguidores.mp4",
         "sizeMB": 26.9,
@@ -1321,36 +1351,6 @@
         "name": "reel-productores-audiovisuales-cl.mp4",
         "sizeMB": 2.4,
         "mtime": "2026-12-27T16:40:57.174Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-jacobflyy-atrevida.mp4",
-        "sizeMB": 5.9,
-        "mtime": "2026-12-27T16:40:09.549Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-elgazzu-beautiful.mp4",
-        "sizeMB": 15.8,
-        "mtime": "2026-12-27T16:39:38.786Z",
-        "url": ""
-      },
-      {
-        "name": "reel-guaracha-radar-v2.mp4",
-        "sizeMB": 3.3,
-        "mtime": "2026-12-27T16:27:10.350Z",
-        "url": ""
-      },
-      {
-        "name": "reel-codex-kristtelo.mp4",
-        "sizeMB": 2,
-        "mtime": "2026-12-27T16:26:09.631Z",
-        "url": ""
-      },
-      {
-        "name": "reel-codex-jonax.mp4",
-        "sizeMB": 11.1,
-        "mtime": "2026-12-27T16:25:35.891Z",
         "url": ""
       }
     ],
@@ -1822,6 +1822,48 @@
     ],
     "postsIg": [
       {
+        "name": "58-top5-diegomdc-spotify.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:54:06.098Z",
+        "url": ""
+      },
+      {
+        "name": "57-top5-eluneeeeeey-spotify-yt.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:54:05.010Z",
+        "url": ""
+      },
+      {
+        "name": "56-top5-moeazy-spotify-yt.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:54:04.109Z",
+        "url": ""
+      },
+      {
+        "name": "55-top5-rikilah-spotify.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:54:03.028Z",
+        "url": ""
+      },
+      {
+        "name": "54-top5-maikymf-spotify-yt.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:48:37.714Z",
+        "url": ""
+      },
+      {
+        "name": "53-top5-zaglulsito-spotify.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:48:35.901Z",
+        "url": ""
+      },
+      {
+        "name": "52-top5-benjiblack-spotify-yt.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T16:39:55.597Z",
+        "url": ""
+      },
+      {
         "name": "51-top5-temas-maikymf-numeros.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-29T02:58:25.556Z",
@@ -2078,30 +2120,6 @@
         "sizeMB": 0.7,
         "mtime": "2026-12-27T17:41:52.543Z",
         "url": ""
-      },
-      {
-        "name": "04-estreno-al-sur.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:41:50.801Z",
-        "url": ""
-      },
-      {
-        "name": "03-efemeride-llamame-bebe.png",
-        "sizeMB": 0.3,
-        "mtime": "2026-12-27T17:41:49.502Z",
-        "url": ""
-      },
-      {
-        "name": "02-radar-emergentes-cl.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:41:49.331Z",
-        "url": ""
-      },
-      {
-        "name": "01-final-album-2026.png",
-        "sizeMB": 0.6,
-        "mtime": "2026-12-27T17:41:47.583Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2272,14 +2290,14 @@
     ]
   },
   "liveCounts": {
-    "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 84,
+    "radar_artistas_vivo": 212,
+    "reels_mp4_pc": 89,
     "yt_episodios_mp4": 3,
     "yt_shorts_listos": 74,
-    "posts_ig_generados": 47,
+    "posts_ig_generados": 54,
     "historias_listas": 13,
     "banco_semana_listos": 14,
-    "synced_at": "29-12-2026, 05:10:19",
-    "synced_iso": "2026-12-29T08:10:19.258Z"
+    "synced_at": "29-12-2026, 14:48:06",
+    "synced_iso": "2026-12-29T17:48:06.375Z"
   }
 }
