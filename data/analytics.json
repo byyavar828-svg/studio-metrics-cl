@@ -795,7 +795,7 @@
         "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
     ],
-    "ultima_actualizacion": "2026-12-29T20:34:55.943Z",
+    "ultima_actualizacion": "2026-12-30T00:04:54.616Z",
     "seguidores_ig": 233,
     "publicaciones_grilla": 51,
     "filas_grilla": 17
@@ -997,6 +997,24 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "reel-sirvoleaur-elnene.mp4",
+        "sizeMB": 11.9,
+        "mtime": "2026-12-29T23:47:18.192Z",
+        "url": ""
+      },
+      {
+        "name": "reel-sirvoleaur-enmi.mp4",
+        "sizeMB": 14.2,
+        "mtime": "2026-12-29T23:47:05.295Z",
+        "url": ""
+      },
+      {
+        "name": "reel-sirvoleaur-750-sabayao.mp4",
+        "sizeMB": 14.2,
+        "mtime": "2026-12-29T23:46:51.096Z",
+        "url": ""
+      },
       {
         "name": "reel-3-djs-dm-vol3.mp4",
         "sizeMB": 28.3,
@@ -1338,24 +1356,6 @@
         "sizeMB": 13.2,
         "mtime": "2026-12-27T19:21:51.723Z",
         "url": ""
-      },
-      {
-        "name": "reel-top3-maiky-mf.mp4",
-        "sizeMB": 21,
-        "mtime": "2026-12-27T19:20:58.714Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-anatomia-hit-cl.mp4",
-        "sizeMB": 1.7,
-        "mtime": "2026-12-27T19:05:14.879Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-lista-temas-2026.mp4",
-        "sizeMB": 9.7,
-        "mtime": "2026-12-27T19:04:14.434Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1379,6 +1379,24 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "Sir Voleaur - El Nene Bajo La Manga Trap Chile #Shorts.mp4",
+        "sizeMB": 11.9,
+        "mtime": "2026-12-29T23:47:18.192Z",
+        "url": ""
+      },
+      {
+        "name": "Sir Voleaur - EN MI Estreno Trap Chile 2026 #Shorts.mp4",
+        "sizeMB": 14.2,
+        "mtime": "2026-12-29T23:47:05.295Z",
+        "url": ""
+      },
+      {
+        "name": "Sir Voleaur x Saba Yao - 750 Trap Chile #Shorts.mp4",
+        "sizeMB": 14.2,
+        "mtime": "2026-12-29T23:46:51.096Z",
+        "url": ""
+      },
       {
         "name": "3 DJs Emergentes Sets al DM Vol 3 - DJ Kore DJ Alejandro DJ Tatix #Shorts.mp4",
         "sizeMB": 28.3,
@@ -1916,6 +1934,24 @@
     ],
     "postsIg": [
       {
+        "name": "67-estrenos-emergentes-dic2026.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T23:44:09.013Z",
+        "url": ""
+      },
+      {
+        "name": "66-top5-rikilah-editorial.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T23:44:08.224Z",
+        "url": ""
+      },
+      {
+        "name": "65-estrenos-sirvoleaur-yt.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-29T23:44:07.024Z",
+        "url": ""
+      },
+      {
         "name": "64-radar-escena-comentarios.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-29T22:02:28.118Z",
@@ -2196,24 +2232,6 @@
         "sizeMB": 1,
         "mtime": "2026-12-27T17:42:06.034Z",
         "url": ""
-      },
-      {
-        "name": "13-top-jere-uhlala.png",
-        "sizeMB": 1.4,
-        "mtime": "2026-12-27T17:42:04.546Z",
-        "url": ""
-      },
-      {
-        "name": "12-top-bayriton-dracula.png",
-        "sizeMB": 1.1,
-        "mtime": "2026-12-27T17:42:02.986Z",
-        "url": ""
-      },
-      {
-        "name": "11-compas-benyaminykp.png",
-        "sizeMB": 0.6,
-        "mtime": "2026-12-27T17:42:01.280Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2385,13 +2403,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 104,
+    "reels_mp4_pc": 107,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 89,
-    "posts_ig_generados": 60,
+    "yt_shorts_listos": 92,
+    "posts_ig_generados": 63,
     "historias_listas": 13,
     "banco_semana_listos": 14,
-    "synced_at": "29-12-2026, 20:25:57",
-    "synced_iso": "2026-12-29T23:25:57.360Z"
+    "synced_at": "29-12-2026, 21:04:54",
+    "synced_iso": "2026-12-30T00:04:54.763Z"
   }
 }
