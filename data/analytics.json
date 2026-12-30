@@ -1,20 +1,23 @@
 {
   "analytics": {
-    "actualizado": "2026-12-29T03:25:45-03:00",
+    "actualizado": "2026-12-30T17:24:06.588Z",
     "metricas_snapshot": {
-      "publicaciones_feed": 48,
-      "filas_grilla": 16,
-      "reels_publicados_ig": 104,
-      "seguidores_total": 217,
-      "seguidores_nuevos_48h": 140,
-      "seguidos": 303,
+      "publicaciones_feed": 57,
+      "filas_grilla": 19,
+      "reels_publicados_ig": 116,
+      "seguidores_total": 325,
+      "seguidores_nuevos_48h": 188,
+      "seguidos": 386,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "cuentas_que_interactuaron": 589,
       "cuentas_alcanzadas": 2531,
-      "vistas_totales_ig": 55424,
-      "promedio_vistas_reel": 577,
-      "reels_sobre_1000": 10
+      "vistas_totales_ig": 104626,
+      "promedio_vistas_reel": 902,
+      "reels_sobre_1000": 25,
+      "visualizaciones_30d": 79742,
+      "espectadores_30d": 28260,
+      "visitas_perfil_30d": 1140
     },
     "historial_seguidores": [
       {
@@ -32,6 +35,10 @@
       {
         "fecha": "29 Dic 03:25",
         "seguidores": 171
+      },
+      {
+        "fecha": "30 Dic",
+        "seguidores": 325
       }
     ],
     "historial_dias": [
@@ -90,7 +97,7 @@
       },
       {
         "id": "2026-12-29",
-        "dia": "Día 4 · 29 Dic (Hoy)",
+        "dia": "Día 4 · 29 Dic",
         "seguidores_ig": 171,
         "delta_seguidores": 34,
         "vistas_ig_acum": 55424,
@@ -104,6 +111,19 @@
           "Reel: 3 DJs Emergentes Seguidores (DhhZNUROzcU · 284 vistas · Colab Bizcochito, El Joker, Sofiita)",
           "Reel: Top 5 Zaglulsito 2026 (DhhBhVvR1_C · 1,119 vistas) + Jossin La D (DhhBwOhgd4i · 707 vistas)"
         ]
+      },
+      {
+        "id": "2026-12-30",
+        "dia": "Día 5 · 30 Dic (Hoy)",
+        "seguidores_ig": 325,
+        "delta_seguidores": 154,
+        "vistas_ig_acum": 104626,
+        "posts_ig": 57,
+        "reels_ig": 116,
+        "subs_yt": 28,
+        "vistas_yt": 1112,
+        "resumen": "Lectura en Instagram: 325 seguidores, 104626 vistas en 116 Reels, 79.742 visualizaciones en 30 días.",
+        "lanzamientos": []
       }
     ],
     "en_que_estamos_subiendo": [
@@ -117,578 +137,698 @@
     "reels_reales": [
       {
         "n": 1,
-        "codigo": "DhhZNUROzcU",
-        "vistas": 284,
-        "titulo": "3 DJs Emergentes Seguidores (Bizcochito · El Joker · Sofiita)"
+        "codigo": "DhjTyJXxzcF",
+        "vistas": 289,
+        "titulo": "Reel nuevo DhjTyJXxzcF"
       },
       {
         "n": 2,
-        "codigo": "DhhBwOhgd4i",
-        "vistas": 707,
-        "titulo": "Jossin La D — No Te Mientas (Solo)"
+        "codigo": "DhjTp5FRcoM",
+        "vistas": 2396,
+        "titulo": "Reel nuevo DhjTp5FRcoM"
       },
       {
         "n": 3,
-        "codigo": "DhhBhVvR1_C",
-        "vistas": 1119,
-        "titulo": "Top 5 Zaglulsito 2026 (Terremoto · Sin Corte)"
+        "codigo": "DhjTfMhPtH-",
+        "vistas": 436,
+        "titulo": "Reel nuevo DhjTfMhPtH-"
       },
       {
         "n": 4,
-        "codigo": "DhhAlqCxXDA",
-        "vistas": 95,
-        "titulo": "DJ Jonax — Live Set Cabina Guaracha 2026"
+        "codigo": "DhjQj4BMkQu",
+        "vistas": 2963,
+        "titulo": "Reel nuevo DhjQj4BMkQu"
       },
       {
         "n": 5,
-        "codigo": "DhhAfyJPl9h",
-        "vistas": 1443,
-        "titulo": "DJ Trake — Guaracha En Vivo (Colab Aceptada)"
+        "codigo": "DhjQblfhSt0",
+        "vistas": 1875,
+        "titulo": "Reel nuevo DhjQblfhSt0"
       },
       {
         "n": 6,
-        "codigo": "DhhAG8Ixuw_",
-        "vistas": 70,
-        "titulo": "DJ Nemj — El Cumbión (Rave v2)"
+        "codigo": "Dhi_h47h4cF",
+        "vistas": 253,
+        "titulo": "Reel nuevo Dhi_h47h4cF"
       },
       {
         "n": 7,
-        "codigo": "DhhABk8MEs8",
-        "vistas": 174,
-        "titulo": "DJ Diego Pablo — Red Session Guaracha"
+        "codigo": "Dhi_U5OhcVY",
+        "vistas": 222,
+        "titulo": "Reel nuevo Dhi_U5OhcVY"
       },
       {
         "n": 8,
-        "codigo": "Dhg_7ziPQGU",
-        "vistas": 656,
-        "titulo": "Moeazy — Yakuza Vibes (Oficial)"
+        "codigo": "Dhi_NM_xs_c",
+        "vistas": 211,
+        "titulo": "Reel nuevo Dhi_NM_xs_c"
       },
       {
         "n": 9,
-        "codigo": "Dhg_NR_vBbW",
-        "vistas": 436,
-        "titulo": "Jacob Flyy — KTM (Colab Aceptada)"
+        "codigo": "Dhi_FMRh9GR",
+        "vistas": 213,
+        "titulo": "Reel nuevo Dhi_FMRh9GR"
       },
       {
         "n": 10,
-        "codigo": "Dhg_HJeh97o",
-        "vistas": 161,
-        "titulo": "Riki La H — Estaba Pensándote"
+        "codigo": "Dhi--ALBAyF",
+        "vistas": 245,
+        "titulo": "Reel nuevo Dhi--ALBAyF"
       },
       {
         "n": 11,
-        "codigo": "Dhg-9zfRrWd",
-        "vistas": 251,
-        "titulo": "Hashim + 7Siciliano77 — Los Diablos de Chile"
+        "codigo": "Dhi-0UIvM4H",
+        "vistas": 283,
+        "titulo": "Reel nuevo Dhi-0UIvM4H"
       },
       {
         "n": 12,
-        "codigo": "Dhg-hX9BNux",
-        "vistas": 85,
-        "titulo": "DJ Nicole Medina — Guaracheo Mix"
+        "codigo": "Dhi7zichon9",
+        "vistas": 2733,
+        "titulo": "Reel nuevo Dhi7zichon9"
       },
       {
         "n": 13,
-        "codigo": "Dhg-a7rOjHE",
-        "vistas": 311,
-        "titulo": "Dearbeba — Clip Mujeres CL"
+        "codigo": "Dhi4kmFh-Wd",
+        "vistas": 617,
+        "titulo": "Reel nuevo Dhi4kmFh-Wd"
       },
       {
         "n": 14,
-        "codigo": "Dhg-SZDhpwD",
-        "vistas": 380,
-        "titulo": "Akatumamy — Clip Mujeres CL"
+        "codigo": "Dhi3s8FNPYe",
+        "vistas": 747,
+        "titulo": "Reel nuevo Dhi3s8FNPYe"
       },
       {
         "n": 15,
-        "codigo": "Dhg-GtkuVmw",
-        "vistas": 233,
-        "titulo": "Kmalestar — Clip Mujeres CL"
+        "codigo": "Dhi3knZhKbP",
+        "vistas": 1773,
+        "titulo": "Reel nuevo Dhi3knZhKbP"
       },
       {
         "n": 16,
-        "codigo": "Dhg8osBBIVs",
-        "vistas": 178,
-        "titulo": "DJ Naya — Rave v2 Guaracha Mujeres"
+        "codigo": "Dhi2hZ-h62a",
+        "vistas": 3516,
+        "titulo": "Reel nuevo Dhi2hZ-h62a"
       },
       {
         "n": 17,
-        "codigo": "Dhg8iJHNAjL",
-        "vistas": 181,
-        "titulo": "DJ Rocka — Rave v2 Cabina CL"
+        "codigo": "Dhi2ZkEPd3i",
+        "vistas": 427,
+        "titulo": "Reel nuevo Dhi2ZkEPd3i"
       },
       {
         "n": 18,
-        "codigo": "Dhg8DrGv5lE",
-        "vistas": 95,
-        "titulo": "DJ Fellon — Rave v2 Guaracha CL"
+        "codigo": "DhipS99B_eG",
+        "vistas": 248,
+        "titulo": "Reel nuevo DhipS99B_eG"
       },
       {
         "n": 19,
-        "codigo": "Dhg73sDvect",
-        "vistas": 518,
-        "titulo": "Benyamin YKP — Gucci En Mis Pedales"
+        "codigo": "DhipJLchWfw",
+        "vistas": 454,
+        "titulo": "Reel nuevo DhipJLchWfw"
       },
       {
         "n": 20,
-        "codigo": "Dhg7FkxvmPN",
-        "vistas": 456,
-        "titulo": "Baby Unick — Yo Quiero Money"
+        "codigo": "Dhio66TNDB2",
+        "vistas": 592,
+        "titulo": "Reel nuevo Dhio66TNDB2"
       },
       {
         "n": 21,
-        "codigo": "Dhg6_p2OGgs",
-        "vistas": 619,
-        "titulo": "Maiky MF — 9X19 (Prod. Dakos)"
+        "codigo": "DhhZNUROzcU",
+        "vistas": 7074,
+        "titulo": "3 DJs Emergentes Seguidores (Bizcochito · El Joker · Sofiita)"
       },
       {
         "n": 22,
-        "codigo": "Dhg66QhAP3Q",
-        "vistas": 373,
-        "titulo": "Tayl0rkid — Los Magnates"
+        "codigo": "DhhBwOhgd4i",
+        "vistas": 1373,
+        "titulo": "Jossin La D — No Te Mientas (Solo)"
       },
       {
         "n": 23,
-        "codigo": "Dhg6Z33ssNr",
-        "vistas": 427,
-        "titulo": "7Siciliano77 × Benjita Franklin × Alofuentes — La Conexión"
+        "codigo": "DhhBhVvR1_C",
+        "vistas": 1621,
+        "titulo": "Top 5 Zaglulsito 2026 (Terremoto · Sin Corte)"
       },
       {
         "n": 24,
-        "codigo": "Dhg6SEWNhzn",
-        "vistas": 180,
-        "titulo": "Benjita Franklin — DPF"
+        "codigo": "DhhAlqCxXDA",
+        "vistas": 263,
+        "titulo": "DJ Jonax — Live Set Cabina Guaracha 2026"
       },
       {
         "n": 25,
-        "codigo": "Dhg3YHTB4ZI",
-        "vistas": 1022,
-        "titulo": "7Siciliano77 — Dodge Ram v2 (Limpio)"
+        "codigo": "DhhAfyJPl9h",
+        "vistas": 2242,
+        "titulo": "DJ Trake — Guaracha En Vivo (Colab Aceptada)"
       },
       {
         "n": 26,
-        "codigo": "Dhg1HNWhedP",
-        "vistas": 222,
-        "titulo": "Top 3 Benji Black v2"
+        "codigo": "DhhAG8Ixuw_",
+        "vistas": 271,
+        "titulo": "DJ Nemj — El Cumbión (Rave v2)"
       },
       {
         "n": 27,
-        "codigo": "Dhg08mNMHEm",
-        "vistas": 296,
-        "titulo": "El Mapa 3D de la Escena Musical CL · Pt. 2 (50s)"
+        "codigo": "DhhABk8MEs8",
+        "vistas": 348,
+        "titulo": "DJ Diego Pablo — Red Session Guaracha"
       },
       {
         "n": 28,
-        "codigo": "Dhgzr6Ap7Z6",
-        "vistas": 64,
-        "titulo": "DJ Naya — Live Set Sunset 2026"
+        "codigo": "Dhg_7ziPQGU",
+        "vistas": 2433,
+        "titulo": "Moeazy — Yakuza Vibes (Oficial)"
       },
       {
         "n": 29,
-        "codigo": "DhgzE1Kh-7e",
-        "vistas": 103,
-        "titulo": "Kristtelo — Set Guaracha & Rave"
+        "codigo": "Dhg_NR_vBbW",
+        "vistas": 721,
+        "titulo": "Jacob Flyy — KTM (Colab Aceptada)"
       },
       {
         "n": 30,
-        "codigo": "Dhgy_DAhHLV",
-        "vistas": 179,
-        "titulo": "Norambuena — Guaracha Session En Vivo 2026"
+        "codigo": "Dhg_HJeh97o",
+        "vistas": 251,
+        "titulo": "Riki La H — Estaba Pensándote"
       },
       {
         "n": 31,
-        "codigo": "Dhgy4oQBU0K",
-        "vistas": 481,
-        "titulo": "Dlion × Achobei × Yosse Quintana — One More Night"
+        "codigo": "Dhg-9zfRrWd",
+        "vistas": 390,
+        "titulo": "Hashim + 7Siciliano77 — Los Diablos de Chile"
       },
       {
         "n": 32,
-        "codigo": "DhgyhxZBCKL",
-        "vistas": 1028,
-        "titulo": "Wapo Yakuza × Givens47ykz — GATACAZA"
+        "codigo": "Dhg-hX9BNux",
+        "vistas": 290,
+        "titulo": "DJ Nicole Medina — Guaracheo Mix"
       },
       {
         "n": 33,
-        "codigo": "DhgxWl6PH26",
-        "vistas": 246,
-        "titulo": "Versus Pt. 1: Galee Galee vs Piero 47"
+        "codigo": "Dhg-a7rOjHE",
+        "vistas": 560,
+        "titulo": "Dearbeba — Clip Mujeres CL"
       },
       {
         "n": 34,
-        "codigo": "DhgxP7iO3Dx",
-        "vistas": 172,
-        "titulo": "Mezclas Que Funcionan Pt. 1 (Galee Galee vs DJ Jonax)"
+        "codigo": "Dhg-SZDhpwD",
+        "vistas": 859,
+        "titulo": "Akatumamy — Clip Mujeres CL"
       },
       {
         "n": 35,
-        "codigo": "DhgBafTvy7M",
-        "vistas": 381,
-        "titulo": "La Baby Viene Del Case (Lyric)"
+        "codigo": "Dhg-GtkuVmw",
+        "vistas": 435,
+        "titulo": "Kmalestar — Clip Mujeres CL"
       },
       {
         "n": 36,
-        "codigo": "DhgAjN8PE-e",
-        "vistas": 885,
-        "titulo": "Chica Sensual, Cuando Te Vi (Lyric)"
+        "codigo": "Dhg8osBBIVs",
+        "vistas": 285,
+        "titulo": "DJ Naya — Rave v2 Guaracha Mujeres"
       },
       {
         "n": 37,
-        "codigo": "DhgAglfv2m9",
-        "vistas": 617,
-        "titulo": "Tengo Par De Envidiosos Que No Están En Nada (Lyric)"
+        "codigo": "Dhg8iJHNAjL",
+        "vistas": 653,
+        "titulo": "DJ Rocka — Rave v2 Cabina CL"
       },
       {
         "n": 38,
-        "codigo": "DhgAI6jPUR5",
-        "vistas": 188,
-        "titulo": "Estoy Envuelto En Llamas (Lyric)"
+        "codigo": "Dhg8DrGv5lE",
+        "vistas": 250,
+        "titulo": "DJ Fellon — Rave v2 Guaracha CL"
       },
       {
         "n": 39,
-        "codigo": "DhgAEyMv4mi",
-        "vistas": 603,
-        "titulo": "Pa' Mi Mamá Su Mansión y Pa' Mi Hermano Un Audemars"
+        "codigo": "Dhg73sDvect",
+        "vistas": 1907,
+        "titulo": "Benyamin YKP — Gucci En Mis Pedales"
       },
       {
         "n": 40,
-        "codigo": "Dhf__cGvygh",
-        "vistas": 3099,
-        "titulo": "Benji Black — Jaja Pa Los Malotes (Video Lyric)"
+        "codigo": "Dhg7FkxvmPN",
+        "vistas": 867,
+        "titulo": "Baby Unick — Yo Quiero Money"
       },
       {
         "n": 41,
-        "codigo": "Dhd3qBGPf1c",
-        "vistas": 225,
-        "titulo": "El Que Anda Con Dios Siempre Vence (Lyric)"
+        "codigo": "Dhg6_p2OGgs",
+        "vistas": 1353,
+        "titulo": "Maiky MF — 9X19 (Prod. Dakos)"
       },
       {
         "n": 42,
-        "codigo": "Dhd3mWqpfVO",
-        "vistas": 232,
-        "titulo": "Piero 47 — Haciendo Puro Visaje (Lyric)"
+        "codigo": "Dhg66QhAP3Q",
+        "vistas": 685,
+        "titulo": "Tayl0rkid — Los Magnates"
       },
       {
         "n": 43,
-        "codigo": "Dhd3ipgOYhi",
-        "vistas": 251,
-        "titulo": "Los Giles Rescaten No La Hacen Así (Lyric)"
+        "codigo": "Dhg6Z33ssNr",
+        "vistas": 1014,
+        "titulo": "7Siciliano77 × Benjita Franklin × Alofuentes — La Conexión"
       },
       {
         "n": 44,
-        "codigo": "Dhd2J7GOd69",
-        "vistas": 492,
-        "titulo": "De Pequeño No Tenía Na' Tuve Que Bregar (Lyric)"
+        "codigo": "Dhg6SEWNhzn",
+        "vistas": 709,
+        "titulo": "Benjita Franklin — DPF"
       },
       {
         "n": 45,
-        "codigo": "Dhd2DcuBZyI",
-        "vistas": 521,
-        "titulo": "No Me Digas Que Soy Tu Hermano (Lyric)"
+        "codigo": "Dhg3YHTB4ZI",
+        "vistas": 3122,
+        "titulo": "7Siciliano77 — Dodge Ram v2 (Limpio)"
       },
       {
         "n": 46,
-        "codigo": "Dhd1-bWBrqN",
-        "vistas": 201,
-        "titulo": "Galee Galee — Deja De Pelearme Ma' (Lyric)"
+        "codigo": "Dhg1HNWhedP",
+        "vistas": 1357,
+        "titulo": "Top 3 Benji Black v2"
       },
       {
         "n": 47,
-        "codigo": "DhdydHIhpkO",
-        "vistas": 418,
-        "titulo": "Pone Que Venga El Siguiente (Lyric)"
+        "codigo": "Dhg08mNMHEm",
+        "vistas": 499,
+        "titulo": "El Mapa 3D de la Escena Musical CL · Pt. 2 (50s)"
       },
       {
         "n": 48,
-        "codigo": "DhdyYSkhwg2",
-        "vistas": 491,
-        "titulo": "Tres y Cuatro A La Vez (Lyric)"
+        "codigo": "Dhgzr6Ap7Z6",
+        "vistas": 263,
+        "titulo": "DJ Naya — Live Set Sunset 2026"
       },
       {
         "n": 49,
-        "codigo": "DhdyT4EB8VN",
-        "vistas": 196,
-        "titulo": "Desde Esa Vez Que Yo A Ti Te Robé (Lyric)"
+        "codigo": "DhgzE1Kh-7e",
+        "vistas": 224,
+        "titulo": "Kristtelo — Set Guaracha & Rave"
       },
       {
         "n": 50,
-        "codigo": "Dhdxm7Xh_6d",
-        "vistas": 204,
-        "titulo": "Lyric Urbano CL #50"
+        "codigo": "Dhgy_DAhHLV",
+        "vistas": 284,
+        "titulo": "Norambuena — Guaracha Session En Vivo 2026"
       },
       {
         "n": 51,
-        "codigo": "DhdxjhytnSo",
-        "vistas": 666,
-        "titulo": "Bajando Jarabe A Lo Farmacéutico (Lyric)"
+        "codigo": "Dhgy4oQBU0K",
+        "vistas": 809,
+        "titulo": "Dlion × Achobei × Yosse Quintana — One More Night"
       },
       {
         "n": 52,
-        "codigo": "Dhdxfc1h6P8",
-        "vistas": 170,
-        "titulo": "Sé Que Quieres Tenerme En Tu Vida (Lyric)"
+        "codigo": "DhgyhxZBCKL",
+        "vistas": 2501,
+        "titulo": "Wapo Yakuza × Givens47ykz — GATACAZA"
       },
       {
         "n": 53,
-        "codigo": "DhduRgysBmD",
-        "vistas": 5170,
-        "titulo": "El Mapa 3D de la Escena Musical Chilena 2026 (Pt. 1)"
+        "codigo": "DhgxWl6PH26",
+        "vistas": 422,
+        "titulo": "Versus Pt. 1: Galee Galee vs Piero 47"
       },
       {
         "n": 54,
-        "codigo": "DhdsBcGBIpf",
-        "vistas": 627,
-        "titulo": "Baby Le Gusta Mi Corte Rockstar (Lyric)"
+        "codigo": "DhgxP7iO3Dx",
+        "vistas": 254,
+        "titulo": "Mezclas Que Funcionan Pt. 1 (Galee Galee vs DJ Jonax)"
       },
       {
         "n": 55,
-        "codigo": "DhdrDjKh3zM",
-        "vistas": 9280,
-        "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)"
+        "codigo": "DhgBafTvy7M",
+        "vistas": 447,
+        "titulo": "La Baby Viene Del Case (Lyric)"
       },
       {
         "n": 56,
-        "codigo": "Dhdq7BIs97M",
-        "vistas": 223,
-        "titulo": "Top 3 de Maiky MF en Chile"
+        "codigo": "DhgAjN8PE-e",
+        "vistas": 1092,
+        "titulo": "Chica Sensual, Cuando Te Vi (Lyric)"
       },
       {
         "n": 57,
-        "codigo": "Dhdpg_OgVxZ",
-        "vistas": 229,
-        "titulo": "Anatomía de un Hit Chileno"
+        "codigo": "DhgAglfv2m9",
+        "vistas": 762,
+        "titulo": "Tengo Par De Envidiosos Que No Están En Nada (Lyric)"
       },
       {
         "n": 58,
-        "codigo": "DhdpZ5vRsCa",
-        "vistas": 243,
-        "titulo": "6 Temas Chilenos Que Siempre Prenden"
+        "codigo": "DhgAI6jPUR5",
+        "vistas": 268,
+        "titulo": "Estoy Envuelto En Llamas (Lyric)"
       },
       {
         "n": 59,
-        "codigo": "DhdpSvnunal",
-        "vistas": 230,
-        "titulo": "IQ Urbano Chileno (Flashcards)"
+        "codigo": "DhgAEyMv4mi",
+        "vistas": 662,
+        "titulo": "Pa' Mi Mamá Su Mansión y Pa' Mi Hermano Un Audemars"
       },
       {
         "n": 60,
-        "codigo": "DhdnI67vQgs",
-        "vistas": 261,
-        "titulo": "Nadie Está Hablando De Esto (5 Niveles Urbano CL)"
+        "codigo": "Dhf__cGvygh",
+        "vistas": 3665,
+        "titulo": "Benji Black — Jaja Pa Los Malotes (Video Lyric)"
       },
       {
         "n": 61,
-        "codigo": "Dhdlh5Nsi8Z",
-        "vistas": 264,
-        "titulo": "¿La Guaracha Superó al Reggaetón?"
+        "codigo": "Dhd3qBGPf1c",
+        "vistas": 308,
+        "titulo": "El Que Anda Con Dios Siempre Vence (Lyric)"
       },
       {
         "n": 62,
-        "codigo": "DhdlZjGhx_0",
-        "vistas": 1755,
-        "titulo": "3 Artistas Underground Subiendo Sin Freno 2026"
+        "codigo": "Dhd3mWqpfVO",
+        "vistas": 278,
+        "titulo": "Piero 47 — Haciendo Puro Visaje (Lyric)"
       },
       {
         "n": 63,
-        "codigo": "DhdlN-OhDlg",
-        "vistas": 294,
-        "titulo": "Abusadora Me Tienes Confuso (Lyric)"
+        "codigo": "Dhd3ipgOYhi",
+        "vistas": 356,
+        "titulo": "Los Giles Rescaten No La Hacen Así (Lyric)"
       },
       {
         "n": 64,
-        "codigo": "Dhdkhzah63V",
-        "vistas": 166,
-        "titulo": "Clip Portada Escena CL #64"
+        "codigo": "Dhd2J7GOd69",
+        "vistas": 559,
+        "titulo": "De Pequeño No Tenía Na' Tuve Que Bregar (Lyric)"
       },
       {
         "n": 65,
-        "codigo": "DhdkbXWASOL",
-        "vistas": 212,
-        "titulo": "Clip Portada Escena CL #65"
+        "codigo": "Dhd2DcuBZyI",
+        "vistas": 2199,
+        "titulo": "No Me Digas Que Soy Tu Hermano (Lyric)"
       },
       {
         "n": 66,
-        "codigo": "DhdkUjvMgeM",
-        "vistas": 235,
-        "titulo": "Clip Portada Escena CL #66"
+        "codigo": "Dhd1-bWBrqN",
+        "vistas": 239,
+        "titulo": "Galee Galee — Deja De Pelearme Ma' (Lyric)"
       },
       {
         "n": 67,
-        "codigo": "DhdiXvABhqM",
-        "vistas": 177,
-        "titulo": "Dominando Chile 2026"
+        "codigo": "DhdydHIhpkO",
+        "vistas": 515,
+        "titulo": "Pone Que Venga El Siguiente (Lyric)"
       },
       {
         "n": 68,
-        "codigo": "DhdiP-RBTgH",
-        "vistas": 204,
-        "titulo": "Una Nena Bad Bitch (Lyric)"
+        "codigo": "DhdyYSkhwg2",
+        "vistas": 645,
+        "titulo": "Tres y Cuatro A La Vez (Lyric)"
       },
       {
         "n": 69,
-        "codigo": "DhdhvvLATit",
-        "vistas": 51,
-        "titulo": "No Logro Entender Si Te Quedas O Te Vas (Lyric)"
+        "codigo": "DhdyT4EB8VN",
+        "vistas": 240,
+        "titulo": "Desde Esa Vez Que Yo A Ti Te Robé (Lyric)"
       },
       {
         "n": 70,
-        "codigo": "DhdhoOsNx-a",
-        "vistas": 236,
-        "titulo": "Oye Dime Zulema (Lyric)"
+        "codigo": "Dhdxm7Xh_6d",
+        "vistas": 248,
+        "titulo": "Lyric Urbano CL #50"
       },
       {
         "n": 71,
-        "codigo": "Dhdd5TpODqQ",
-        "vistas": 586,
-        "titulo": "Una Novela De Amor No Le Ponemos Título (Lyric)"
+        "codigo": "DhdxjhytnSo",
+        "vistas": 730,
+        "titulo": "Bajando Jarabe A Lo Farmacéutico (Lyric)"
       },
       {
         "n": 72,
-        "codigo": "DhdbCTxBUNV",
-        "vistas": 704,
-        "titulo": "Productores y Audiovisuales de Chile CL"
+        "codigo": "Dhdxfc1h6P8",
+        "vistas": 209,
+        "titulo": "Sé Que Quieres Tenerme En Tu Vida (Lyric)"
       },
       {
         "n": 73,
-        "codigo": "DhdaRqhhGKH",
-        "vistas": 162,
-        "titulo": "Y Me Llama Pa' Que Le Dé (Lyric)"
+        "codigo": "DhduRgysBmD",
+        "vistas": 5306,
+        "titulo": "El Mapa 3D de la Escena Musical Chilena 2026 (Pt. 1)"
       },
       {
         "n": 74,
-        "codigo": "DhdXyFihGKH",
-        "vistas": 905,
-        "titulo": "4 Temas de Guaracha Chilena CL"
+        "codigo": "DhdsBcGBIpf",
+        "vistas": 674,
+        "titulo": "Baby Le Gusta Mi Corte Rockstar (Lyric)"
       },
       {
         "n": 75,
-        "codigo": "DhdXsjohi7j",
-        "vistas": 252,
-        "titulo": "Kristtelo — 5:55"
+        "codigo": "DhdrDjKh3zM",
+        "vistas": 9511,
+        "titulo": "6 Emergentes y Underground CL Luchándola 2026 (Lista Abierta)"
       },
       {
         "n": 76,
-        "codigo": "DhdXjVcsakh",
-        "vistas": 420,
-        "titulo": "DJ Jonax — Te Estoy Correteando"
+        "codigo": "Dhdq7BIs97M",
+        "vistas": 277,
+        "titulo": "Top 3 de Maiky MF en Chile"
       },
       {
         "n": 77,
-        "codigo": "DhdR7JKMpBy",
-        "vistas": 1058,
-        "titulo": "3 Underground Que Debes Escuchar Hoy"
+        "codigo": "Dhdpg_OgVxZ",
+        "vistas": 339,
+        "titulo": "Anatomía de un Hit Chileno"
       },
       {
         "n": 78,
-        "codigo": "DhdR00ztlp0",
-        "vistas": 204,
-        "titulo": "Ando Sonando Bacanísimo Ultra Brígido (Lyric)"
+        "codigo": "DhdpZ5vRsCa",
+        "vistas": 284,
+        "titulo": "6 Temas Chilenos Que Siempre Prenden"
       },
       {
         "n": 79,
-        "codigo": "DhdP7F9M2p7",
-        "vistas": 200,
-        "titulo": "Guaracha Chilena (Mix)"
+        "codigo": "DhdpSvnunal",
+        "vistas": 305,
+        "titulo": "IQ Urbano Chileno (Flashcards)"
       },
       {
         "n": 80,
-        "codigo": "DhdHKGmBP0D",
-        "vistas": 192,
-        "titulo": "4 Estrenos Que Se Toman Chile CL"
+        "codigo": "DhdnI67vQgs",
+        "vistas": 321,
+        "titulo": "Nadie Está Hablando De Esto (5 Niveles Urbano CL)"
       },
       {
         "n": 81,
-        "codigo": "DhdG--LBbay",
-        "vistas": 174,
-        "titulo": "Jere Klein — Fumándonos Un Blunt (Lyric)"
+        "codigo": "Dhdlh5Nsi8Z",
+        "vistas": 318,
+        "titulo": "¿La Guaracha Superó al Reggaetón?"
       },
       {
         "n": 82,
-        "codigo": "DhcAaUdTqfl",
-        "vistas": 697,
-        "titulo": "Los Diablos de Chile"
+        "codigo": "DhdlZjGhx_0",
+        "vistas": 1840,
+        "titulo": "3 Artistas Underground Subiendo Sin Freno 2026"
       },
       {
         "n": 83,
-        "codigo": "DhcAMoHIfQr",
-        "vistas": 188,
-        "titulo": "Norambuena — No Va A Chocar"
+        "codigo": "DhdlN-OhDlg",
+        "vistas": 389,
+        "titulo": "Abusadora Me Tienes Confuso (Lyric)"
       },
       {
         "n": 84,
+        "codigo": "Dhdkhzah63V",
+        "vistas": 177,
+        "titulo": "Clip Portada Escena CL #64"
+      },
+      {
+        "n": 85,
+        "codigo": "DhdkbXWASOL",
+        "vistas": 231,
+        "titulo": "Clip Portada Escena CL #65"
+      },
+      {
+        "n": 86,
+        "codigo": "DhdkUjvMgeM",
+        "vistas": 280,
+        "titulo": "Clip Portada Escena CL #66"
+      },
+      {
+        "n": 87,
+        "codigo": "DhdiXvABhqM",
+        "vistas": 213,
+        "titulo": "Dominando Chile 2026"
+      },
+      {
+        "n": 88,
+        "codigo": "DhdiP-RBTgH",
+        "vistas": 217,
+        "titulo": "Una Nena Bad Bitch (Lyric)"
+      },
+      {
+        "n": 89,
+        "codigo": "DhdhvvLATit",
+        "vistas": 62,
+        "titulo": "No Logro Entender Si Te Quedas O Te Vas (Lyric)"
+      },
+      {
+        "n": 90,
+        "codigo": "DhdhoOsNx-a",
+        "vistas": 269,
+        "titulo": "Oye Dime Zulema (Lyric)"
+      },
+      {
+        "n": 91,
+        "codigo": "Dhdd5TpODqQ",
+        "vistas": 596,
+        "titulo": "Una Novela De Amor No Le Ponemos Título (Lyric)"
+      },
+      {
+        "n": 92,
+        "codigo": "DhdbCTxBUNV",
+        "vistas": 745,
+        "titulo": "Productores y Audiovisuales de Chile CL"
+      },
+      {
+        "n": 93,
+        "codigo": "DhdaRqhhGKH",
+        "vistas": 172,
+        "titulo": "Y Me Llama Pa' Que Le Dé (Lyric)"
+      },
+      {
+        "n": 94,
+        "codigo": "DhdXyFihGKH",
+        "vistas": 919,
+        "titulo": "4 Temas de Guaracha Chilena CL"
+      },
+      {
+        "n": 95,
+        "codigo": "DhdXsjohi7j",
+        "vistas": 268,
+        "titulo": "Kristtelo — 5:55"
+      },
+      {
+        "n": 96,
+        "codigo": "DhdXjVcsakh",
+        "vistas": 476,
+        "titulo": "DJ Jonax — Te Estoy Correteando"
+      },
+      {
+        "n": 97,
+        "codigo": "DhdR7JKMpBy",
+        "vistas": 1239,
+        "titulo": "3 Underground Que Debes Escuchar Hoy"
+      },
+      {
+        "n": 98,
+        "codigo": "DhdR00ztlp0",
+        "vistas": 217,
+        "titulo": "Ando Sonando Bacanísimo Ultra Brígido (Lyric)"
+      },
+      {
+        "n": 99,
+        "codigo": "DhdP7F9M2p7",
+        "vistas": 211,
+        "titulo": "Guaracha Chilena (Mix)"
+      },
+      {
+        "n": 100,
+        "codigo": "DhdHKGmBP0D",
+        "vistas": 209,
+        "titulo": "4 Estrenos Que Se Toman Chile CL"
+      },
+      {
+        "n": 101,
+        "codigo": "DhdG--LBbay",
+        "vistas": 179,
+        "titulo": "Jere Klein — Fumándonos Un Blunt (Lyric)"
+      },
+      {
+        "n": 102,
+        "codigo": "DhcAaUdTqfl",
+        "vistas": 790,
+        "titulo": "Los Diablos de Chile"
+      },
+      {
+        "n": 103,
+        "codigo": "DhcAMoHIfQr",
+        "vistas": 194,
+        "titulo": "Norambuena — No Va A Chocar"
+      },
+      {
+        "n": 104,
         "codigo": "DhcABWYpzxz",
         "vistas": 161,
         "titulo": "DJ Trake — El Viajero Cap. 2"
       },
       {
-        "n": 85,
+        "n": 105,
         "codigo": "Dhb-fe9Badf",
-        "vistas": 308,
+        "vistas": 328,
         "titulo": "La Guaracha Se Toma Chile"
       },
       {
-        "n": 86,
+        "n": 106,
         "codigo": "Dhb-RnxMGM7",
-        "vistas": 179,
+        "vistas": 188,
         "titulo": "Sigue Moviendo Tu Cuerpo (Lyric)"
       },
       {
-        "n": 87,
+        "n": 107,
         "codigo": "Dhb-LcNsLqY",
-        "vistas": 156,
+        "vistas": 171,
         "titulo": "Tengo Miedo A Equivocarme (Lyric)"
       },
       {
-        "n": 88,
+        "n": 108,
         "codigo": "Dhbn5mUtG5C",
-        "vistas": 445,
+        "vistas": 446,
         "titulo": "Un Poco Más Cansado Que Ayer (Lyric)"
       },
       {
-        "n": 89,
+        "n": 109,
         "codigo": "Dhbm0tZBO5f",
-        "vistas": 161,
+        "vistas": 165,
         "titulo": "Como Drácula (Lyric)"
       },
       {
-        "n": 90,
+        "n": 110,
         "codigo": "Dhblnmah_QO",
         "vistas": 234,
         "titulo": "Top 5 Chilenos YouTube CL"
       },
       {
-        "n": 91,
+        "n": 111,
         "codigo": "Dhbja9ZpY_A",
-        "vistas": 4144,
+        "vistas": 4221,
         "titulo": "Guaracha & DJs de Chile"
       },
       {
-        "n": 92,
+        "n": 112,
         "codigo": "DhbT-jRgDRQ",
-        "vistas": 183,
+        "vistas": 194,
         "titulo": "Kasha, Te Digo Que Te Amo (Lyric)"
       },
       {
-        "n": 93,
+        "n": 113,
         "codigo": "DhbSqBguNZS",
         "vistas": 245,
         "titulo": "Clip Escena CL #93"
       },
       {
-        "n": 94,
+        "n": 114,
         "codigo": "DhbSFTARa_Z",
-        "vistas": 192,
+        "vistas": 208,
         "titulo": "Clip Escena CL #94"
       },
       {
-        "n": 95,
+        "n": 115,
         "codigo": "DhbPptdoMCX",
         "vistas": 161,
         "titulo": "Clip EL PASAJE CL #95"
       },
       {
-        "n": 96,
+        "n": 116,
         "codigo": "DhbPVh2Mr_m",
-        "vistas": 171,
+        "vistas": 172,
         "titulo": "Clip EL PASAJE CL #96"
       }
     ],
@@ -733,7 +873,7 @@
         {
           "num": "Ep. #01",
           "titulo": "TOP 10 CANCIONES DE TRAP & UNDERGROUND CHILENO 2026",
-          "vistas": 11,
+          "vistas": 16,
           "url": "https://youtu.be/0q_u3J6BHZc"
         },
         {
@@ -795,10 +935,10 @@
         "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
     ],
-    "ultima_actualizacion": "2026-12-30T00:04:54.616Z",
-    "seguidores_ig": 233,
-    "publicaciones_grilla": 51,
-    "filas_grilla": 17
+    "ultima_actualizacion": "2026-12-30T17:24:06.588Z",
+    "seguidores_ig": 325,
+    "publicaciones_grilla": 57,
+    "filas_grilla": 19
   },
   "banco": {
     "marca": "@elpasaje.cl",
@@ -997,6 +1137,24 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "La_Caja_Sin_Fondo_Sala_Mindcash.mp4",
+        "sizeMB": 20.5,
+        "mtime": "2026-12-30T01:51:18.198Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3-productores-cl.mp4",
+        "sizeMB": 16.2,
+        "mtime": "2026-12-30T00:23:31.572Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3-mujeres-cabina-cl.mp4",
+        "sizeMB": 24.7,
+        "mtime": "2026-12-30T00:22:52.965Z",
+        "url": ""
+      },
       {
         "name": "reel-sirvoleaur-elnene.mp4",
         "sizeMB": 11.9,
@@ -1338,24 +1496,6 @@
         "sizeMB": 30.1,
         "mtime": "2026-12-27T19:53:56.292Z",
         "url": ""
-      },
-      {
-        "name": "reel-3d-escena-chilena-50s.mp4",
-        "sizeMB": 33.1,
-        "mtime": "2026-12-27T19:44:27.984Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-benjita-llegamos.mp4",
-        "sizeMB": 7,
-        "mtime": "2026-12-27T19:23:31.187Z",
-        "url": ""
-      },
-      {
-        "name": "reel-viral-emergentes-luchando-cl.mp4",
-        "sizeMB": 13.2,
-        "mtime": "2026-12-27T19:21:51.723Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1379,6 +1519,18 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "3 Productores Chilenos - Cexuardo Gioiello Prod Yungfixa #Shorts.mp4",
+        "sizeMB": 16.2,
+        "mtime": "2026-12-30T00:23:31.572Z",
+        "url": ""
+      },
+      {
+        "name": "3 Mujeres en Cabina Chile - DJ Naya DJ Nicole Medina DJ Sofiita #Shorts.mp4",
+        "sizeMB": 24.7,
+        "mtime": "2026-12-30T00:22:52.965Z",
+        "url": ""
+      },
       {
         "name": "Sir Voleaur - El Nene Bajo La Manga Trap Chile #Shorts.mp4",
         "sizeMB": 11.9,
@@ -1934,6 +2086,24 @@
     ],
     "postsIg": [
       {
+        "name": "70-radar-emergentes-seguidores-cl.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T00:22:03.517Z",
+        "url": ""
+      },
+      {
+        "name": "69-radar-productores-cl-vol2.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T00:22:02.196Z",
+        "url": ""
+      },
+      {
+        "name": "68-radar-mujeres-cabina-cl.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T00:22:00.421Z",
+        "url": ""
+      },
+      {
         "name": "67-estrenos-emergentes-dic2026.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-29T23:44:09.013Z",
@@ -2214,24 +2384,6 @@
         "sizeMB": 1.2,
         "mtime": "2026-12-27T17:42:11.117Z",
         "url": ""
-      },
-      {
-        "name": "16-top-benja-laplaya.png",
-        "sizeMB": 0.6,
-        "mtime": "2026-12-27T17:42:09.527Z",
-        "url": ""
-      },
-      {
-        "name": "15-compas-blvckgunn.png",
-        "sizeMB": 0.9,
-        "mtime": "2026-12-27T17:42:07.820Z",
-        "url": ""
-      },
-      {
-        "name": "14-compas-younghundred.png",
-        "sizeMB": 1,
-        "mtime": "2026-12-27T17:42:06.034Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2403,13 +2555,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 107,
+    "reels_mp4_pc": 110,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 92,
-    "posts_ig_generados": 63,
+    "yt_shorts_listos": 94,
+    "posts_ig_generados": 66,
     "historias_listas": 13,
     "banco_semana_listos": 14,
-    "synced_at": "29-12-2026, 21:04:54",
-    "synced_iso": "2026-12-30T00:04:54.763Z"
+    "synced_at": "30-12-2026, 14:27:31",
+    "synced_iso": "2026-12-30T17:27:31.860Z"
   }
 }
