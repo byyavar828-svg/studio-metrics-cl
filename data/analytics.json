@@ -935,7 +935,7 @@
         "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
     ],
-    "ultima_actualizacion": "2026-12-30T17:24:06.588Z",
+    "ultima_actualizacion": "2026-12-30T23:17:51.645Z",
     "seguidores_ig": 325,
     "publicaciones_grilla": 57,
     "filas_grilla": 19
@@ -2388,6 +2388,18 @@
     ],
     "historias": [
       {
+        "name": "historia-a-quien-subimos-v2.jpg",
+        "sizeMB": 0.5,
+        "mtime": "2026-12-30T18:14:40.088Z",
+        "url": ""
+      },
+      {
+        "name": "historia-quien-subimos.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T18:07:21.204Z",
+        "url": ""
+      },
+      {
         "name": "historia-09-lanzamiento-youtube-elpasajecl.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-27T23:26:09.939Z",
@@ -2559,9 +2571,9 @@
     "yt_episodios_mp4": 3,
     "yt_shorts_listos": 94,
     "posts_ig_generados": 66,
-    "historias_listas": 13,
+    "historias_listas": 15,
     "banco_semana_listos": 14,
-    "synced_at": "30-12-2026, 14:29:47",
-    "synced_iso": "2026-12-30T17:29:47.217Z"
+    "synced_at": "30-12-2026, 20:17:53",
+    "synced_iso": "2026-12-30T23:17:53.186Z"
   }
 }
