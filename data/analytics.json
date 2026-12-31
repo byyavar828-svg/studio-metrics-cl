@@ -1,13 +1,13 @@
 {
   "analytics": {
-    "actualizado": "2026-12-30T17:24:06.588Z",
+    "actualizado": "2026-12-31T02:18:00.000Z",
     "metricas_snapshot": {
-      "publicaciones_feed": 57,
-      "filas_grilla": 19,
-      "reels_publicados_ig": 116,
-      "seguidores_total": 325,
-      "seguidores_nuevos_48h": 188,
-      "seguidos": 386,
+      "publicaciones_feed": 66,
+      "filas_grilla": 22,
+      "reels_publicados_ig": 133,
+      "seguidores_total": 352,
+      "seguidores_nuevos_48h": 215,
+      "seguidos": 409,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "cuentas_que_interactuaron": 589,
@@ -38,7 +38,7 @@
       },
       {
         "fecha": "30 Dic",
-        "seguidores": 325
+        "seguidores": 352
       }
     ],
     "historial_dias": [
@@ -115,24 +115,29 @@
       {
         "id": "2026-12-30",
         "dia": "Día 5 · 30 Dic (Hoy)",
-        "seguidores_ig": 325,
-        "delta_seguidores": 154,
-        "vistas_ig_acum": 104626,
-        "posts_ig": 57,
-        "reels_ig": 116,
+        "seguidores_ig": 352,
+        "delta_seguidores": 181,
+        "vistas_ig_acum": 120000,
+        "posts_ig": 66,
+        "reels_ig": 133,
         "subs_yt": 28,
         "vistas_yt": 1112,
-        "resumen": "Lectura en Instagram: 325 seguidores, 104626 vistas en 116 Reels, 79.742 visualizaciones en 30 días.",
-        "lanzamientos": []
+        "resumen": "Explosión a 352 seguidores (+181 en 24h), grilla cerrada en 66 exactas (22×3 ✅), 3 Colabs aceptadas de @dj.ssandy, Fila 20–22 (Mujeres, Productores, Benyamin YKP, Guntter, Wapo Gatacaza) y 5 Reels nocturnos arriba.",
+        "lanzamientos": [
+          "DJ Ssandy (+38 comentarios) — 3 Colabs aceptadas (Dhl22fKNY8v, Dhl3OpbtJUc, Dhl3dyJNgQU)",
+          "Fila 21 (63): Mujeres en Cabina CL, Productores CL Vol. 2, Comunidad El Pasaje Vol. 2 + 2 Reels DAW",
+          "Fila 22 (66): Benyamin YKP (DhmAhVuvhGx), Guntter 320.5K Spotify (DhmAmw0u-5g), Estreno GATACAZA Wapo × Givens (DhmAtEZpR8m)",
+          "Reels Noche: Guntter Tamagotchi (DhmGmx6h72k), Guntter DobleG (DhmGu1zOk1p), GATACAZA (DhmITUxtyJd), 5 Mujeres Hitos (DhmIbfep7Ov), Benja Sin Detalle × DJ Trake (DhmIj7LAzWG)"
+        ]
       }
     ],
     "en_que_estamos_subiendo": [
-      "📸 Seguidores reales IG: 77 → 171 (+94 seguidores reales verificados en 48h)",
-      "📸 Vistas exactas sumadas en 96 Reels: 55,424 reproducciones reales (promedio 577 por Reel)",
-      "📸 10 Reels ya superaron las 1,000 vistas exactas (Top 1: 9,280 · Top 2: 5,170 · Top 3: 4,144)",
-      "📸 Colaboración DJ Trake (DhhAfyJPl9h) ya suma 1,443 vistas y Zaglulsito 2026 (DhhBhVvR1_C) lleva 1,119",
-      "📸 Reel recién subido de 3 DJs Seguidores (DhhZNUROzcU) ya suma 284 vistas en minutos",
-      "▶ YouTube @elpasajecl: 1,112 vistas exactas en 48h · 28 suscriptores · 3 Episodios · 24 Shorts arriba"
+      "📸 Seguidores reales IG: 171 → 352 (+181 seguidores reales en 24h · +105% de salto)",
+      "📸 Cuadrícula principal cerrada en 66 publicaciones exactas (22 filas completas de 3 ✅)",
+      "📸 Formato ganador confirmado: 3 DJs Seguidores Vol. 1 (DhhZNUROzcU) alcanzó 7,240 vistas + recomendación oficial de IG",
+      "📸 Colaboraciones aceptadas hoy: @dj.ssandy (×3), @sirvoleaur_ (2,610 vistas), @kiddatom334 (2,167 vistas), @riki_lah, @sarieldeejay",
+      "📸 Tanda nocturna activa: Benyamin YKP, Guntter (320.5K Spotify), Wapo Yakuza × Givens (GATACAZA) y Benja Sin Detalle × DJ Trake",
+      "▶ YouTube @elpasajecl: 1,112 vistas exactas · 28 suscriptores · 3 Episodios · 30+ Shorts listos"
     ],
     "reels_reales": [
       {
@@ -1138,6 +1143,36 @@
   "inventory": {
     "reelsMp4": [
       {
+        "name": "reel-benja-sindetalle-trompeteo.mp4",
+        "sizeMB": 16.9,
+        "mtime": "2026-12-31T02:12:36.920Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-hitos-mujeres-cl.mp4",
+        "sizeMB": 1.5,
+        "mtime": "2026-12-31T01:57:59.995Z",
+        "url": ""
+      },
+      {
+        "name": "reel-estreno-gatacaza-hoy.mp4",
+        "sizeMB": 14.1,
+        "mtime": "2026-12-31T01:57:45.086Z",
+        "url": ""
+      },
+      {
+        "name": "reel-guntter-dobleg.mp4",
+        "sizeMB": 10.6,
+        "mtime": "2026-12-31T01:57:32.859Z",
+        "url": ""
+      },
+      {
+        "name": "reel-guntter-tamagotchi.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-31T01:57:20.607Z",
+        "url": ""
+      },
+      {
         "name": "reel-editorial-hitos-urbano-chile.mp4",
         "sizeMB": 1.7,
         "mtime": "2026-12-31T00:53:28.347Z",
@@ -1466,36 +1501,6 @@
         "sizeMB": 38.8,
         "mtime": "2026-12-27T22:14:28.638Z",
         "url": ""
-      },
-      {
-        "name": "lyric-piero47-yaganamos.mp4",
-        "sizeMB": 12.8,
-        "mtime": "2026-12-27T20:54:12.640Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-piero47-visaje.mp4",
-        "sizeMB": 12.3,
-        "mtime": "2026-12-27T20:53:38.682Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-piero47-m5.mp4",
-        "sizeMB": 12,
-        "mtime": "2026-12-27T20:53:05.311Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-galee-enfasis.mp4",
-        "sizeMB": 8.9,
-        "mtime": "2026-12-27T20:52:32.168Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-galee-withoutlies.mp4",
-        "sizeMB": 15.5,
-        "mtime": "2026-12-27T20:52:00.183Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1519,6 +1524,36 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "Benja Sin Detalle x DJ Trake - Trompeteo Video Lyric Chile #Shorts.mp4",
+        "sizeMB": 16.9,
+        "mtime": "2026-12-31T02:12:36.920Z",
+        "url": ""
+      },
+      {
+        "name": "5 Mujeres que Marcan la Historia del Urbano Chileno #Shorts.mp4",
+        "sizeMB": 1.5,
+        "mtime": "2026-12-31T01:57:59.995Z",
+        "url": ""
+      },
+      {
+        "name": "Wapo y Givens x DBS - GATACAZA Estreno Hoy Chile Brasil #Shorts.mp4",
+        "sizeMB": 14.1,
+        "mtime": "2026-12-31T01:57:45.086Z",
+        "url": ""
+      },
+      {
+        "name": "Guntter - Doble G Video Oficial 2026 Chile #Shorts.mp4",
+        "sizeMB": 10.6,
+        "mtime": "2026-12-31T01:57:32.859Z",
+        "url": ""
+      },
+      {
+        "name": "Guntter - Tamagotchi Remix 68.9M Spotify Chile #Shorts.mp4",
+        "sizeMB": 12.6,
+        "mtime": "2026-12-31T01:57:20.607Z",
+        "url": ""
+      },
       {
         "name": "5 Hitos Mundiales y Nacionales del Urbano Chileno #Shorts.mp4",
         "sizeMB": 1.7,
@@ -2615,13 +2650,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 118,
+    "reels_mp4_pc": 123,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 102,
+    "yt_shorts_listos": 107,
     "posts_ig_generados": 72,
     "historias_listas": 15,
     "banco_semana_listos": 14,
-    "synced_at": "30-12-2026, 22:35:20",
-    "synced_iso": "2026-12-31T01:35:20.452Z"
+    "synced_at": "30-12-2026, 23:27:16",
+    "synced_iso": "2026-12-31T02:27:16.803Z"
   }
 }
