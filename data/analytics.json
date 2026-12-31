@@ -935,7 +935,7 @@
         "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
     ],
-    "ultima_actualizacion": "2026-12-31T00:35:33.910Z",
+    "ultima_actualizacion": "2026-12-31T01:35:20.050Z",
     "seguidores_ig": 325,
     "publicaciones_grilla": 57,
     "filas_grilla": 19
@@ -1137,6 +1137,24 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "reel-editorial-hitos-urbano-chile.mp4",
+        "sizeMB": 1.7,
+        "mtime": "2026-12-31T00:53:28.347Z",
+        "url": ""
+      },
+      {
+        "name": "reel-benyamin-cuandotoque.mp4",
+        "sizeMB": 9.5,
+        "mtime": "2026-12-31T00:53:12.955Z",
+        "url": ""
+      },
+      {
+        "name": "reel-benyamin-onedance.mp4",
+        "sizeMB": 16.1,
+        "mtime": "2026-12-31T00:53:00.502Z",
+        "url": ""
+      },
       {
         "name": "reel-editorial-djmarciano77.mp4",
         "sizeMB": 5.3,
@@ -1478,24 +1496,6 @@
         "sizeMB": 15.5,
         "mtime": "2026-12-27T20:52:00.183Z",
         "url": ""
-      },
-      {
-        "name": "lyric-galee-deja.mp4",
-        "sizeMB": 4.2,
-        "mtime": "2026-12-27T20:51:28.556Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-akatumamy-mamis.mp4",
-        "sizeMB": 6,
-        "mtime": "2026-12-27T20:18:05.216Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-dearbeba-farmacos.mp4",
-        "sizeMB": 7.3,
-        "mtime": "2026-12-27T20:17:33.547Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1519,6 +1519,24 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "5 Hitos Mundiales y Nacionales del Urbano Chileno #Shorts.mp4",
+        "sizeMB": 1.7,
+        "mtime": "2026-12-31T00:53:28.347Z",
+        "url": ""
+      },
+      {
+        "name": "Benyamin YKP x Cris Ignacio - Cuando Toque Fondo Chile #Shorts.mp4",
+        "sizeMB": 9.5,
+        "mtime": "2026-12-31T00:53:12.955Z",
+        "url": ""
+      },
+      {
+        "name": "Benyamin YKP - One Dance Xilean Version 43K YT Chile #Shorts.mp4",
+        "sizeMB": 16.1,
+        "mtime": "2026-12-31T00:53:00.502Z",
+        "url": ""
+      },
       {
         "name": "DJ Marciano 77 - Set Mis Codigos Guaracha Chile #Shorts.mp4",
         "sizeMB": 5.3,
@@ -2116,6 +2134,24 @@
     ],
     "postsIg": [
       {
+        "name": "76-estreno-gatacaza-wapo-givens.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-31T00:56:53.348Z",
+        "url": ""
+      },
+      {
+        "name": "75-info-guntter-spotify.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-31T00:56:52.045Z",
+        "url": ""
+      },
+      {
+        "name": "74-estrenos-benyaminykp-sp-yt.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-31T00:56:50.270Z",
+        "url": ""
+      },
+      {
         "name": "73-radar-anotados-comunidad.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-30T23:29:44.788Z",
@@ -2396,24 +2432,6 @@
         "sizeMB": 0.7,
         "mtime": "2026-12-27T17:42:20.238Z",
         "url": ""
-      },
-      {
-        "name": "21-car1-underground-temas.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:18.556Z",
-        "url": ""
-      },
-      {
-        "name": "20-car1-underground-portada.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:17.337Z",
-        "url": ""
-      },
-      {
-        "name": "00-cta-cierre-carrusel.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:16.097Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2597,13 +2615,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 115,
+    "reels_mp4_pc": 118,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 99,
-    "posts_ig_generados": 69,
+    "yt_shorts_listos": 102,
+    "posts_ig_generados": 72,
     "historias_listas": 15,
     "banco_semana_listos": 14,
-    "synced_at": "30-12-2026, 21:35:34",
-    "synced_iso": "2026-12-31T00:35:34.023Z"
+    "synced_at": "30-12-2026, 22:35:20",
+    "synced_iso": "2026-12-31T01:35:20.452Z"
   }
 }
