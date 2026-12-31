@@ -1,10 +1,10 @@
 {
   "analytics": {
-    "actualizado": "2026-12-31T19:00:31.284Z",
+    "actualizado": "2026-12-31T19:36:37.415Z",
     "metricas_snapshot": {
-      "publicaciones_feed": 66,
-      "filas_grilla": 22,
-      "reels_publicados_ig": 128,
+      "publicaciones_feed": 69,
+      "filas_grilla": 23,
+      "reels_publicados_ig": 131,
       "seguidores_total": 363,
       "seguidores_nuevos_48h": 192,
       "seguidos": 418,
@@ -140,8 +140,8 @@
         "seguidores_ig": 363,
         "delta_seguidores": 11,
         "vistas_ig_acum": 114543,
-        "posts_ig": 66,
-        "reels_ig": 128,
+        "posts_ig": 69,
+        "reels_ig": 131,
         "subs_yt": 28,
         "vistas_yt": 1112,
         "resumen": "Cierre de ano en 363 seguidores (+192 en 48h), GATACAZA exploto a 3,427 vistas, Benja Sin Detalle x DJ Trake paso 1,303 vistas, y pack 31 Dic + Servicio Presskit listos en Drive.",
@@ -149,7 +149,8 @@
           "Wapo Yakuza x Givens - GATACAZA (DhmITUxtyJd · 3,427 vistas)",
           "Benja Sin Detalle x DJ Trake - TROMPETEO (DhmIj7LAzWG · 1,303 vistas)",
           "Pack 31 Dic listo en Drive (6 Emergentes Pt. 2, 3 DJs Vol. 6, Mapa Regiones Pt. 2 + Fila 23)",
-          "Lanzamiento EL PASAJE STUDIO: Tarifario Presskit + Muestra @sarieldeejay + Kit Historia/Reels"
+          "Lanzamiento EL PASAJE STUDIO: Tarifario Presskit + Muestra @sarieldeejay + Kit Historia/Reels",
+          "Fila 23 (69 = 23x3) + 3 Reels Ganadores arriba: Dhn-WFpsG8r, Dhn-kiiPhGz (Vol. 6), Dhn-wEXtuLW"
         ]
       }
     ],
@@ -2792,7 +2793,7 @@
     "posts_ig_generados": 75,
     "historias_listas": 17,
     "banco_semana_listos": 14,
-    "synced_at": "31-12-2026, 16:00:33",
-    "synced_iso": "2026-12-31T19:00:33.420Z"
+    "synced_at": "31-12-2026, 16:36:38",
+    "synced_iso": "2026-12-31T19:36:38.916Z"
   }
 }
