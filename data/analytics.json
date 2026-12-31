@@ -935,7 +935,7 @@
         "detalle": "@franklin_benjita36 (Puro Pakeo) y @eneerre__"
       }
     ],
-    "ultima_actualizacion": "2026-12-30T23:17:51.645Z",
+    "ultima_actualizacion": "2026-12-31T00:35:33.910Z",
     "seguidores_ig": 325,
     "publicaciones_grilla": 57,
     "filas_grilla": 19
@@ -1137,6 +1137,36 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "reel-editorial-djmarciano77.mp4",
+        "sizeMB": 5.3,
+        "mtime": "2026-12-31T00:32:11.602Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-donker-vol1.mp4",
+        "sizeMB": 7.1,
+        "mtime": "2026-12-31T00:23:54.581Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3-djs-dm-vol5.mp4",
+        "sizeMB": 24.2,
+        "mtime": "2026-12-30T23:39:29.477Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3-djs-dm-vol4.mp4",
+        "sizeMB": 27.4,
+        "mtime": "2026-12-30T23:38:55.570Z",
+        "url": ""
+      },
+      {
+        "name": "reel-editorial-djssandy-labestia.mp4",
+        "sizeMB": 3.2,
+        "mtime": "2026-12-30T23:37:37.051Z",
+        "url": ""
+      },
       {
         "name": "La_Caja_Sin_Fondo_Sala_Mindcash.mp4",
         "sizeMB": 20.5,
@@ -1466,36 +1496,6 @@
         "sizeMB": 7.3,
         "mtime": "2026-12-27T20:17:33.547Z",
         "url": ""
-      },
-      {
-        "name": "lyric-rikilah-estaba.mp4",
-        "sizeMB": 10.6,
-        "mtime": "2026-12-27T20:17:03.953Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-hashim-milan.mp4",
-        "sizeMB": 12.8,
-        "mtime": "2026-12-27T20:16:29.232Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-taylorkid-farmaceutico.mp4",
-        "sizeMB": 6.9,
-        "mtime": "2026-12-27T20:15:49.260Z",
-        "url": ""
-      },
-      {
-        "name": "lyric-babyunick-baddies.mp4",
-        "sizeMB": 15.9,
-        "mtime": "2026-12-27T20:15:17.907Z",
-        "url": ""
-      },
-      {
-        "name": "reel-carlosmindcash-pyme.mp4",
-        "sizeMB": 30.1,
-        "mtime": "2026-12-27T19:53:56.292Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1519,6 +1519,36 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "DJ Marciano 77 - Set Mis Codigos Guaracha Chile #Shorts.mp4",
+        "sizeMB": 5.3,
+        "mtime": "2026-12-31T00:32:11.602Z",
+        "url": ""
+      },
+      {
+        "name": "Donker - This Is Donker Vol 1 Set Guaracha 2026 Chile #Shorts.mp4",
+        "sizeMB": 7.1,
+        "mtime": "2026-12-31T00:23:54.581Z",
+        "url": ""
+      },
+      {
+        "name": "3 DJs Emergentes Vol 5 - DJ Ssandy DJ Bluesky Mizael Marcano #Shorts.mp4",
+        "sizeMB": 24.2,
+        "mtime": "2026-12-30T23:39:29.477Z",
+        "url": ""
+      },
+      {
+        "name": "3 DJs Emergentes Vol 4 - DJ Tussio DJ Angelito DJ Doblebee #Shorts.mp4",
+        "sizeMB": 27.4,
+        "mtime": "2026-12-30T23:38:55.570Z",
+        "url": ""
+      },
+      {
+        "name": "DJ Ssandy La Bestia - Pedido por la Gente Guaracha Chile #Shorts.mp4",
+        "sizeMB": 3.2,
+        "mtime": "2026-12-30T23:37:37.051Z",
+        "url": ""
+      },
       {
         "name": "3 Productores Chilenos - Cexuardo Gioiello Prod Yungfixa #Shorts.mp4",
         "sizeMB": 16.2,
@@ -2086,6 +2116,24 @@
     ],
     "postsIg": [
       {
+        "name": "73-radar-anotados-comunidad.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T23:29:44.788Z",
+        "url": ""
+      },
+      {
+        "name": "72-radar-cabina-dms-vol3.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T23:29:43.469Z",
+        "url": ""
+      },
+      {
+        "name": "71-noticia-djssandy-38comentarios.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-30T23:29:41.696Z",
+        "url": ""
+      },
+      {
         "name": "70-radar-emergentes-seguidores-cl.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-30T00:22:03.517Z",
@@ -2366,24 +2414,6 @@
         "sizeMB": 0.7,
         "mtime": "2026-12-27T17:42:16.097Z",
         "url": ""
-      },
-      {
-        "name": "19-guaracha-radar-djs.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:14.326Z",
-        "url": ""
-      },
-      {
-        "name": "18-guaracha-noticia-cl.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:12.858Z",
-        "url": ""
-      },
-      {
-        "name": "17-guaracha-konejos.png",
-        "sizeMB": 1.2,
-        "mtime": "2026-12-27T17:42:11.117Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2567,13 +2597,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 110,
+    "reels_mp4_pc": 115,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 94,
-    "posts_ig_generados": 66,
+    "yt_shorts_listos": 99,
+    "posts_ig_generados": 69,
     "historias_listas": 15,
     "banco_semana_listos": 14,
-    "synced_at": "30-12-2026, 20:17:53",
-    "synced_iso": "2026-12-30T23:17:53.186Z"
+    "synced_at": "30-12-2026, 21:35:34",
+    "synced_iso": "2026-12-31T00:35:34.023Z"
   }
 }
