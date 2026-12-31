@@ -1,20 +1,20 @@
 {
   "analytics": {
-    "actualizado": "2026-12-31T02:18:00.000Z",
+    "actualizado": "2026-12-31T19:00:31.284Z",
     "metricas_snapshot": {
       "publicaciones_feed": 66,
       "filas_grilla": 22,
-      "reels_publicados_ig": 133,
-      "seguidores_total": 352,
-      "seguidores_nuevos_48h": 215,
-      "seguidos": 409,
+      "reels_publicados_ig": 128,
+      "seguidores_total": 363,
+      "seguidores_nuevos_48h": 192,
+      "seguidos": 418,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "cuentas_que_interactuaron": 589,
       "cuentas_alcanzadas": 2531,
-      "vistas_totales_ig": 104626,
-      "promedio_vistas_reel": 902,
-      "reels_sobre_1000": 25,
+      "vistas_totales_ig": 114543,
+      "promedio_vistas_reel": 895,
+      "reels_sobre_1000": 27,
       "visualizaciones_30d": 79742,
       "espectadores_30d": 28260,
       "visitas_perfil_30d": 1140
@@ -39,6 +39,10 @@
       {
         "fecha": "30 Dic",
         "seguidores": 352
+      },
+      {
+        "fecha": "31 Dic",
+        "seguidores": 363
       }
     ],
     "historial_dias": [
@@ -114,7 +118,7 @@
       },
       {
         "id": "2026-12-30",
-        "dia": "Día 5 · 30 Dic (Hoy)",
+        "dia": "Dia 5 · 30 Dic",
         "seguidores_ig": 352,
         "delta_seguidores": 181,
         "vistas_ig_acum": 120000,
@@ -128,6 +132,24 @@
           "Fila 21 (63): Mujeres en Cabina CL, Productores CL Vol. 2, Comunidad El Pasaje Vol. 2 + 2 Reels DAW",
           "Fila 22 (66): Benyamin YKP (DhmAhVuvhGx), Guntter 320.5K Spotify (DhmAmw0u-5g), Estreno GATACAZA Wapo × Givens (DhmAtEZpR8m)",
           "Reels Noche: Guntter Tamagotchi (DhmGmx6h72k), Guntter DobleG (DhmGu1zOk1p), GATACAZA (DhmITUxtyJd), 5 Mujeres Hitos (DhmIbfep7Ov), Benja Sin Detalle × DJ Trake (DhmIj7LAzWG)"
+        ]
+      },
+      {
+        "id": "2026-12-31",
+        "dia": "Dia 6 · 31 Dic (Hoy)",
+        "seguidores_ig": 363,
+        "delta_seguidores": 11,
+        "vistas_ig_acum": 114543,
+        "posts_ig": 66,
+        "reels_ig": 128,
+        "subs_yt": 28,
+        "vistas_yt": 1112,
+        "resumen": "Cierre de ano en 363 seguidores (+192 en 48h), GATACAZA exploto a 3,427 vistas, Benja Sin Detalle x DJ Trake paso 1,303 vistas, y pack 31 Dic + Servicio Presskit listos en Drive.",
+        "lanzamientos": [
+          "Wapo Yakuza x Givens - GATACAZA (DhmITUxtyJd · 3,427 vistas)",
+          "Benja Sin Detalle x DJ Trake - TROMPETEO (DhmIj7LAzWG · 1,303 vistas)",
+          "Pack 31 Dic listo en Drive (6 Emergentes Pt. 2, 3 DJs Vol. 6, Mapa Regiones Pt. 2 + Fila 23)",
+          "Lanzamiento EL PASAJE STUDIO: Tarifario Presskit + Muestra @sarieldeejay + Kit Historia/Reels"
         ]
       }
     ],
@@ -835,6 +857,78 @@
         "codigo": "DhbPVh2Mr_m",
         "vistas": 172,
         "titulo": "Clip EL PASAJE CL #96"
+      },
+      {
+        "n": 117,
+        "codigo": "DhmIj7LAzWG",
+        "vistas": 1303,
+        "titulo": "Benja Sin Detalle x DJ Trake - TROMPETEO (Video Lyric)"
+      },
+      {
+        "n": 118,
+        "codigo": "DhmIbfep7Ov",
+        "vistas": 313,
+        "titulo": "5 Mujeres que Marcan el Urbano Chileno"
+      },
+      {
+        "n": 119,
+        "codigo": "DhmITUxtyJd",
+        "vistas": 3427,
+        "titulo": "Wapo Yakuza x Givens - GATACAZA (Estreno 30 Dic)"
+      },
+      {
+        "n": 120,
+        "codigo": "DhmGu1zOk1p",
+        "vistas": 570,
+        "titulo": "Guntter - DobleG (Colab)"
+      },
+      {
+        "n": 121,
+        "codigo": "DhmGmx6h72k",
+        "vistas": 326,
+        "titulo": "Guntter - Tamagotchi (68.9M Spotify)"
+      },
+      {
+        "n": 122,
+        "codigo": "DhmBJPoPiuZ",
+        "vistas": 199,
+        "titulo": "5 Hitos Historicos del Urbano Chileno"
+      },
+      {
+        "n": 123,
+        "codigo": "DhmBDn9Bw4W",
+        "vistas": 547,
+        "titulo": "Benyamin YKP x Cris Ignacio - Cuando Toque Fondo"
+      },
+      {
+        "n": 124,
+        "codigo": "DhmA7wzhMqb",
+        "vistas": 390,
+        "titulo": "Benyamin YKP - One Dance (Xilean Version)"
+      },
+      {
+        "n": 125,
+        "codigo": "DhmAy3-sQBO",
+        "vistas": 459,
+        "titulo": "3 Productores Chilenos (DAW Sequencer)"
+      },
+      {
+        "n": 126,
+        "codigo": "Dhl9r0ju44-",
+        "vistas": 764,
+        "titulo": "3 Mujeres en Cabina CL (DAW Sequencer)"
+      },
+      {
+        "n": 127,
+        "codigo": "Dhl8zyQhMXx",
+        "vistas": 835,
+        "titulo": "DJ Marciano 77 - Set En Vivo CL"
+      },
+      {
+        "n": 128,
+        "codigo": "Dhl70vDJfIt",
+        "vistas": 784,
+        "titulo": "Donker Music - Vol. 1 Set CL"
       }
     ],
     "ultimas_publicaciones_ig": [
@@ -1142,6 +1236,30 @@
   },
   "inventory": {
     "reelsMp4": [
+      {
+        "name": "reel-noticia-leorey-casaparlante-preview.mp4",
+        "sizeMB": 35.2,
+        "mtime": "2026-12-31T17:57:28.016Z",
+        "url": ""
+      },
+      {
+        "name": "reel-3-djs-vol6-comunidad.mp4",
+        "sizeMB": 24.2,
+        "mtime": "2026-12-31T02:41:59.283Z",
+        "url": ""
+      },
+      {
+        "name": "reel-mapa-3d-escena-cl-pt2-regiones.mp4",
+        "sizeMB": 1.6,
+        "mtime": "2026-12-31T02:37:19.244Z",
+        "url": ""
+      },
+      {
+        "name": "reel-6-emergentes-luchandola-pt2.mp4",
+        "sizeMB": 1.9,
+        "mtime": "2026-12-31T02:37:06.135Z",
+        "url": ""
+      },
       {
         "name": "reel-benja-sindetalle-trompeteo.mp4",
         "sizeMB": 16.9,
@@ -1477,30 +1595,6 @@
         "sizeMB": 14.1,
         "mtime": "2026-12-29T00:22:38.188Z",
         "url": ""
-      },
-      {
-        "name": "reel-gatacaza-wapo-givens.mp4",
-        "sizeMB": 10.8,
-        "mtime": "2026-12-29T00:22:24.452Z",
-        "url": ""
-      },
-      {
-        "name": "reel-versus-escena-pt1.mp4",
-        "sizeMB": 9.2,
-        "mtime": "2026-12-28T01:17:31.565Z",
-        "url": ""
-      },
-      {
-        "name": "reel-mezcla-vs-pt1.mp4",
-        "sizeMB": 10.2,
-        "mtime": "2026-12-28T01:17:21.690Z",
-        "url": ""
-      },
-      {
-        "name": "reel-carlosmindcash-v2.mp4",
-        "sizeMB": 38.8,
-        "mtime": "2026-12-27T22:14:28.638Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1524,6 +1618,36 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "Presskit Interactivo Booking DJs Chile 2027 #Shorts.mp4",
+        "sizeMB": 1,
+        "mtime": "2026-12-31T06:35:25.987Z",
+        "url": ""
+      },
+      {
+        "name": "Presskits Booking 2027 para DJs y Artistas Chile #Shorts.mp4",
+        "sizeMB": 1.3,
+        "mtime": "2026-12-31T06:35:14.255Z",
+        "url": ""
+      },
+      {
+        "name": "3 DJs Emergentes Vol 6 Pipee Sariel Donker Chile #Shorts.mp4",
+        "sizeMB": 24.2,
+        "mtime": "2026-12-31T02:41:59.283Z",
+        "url": ""
+      },
+      {
+        "name": "Mapa Escena Musical Chilena 2026 Parte 2 Regiones #Shorts.mp4",
+        "sizeMB": 1.6,
+        "mtime": "2026-12-31T02:37:19.244Z",
+        "url": ""
+      },
+      {
+        "name": "6 Emergentes CL Luchandola 2026 Parte 2 Chile #Shorts.mp4",
+        "sizeMB": 1.9,
+        "mtime": "2026-12-31T02:37:06.135Z",
+        "url": ""
+      },
       {
         "name": "Benja Sin Detalle x DJ Trake - Trompeteo Video Lyric Chile #Shorts.mp4",
         "sizeMB": 16.9,
@@ -2169,6 +2293,24 @@
     ],
     "postsIg": [
       {
+        "name": "79-cierre-2026-elpasaje.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-31T02:37:24.409Z",
+        "url": ""
+      },
+      {
+        "name": "78-radar-cabina-vol4-djs.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-31T02:37:23.082Z",
+        "url": ""
+      },
+      {
+        "name": "77-spotify-benja-sindetalle.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2026-12-31T02:37:21.383Z",
+        "url": ""
+      },
+      {
         "name": "76-estreno-gatacaza-wapo-givens.jpg",
         "sizeMB": 0.2,
         "mtime": "2026-12-31T00:56:53.348Z",
@@ -2449,27 +2591,21 @@
         "sizeMB": 0.7,
         "mtime": "2026-12-27T17:42:24.951Z",
         "url": ""
-      },
-      {
-        "name": "24-car3-guaracha-portada.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:23.434Z",
-        "url": ""
-      },
-      {
-        "name": "23-car2-prod-lista.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:21.749Z",
-        "url": ""
-      },
-      {
-        "name": "22-car2-prod-portada.png",
-        "sizeMB": 0.7,
-        "mtime": "2026-12-27T17:42:20.238Z",
-        "url": ""
       }
     ],
     "historias": [
+      {
+        "name": "historia-animada-presskit-2027.mp4",
+        "sizeMB": 0.7,
+        "mtime": "2026-12-31T06:35:16.307Z",
+        "url": ""
+      },
+      {
+        "name": "historia-servicio-presskit-2027.jpg",
+        "sizeMB": 0.3,
+        "mtime": "2026-12-31T06:35:03.466Z",
+        "url": ""
+      },
       {
         "name": "historia-a-quien-subimos-v2.jpg",
         "sizeMB": 0.5,
@@ -2650,13 +2786,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 123,
+    "reels_mp4_pc": 127,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 107,
-    "posts_ig_generados": 72,
-    "historias_listas": 15,
+    "yt_shorts_listos": 112,
+    "posts_ig_generados": 75,
+    "historias_listas": 17,
     "banco_semana_listos": 14,
-    "synced_at": "30-12-2026, 23:27:16",
-    "synced_iso": "2026-12-31T02:27:16.803Z"
+    "synced_at": "31-12-2026, 16:00:33",
+    "synced_iso": "2026-12-31T19:00:33.420Z"
   }
 }
