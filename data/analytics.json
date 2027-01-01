@@ -1,13 +1,13 @@
 {
   "analytics": {
-    "actualizado": "2027-01-01T17:38:44.757Z",
+    "actualizado": "2027-01-01T20:45:04.471Z",
     "metricas_snapshot": {
-      "publicaciones_feed": 72,
-      "filas_grilla": 24,
+      "publicaciones_feed": 75,
+      "filas_grilla": 25,
       "reels_publicados_ig": 139,
-      "seguidores_total": 371,
+      "seguidores_total": 373,
       "seguidores_nuevos_48h": 192,
-      "seguidos": 426,
+      "seguidos": 427,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "cuentas_que_interactuaron": 589,
@@ -46,7 +46,7 @@
       },
       {
         "fecha": "1 Ene",
-        "seguidores": 371
+        "seguidores": 373
       }
     ],
     "historial_dias": [
@@ -1242,9 +1242,15 @@
   "inventory": {
     "reelsMp4": [
       {
+        "name": "reel-presskit-3d-pro-2027.mp4",
+        "sizeMB": 5.2,
+        "mtime": "2027-01-01T20:12:17.023Z",
+        "url": ""
+      },
+      {
         "name": "backstagecl-historia-lanzamiento-2027.mp4",
         "sizeMB": 3.1,
-        "mtime": "2026-12-31T19:45:52.657Z",
+        "mtime": "2027-01-01T20:00:49.712Z",
         "url": ""
       },
       {
@@ -1594,12 +1600,6 @@
         "sizeMB": 4.5,
         "mtime": "2026-12-29T00:22:54.656Z",
         "url": ""
-      },
-      {
-        "name": "reel-achobei-dlion-onemorenight.mp4",
-        "sizeMB": 9.3,
-        "mtime": "2026-12-29T00:22:47.966Z",
-        "url": ""
       }
     ],
     "ytEps": [
@@ -1623,6 +1623,12 @@
       }
     ],
     "ytShorts": [
+      {
+        "name": "Presskits 3D Booking 2027 DJs Chile #Shorts.mp4",
+        "sizeMB": 5.2,
+        "mtime": "2027-01-01T20:12:17.023Z",
+        "url": ""
+      },
       {
         "name": "Nadie Esta Hablando de El Gazzu Underground Chile #Shorts.mp4",
         "sizeMB": 13.2,
@@ -2322,6 +2328,24 @@
     ],
     "postsIg": [
       {
+        "name": "85-studio-precios-enero-2027.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2027-01-01T20:31:26.457Z",
+        "url": ""
+      },
+      {
+        "name": "84-studio-web-booking-247.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2027-01-01T20:31:25.311Z",
+        "url": ""
+      },
+      {
+        "name": "83-studio-dossier-8pags.jpg",
+        "sizeMB": 0.2,
+        "mtime": "2027-01-01T20:31:23.435Z",
+        "url": ""
+      },
+      {
         "name": "82-caratula-elgazzu-quetodofluya.jpg",
         "sizeMB": 0.3,
         "mtime": "2026-12-31T22:54:29.067Z",
@@ -2602,24 +2626,6 @@
         "sizeMB": 0.2,
         "mtime": "2026-12-27T19:00:09.269Z",
         "url": ""
-      },
-      {
-        "name": "32-caratula-akriila-partedemi.jpg",
-        "sizeMB": 0.2,
-        "mtime": "2026-12-27T19:00:07.214Z",
-        "url": ""
-      },
-      {
-        "name": "31-caratula-moeazy-nosuenaasi.jpg",
-        "sizeMB": 0.3,
-        "mtime": "2026-12-27T18:45:29.979Z",
-        "url": ""
-      },
-      {
-        "name": "30-caratula-wapo-respiro.jpg",
-        "sizeMB": 0.2,
-        "mtime": "2026-12-27T18:45:27.935Z",
-        "url": ""
       }
     ],
     "historias": [
@@ -2815,13 +2821,13 @@
   },
   "liveCounts": {
     "radar_artistas_vivo": 211,
-    "reels_mp4_pc": 128,
+    "reels_mp4_pc": 129,
     "yt_episodios_mp4": 3,
-    "yt_shorts_listos": 116,
-    "posts_ig_generados": 80,
+    "yt_shorts_listos": 117,
+    "posts_ig_generados": 83,
     "historias_listas": 17,
     "banco_semana_listos": 14,
-    "synced_at": "01-01-2027, 14:38:45",
-    "synced_iso": "2027-01-01T17:38:45.615Z"
+    "synced_at": "01-01-2027, 17:45:07",
+    "synced_iso": "2027-01-01T20:45:07.542Z"
   }
 }
