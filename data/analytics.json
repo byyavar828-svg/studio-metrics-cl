@@ -1,19 +1,19 @@
 {
   "analytics": {
-    "actualizado": "2027-01-01T20:45:04.471Z",
+    "actualizado": "2027-01-01T20:59:18.187Z",
     "metricas_snapshot": {
       "publicaciones_feed": 75,
       "filas_grilla": 25,
-      "reels_publicados_ig": 139,
-      "seguidores_total": 373,
+      "reels_publicados_ig": 135,
+      "seguidores_total": 372,
       "seguidores_nuevos_48h": 192,
       "seguidos": 427,
       "cuentas_en_radar": 216,
       "interacciones_totales_cuenta": 1244,
       "cuentas_que_interactuaron": 589,
       "cuentas_alcanzadas": 2531,
-      "vistas_totales_ig": 114543,
-      "promedio_vistas_reel": 895,
+      "vistas_totales_ig": 118026,
+      "promedio_vistas_reel": 874,
       "reels_sobre_1000": 27,
       "visualizaciones_30d": 79742,
       "espectadores_30d": 28260,
@@ -46,7 +46,7 @@
       },
       {
         "fecha": "1 Ene",
-        "seguidores": 373
+        "seguidores": 372
       }
     ],
     "historial_dias": [
@@ -866,32 +866,32 @@
       {
         "n": 117,
         "codigo": "DhmIj7LAzWG",
-        "vistas": 1303,
-        "titulo": "Benja Sin Detalle x DJ Trake - TROMPETEO (Video Lyric)"
+        "vistas": 1498,
+        "titulo": "Benja Sin Detalle x DJ Trake - TROMPETEO"
       },
       {
         "n": 118,
         "codigo": "DhmIbfep7Ov",
-        "vistas": 313,
+        "vistas": 342,
         "titulo": "5 Mujeres que Marcan el Urbano Chileno"
       },
       {
         "n": 119,
         "codigo": "DhmITUxtyJd",
-        "vistas": 3427,
-        "titulo": "Wapo Yakuza x Givens - GATACAZA (Estreno 30 Dic)"
+        "vistas": 4233,
+        "titulo": "Wapo Yakuza x Givens - GATACAZA (Estreno)"
       },
       {
         "n": 120,
         "codigo": "DhmGu1zOk1p",
-        "vistas": 570,
-        "titulo": "Guntter - DobleG (Colab)"
+        "vistas": 672,
+        "titulo": "Guntter - DobleG"
       },
       {
         "n": 121,
         "codigo": "DhmGmx6h72k",
-        "vistas": 326,
-        "titulo": "Guntter - Tamagotchi (68.9M Spotify)"
+        "vistas": 350,
+        "titulo": "Guntter - Tamagotchi"
       },
       {
         "n": 122,
@@ -934,6 +934,48 @@
         "codigo": "Dhl70vDJfIt",
         "vistas": 784,
         "titulo": "Donker Music - Vol. 1 Set CL"
+      },
+      {
+        "n": 129,
+        "codigo": "DhqrT_8vKnJ",
+        "vistas": 36,
+        "titulo": "EL PASAJE STUDIO - Presskit 3D Booking 2027"
+      },
+      {
+        "n": 130,
+        "codigo": "DhoTJCnuPSb",
+        "vistas": 451,
+        "titulo": "Nadie esta hablando de El Gazzu (Post-Reel)"
+      },
+      {
+        "n": 131,
+        "codigo": "DhoS1bzBYXx",
+        "vistas": 316,
+        "titulo": "El Gazzu - Hablame de Ticket"
+      },
+      {
+        "n": 132,
+        "codigo": "DhoSvROh43D",
+        "vistas": 327,
+        "titulo": "El Gazzu - Rolls Royce"
+      },
+      {
+        "n": 133,
+        "codigo": "DhoSjpopwo8",
+        "vistas": 347,
+        "titulo": "El Gazzu - No Me Dejes Solo"
+      },
+      {
+        "n": 134,
+        "codigo": "Dhn-wEXtuLW",
+        "vistas": 232,
+        "titulo": "Mapa Escena Musical Chilena Pt. 2 Regiones"
+      },
+      {
+        "n": 135,
+        "codigo": "Dhn-WFpsG8r",
+        "vistas": 618,
+        "titulo": "6 Emergentes CL Luchandola 2026 Pt. 2"
       }
     ],
     "ultimas_publicaciones_ig": [
@@ -2827,7 +2869,7 @@
     "posts_ig_generados": 83,
     "historias_listas": 17,
     "banco_semana_listos": 14,
-    "synced_at": "01-01-2027, 17:45:07",
-    "synced_iso": "2027-01-01T20:45:07.542Z"
+    "synced_at": "01-01-2027, 17:59:21",
+    "synced_iso": "2027-01-01T20:59:21.155Z"
   }
 }
