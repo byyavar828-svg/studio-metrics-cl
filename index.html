@@ -1,250 +1,200 @@
 <!doctype html>
 <html lang="es" data-mode="cloud">
-  <head>
+<head>
     <meta name="robots" content="noindex, nofollow" />
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EL PASAJE STUDIO — Historial, Gráficos y Producción</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-    <style>
-      :root {
-        --bg: #09090b;
-        --surface: #131317;
-        --surface-2: #1a1a20;
-        --border: rgba(255, 255, 255, 0.09);
-        --text: #f4f4f5;
-        --muted: #9ca3af;
-        --red: #e63946;
-        --green: #22c55e;
-        --cyan: #00f5d4;
-        --amber: #f59e0b;
-        --blue: #38bdf8;
-      }
-      * { box-sizing: border-box; margin: 0; padding: 0; }
-      html, body {
-        max-width: 100%;
-        overflow-x: hidden;
-      }
-      body {
-        background: var(--bg);
-        color: var(--text);
-        font-family: 'Inter', system-ui, -apple-system, sans-serif;
-        min-height: 100vh;
-        line-height: 1.45;
-      }
-      .topbar {
-        position: sticky;
-        top: 0;
-        z-index: 40;
-        background: rgba(9, 9, 11, 0.95);
-        backdrop-filter: blur(12px);
-        border-bottom: 1px solid var(--border);
-      }
-      .topbar-inner {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 13px 18px;
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 12px;
-      }
-      .brand { display: flex; align-items: center; gap: 12px; }
-      .brand img {
-        width: 40px; height: 40px; border-radius: 999px;
-        border: 2px solid var(--red); object-fit: cover;
-      }
-      .brand-title {
-        font-family: 'Space Grotesk', sans-serif;
-        font-size: 18px; font-weight: 700; letter-spacing: -0.02em;
-      }
-      .brand-meta {
-        font-family: 'JetBrains Mono', monospace;
-        font-size: 11px; color: var(--muted);
-        display: flex; align-items: center; gap: 8px; margin-top: 2px;
-      }
-      .status-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--green); display: inline-block; }
-      .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-      .btn {
-        background: var(--surface-2); color: var(--text);
-        border: 1px solid var(--border); padding: 8px 14px;
-        border-radius: 8px; font-family: 'Space Grotesk', sans-serif;
-        font-size: 13px; font-weight: 600; cursor: pointer;
-        transition: all 0.15s ease;
-      }
-      .btn:hover { background: #24242d; border-color: rgba(255, 255, 255, 0.22); }
-      .btn-primary { background: var(--red); border-color: var(--red); color: #fff; }
-      .btn-primary:hover { background: #cf2e3b; }
-      .btn:disabled { opacity: 0.55; cursor: wait; }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EL PASAJE STUDIO · Analytics Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --side: #0f131b;
+      --card: #121722;
+      --card2: #161c29;
+      --line: rgba(255, 255, 255, 0.08);
+      --line2: rgba(255, 255, 255, 0.13);
+      --txt: #eef2f6;
+      --muted: #8b95a5;
+      --dim: #626c7c;
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --blue: #60a5fa;
+      --blue-soft: rgba(96, 165, 250, 0.14);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --red: #f43f5e;
+      --red-soft: rgba(244, 63, 94, 0.14);
+      --crimson: #e63946;
+      --gold: #c8b99b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: var(--bg); color: var(--txt); font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.45; min-height: 100vh; overflow-x: hidden; }
+    .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+    .sg { font-family: 'Space Grotesk', sans-serif; }
 
-      .tabs-wrap {
-        max-width: 1200px; margin: 0 auto; padding: 0 18px 12px;
-        display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
-      }
-      .tabs-wrap::-webkit-scrollbar { display: none; }
-      .tab-btn, .pill-btn {
-        background: transparent; border: 1px solid var(--border);
-        color: var(--muted); padding: 8px 14px; border-radius: 999px;
-        font-family: 'Space Grotesk', sans-serif; font-size: 13px;
-        font-weight: 600; cursor: pointer; white-space: nowrap;
-        transition: all 0.15s ease;
-      }
-      .tab-btn:hover, .pill-btn:hover { color: var(--text); border-color: rgba(255,255,255,0.22); }
-      .tab-btn.active, .pill-btn.active {
-        background: rgba(230, 57, 70, 0.18); border-color: var(--red); color: #fff;
-      }
+    /* Shell */
+    .shell { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100vh; }
+    .sidebar {
+      background: var(--side); border-right: 1px solid var(--line);
+      padding: 18px 14px; display: flex; flex-direction: column; gap: 18px;
+      position: sticky; top: 0; height: 100vh; overflow-y: auto;
+    }
+    .s-brand { display: flex; align-items: center; gap: 10px; padding: 4px 6px 14px; border-bottom: 1px solid var(--line); }
+    .s-brand img { width: 34px; height: 34px; border-radius: 9px; object-fit: cover; border: 1.5px solid var(--crimson); }
+    .s-brand-title { font-family: 'Space Grotesk', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.02em; }
+    .s-brand-sub { font-size: 11px; color: var(--muted); }
+    .nav { display: flex; flex-direction: column; gap: 3px; }
+    .nav-btn {
+      display: flex; align-items: center; gap: 10px; width: 100%;
+      background: transparent; border: 1px solid transparent; color: var(--muted);
+      padding: 9px 11px; border-radius: 8px; font-size: 13px; font-weight: 500;
+      cursor: pointer; text-align: left; transition: all .15s ease;
+    }
+    .nav-btn:hover { background: rgba(255,255,255,0.04); color: var(--txt); }
+    .nav-btn.active { background: var(--blue-soft); border-color: rgba(96,165,250,0.28); color: #dbeafe; font-weight: 600; }
+    .nav-ico { width: 18px; text-align: center; font-size: 13px; opacity: 0.9; }
+    .side-foot { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-size: 11px; color: var(--dim); }
+    .live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green); margin-right: 6px; box-shadow: 0 0 8px var(--green); }
 
-      main { max-width: 1200px; margin: 0 auto; padding: 20px 18px 64px; }
-      .view { display: none; flex-direction: column; gap: 18px; }
-      .view.active { display: flex; }
+    /* Main */
+    .main { padding: 20px 24px 48px; max-width: 1420px; width: 100%; margin: 0 auto; min-width: 0; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+    .tb-title { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+    .tb-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .tb-actions { display: flex; align-items: center; gap: 8px; }
+    .btn {
+      background: var(--card2); border: 1px solid var(--line2); color: var(--txt);
+      padding: 7px 13px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      cursor: pointer; transition: all .15s ease; white-space: nowrap;
+    }
+    .btn:hover { border-color: rgba(255,255,255,0.28); }
+    .btn-primary { background: var(--blue-soft); border-color: rgba(96,165,250,0.4); color: #bfdbfe; }
 
-      .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-      .grid-2 > *, .grid-explorer > * { min-width: 0; }
-      .grid-explorer { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px; }
-      .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 10px; margin-top: 12px; }
-      .kpi-row-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; }
+    /* Mobile tabs (hidden on desktop) */
+    .mobile-nav { display: none; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 14px; -webkit-overflow-scrolling: touch; }
+    .mobile-nav::-webkit-scrollbar { display: none; }
 
-      .card {
-        background: var(--surface); border: 1px solid var(--border);
-        border-radius: 14px; padding: 18px 20px;
-        min-width: 0; max-width: 100%; overflow: hidden;
-      }
-      .card-head {
-        display: flex; align-items: center; justify-content: space-between;
-        gap: 10px; margin-bottom: 14px; flex-wrap: wrap; min-width: 0;
-      }
-      .card-title {
-        font-family: 'Space Grotesk', sans-serif; font-size: 16px;
-        font-weight: 700; display: flex; align-items: center; gap: 8px;
-        flex-wrap: wrap; min-width: 0; overflow-wrap: anywhere;
-      }
-      .badge {
-        font-family: 'JetBrains Mono', monospace; font-size: 11px;
-        font-weight: 700; padding: 4px 9px; border-radius: 999px;
-        background: rgba(255, 255, 255, 0.06); color: var(--muted);
-        border: 1px solid var(--border);
-        max-width: 100%; white-space: normal; word-break: break-word;
-      }
-      .badge.green { color: var(--green); border-color: rgba(34, 197, 94, 0.35); background: rgba(34, 197, 94, 0.1); }
-      .badge.red { color: #ff6b76; border-color: rgba(230, 57, 70, 0.4); background: rgba(230, 57, 70, 0.12); }
-      .badge.cyan { color: var(--cyan); border-color: rgba(0, 245, 212, 0.35); background: rgba(0, 245, 212, 0.09); }
+    /* Views */
+    .view { display: none; flex-direction: column; gap: 14px; }
+    .view.active { display: flex; }
 
-      .kpi-box {
-        background: var(--surface-2); border: 1px solid var(--border);
-        border-radius: 10px; padding: 12px 13px;
-        min-width: 0; overflow: hidden;
-      }
-      .kpi-lbl {
-        font-family: 'JetBrains Mono', monospace; font-size: 10px;
-        text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
-        overflow-wrap: anywhere;
-      }
-      .kpi-val {
-        font-family: 'Space Grotesk', sans-serif; font-size: clamp(18px, 2.2vw, 24px);
-        font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums;
-        overflow-wrap: anywhere; word-break: break-word; line-height: 1.15;
-      }
-      .kpi-sub { font-size: 11px; color: var(--muted); margin-top: 3px; overflow-wrap: anywhere; }
+    /* Compact KPI strip */
+    .kpi-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
+    .kpi {
+      background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+      padding: 12px 13px; min-width: 0;
+    }
+    .kpi-l { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .kpi-v { font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; margin-top: 4px; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .kpi-s { font-size: 10.5px; color: var(--dim); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .c-green { color: var(--green); }
+    .c-blue { color: var(--blue); }
+    .c-amber { color: var(--amber); }
+    .c-red { color: var(--red); }
 
-      .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; min-width: 0; }
-      .chart-box { position: relative; width: 100%; max-width: 100%; height: 320px; cursor: pointer; overflow: hidden; }
-      .inspector-box {
-        background: var(--surface-2); border: 1px solid var(--border);
-        border-radius: 12px; padding: 15px; display: flex; flex-direction: column;
-        gap: 10px; max-height: 360px; overflow-y: auto; overflow-x: hidden;
-        min-width: 0; max-width: 100%;
-      }
-      .inspector-box .kpi-row { grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); }
-      .inspector-box .kpi-val { font-size: 18px; }
-      .inspector-hint {
-        font-size: 12px; color: var(--cyan);
-        font-family: 'JetBrains Mono', monospace;
-        overflow-wrap: anywhere;
-      }
+    /* Cards & Grids */
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; min-width: 0; }
+    .card-hd { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    .card-title { font-size: 13.5px; font-weight: 600; color: var(--txt); }
+    .card-note { font-size: 11.5px; color: var(--dim); }
+    .grid-hero { display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .grid-2-asym { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 14px; }
 
-      .item-list { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
-      .row-card {
-        display: flex; align-items: center; justify-content: space-between;
-        gap: 12px; background: var(--surface-2); border: 1px solid var(--border);
-        border-radius: 10px; padding: 12px 14px;
-        min-width: 0; max-width: 100%;
-      }
-      .row-card > div { min-width: 0; flex: 1; }
-      .row-card a {
-        color: var(--cyan); font-family: 'JetBrains Mono', monospace;
-        font-size: 12px; text-decoration: none; white-space: nowrap; flex-shrink: 0;
-      }
-      .row-card a:hover { text-decoration: underline; }
-      .row-title { font-size: 13.5px; font-weight: 600; overflow-wrap: anywhere; word-break: break-word; }
-      .row-sub { font-size: 12px; color: var(--muted); margin-top: 2px; overflow-wrap: anywhere; word-break: break-word; }
+    /* Hero narrative */
+    .hero-copy { font-size: 15px; line-height: 1.5; color: #dbe2ea; font-weight: 500; }
+    .hero-copy .hi-g { color: var(--green); font-weight: 700; }
+    .hero-copy .hi-a { color: var(--amber); font-weight: 700; }
+    .hero-copy .hi-r { color: var(--red); font-weight: 700; }
+    .hero-mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); }
+    .hm-l { font-size: 11px; color: var(--muted); }
+    .hm-v { font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 700; margin-top: 3px; }
+    .hm-s { font-size: 10.5px; color: var(--dim); }
 
-      .day-card-btn {
-        flex: 1 1 200px; min-width: 0; max-width: 100%; text-align: left;
-        background: var(--surface-2); border: 1px solid var(--border);
-        border-radius: 12px; padding: 13px 15px; color: var(--text);
-        cursor: pointer; transition: all 0.15s ease;
-        overflow-wrap: anywhere;
-      }
-      .day-card-btn:hover { border-color: rgba(255,255,255,0.28); }
-      .day-card-btn.active {
-        border-color: var(--red); background: rgba(230, 57, 70, 0.14);
-      }
+    /* Chart tabs */
+    .seg-tabs { display: inline-flex; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 2px; gap: 2px; }
+    .seg-tab {
+      background: transparent; border: none; color: var(--muted); font-size: 11.5px; font-weight: 600;
+      padding: 5px 10px; border-radius: 6px; cursor: pointer; white-space: nowrap;
+    }
+    .seg-tab.active { background: var(--card2); color: var(--txt); }
+    .chart-box { position: relative; height: 260px; width: 100%; }
 
-      .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-      .search-input {
-        flex: 1; min-width: 200px; background: var(--surface-2);
-        border: 1px solid var(--border); color: var(--text);
-        padding: 9px 13px; border-radius: 8px; font-size: 13.5px;
-      }
-      .filter-select {
-        background: var(--surface-2); border: 1px solid var(--border);
-        color: var(--text); padding: 9px 12px; border-radius: 8px; font-size: 13px;
-      }
-      .table-wrap { overflow-x: auto; max-height: 520px; overflow-y: auto; max-width: 100%; }
-      table { width: 100%; border-collapse: collapse; font-size: 13px; }
-      th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; word-break: break-word; }
-      th {
-        position: sticky; top: 0; background: var(--surface);
-        font-family: 'JetBrains Mono', monospace; font-size: 11px;
-        color: var(--muted); text-transform: uppercase; z-index: 2;
-      }
-      td.num { font-family: 'JetBrains Mono', monospace; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
-      th.num { text-align: right; }
-      .ig-link { color: var(--cyan); font-family: 'JetBrains Mono', monospace; text-decoration: none; }
-      .ig-link:hover { text-decoration: underline; }
+    /* Funnel bars */
+    .funnel { display: flex; flex-direction: column; gap: 10px; }
+    .f-row { display: grid; grid-template-columns: 128px minmax(0, 1fr) 82px; align-items: center; gap: 10px; font-size: 12.5px; }
+    .f-lbl { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .f-track { height: 22px; background: rgba(255,255,255,0.04); border-radius: 5px; overflow: hidden; display: flex; align-items: center; }
+    .f-fill { height: 100%; border-radius: 5px; transition: width .4s ease; }
+    .f-val { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-align: right; color: var(--txt); white-space: nowrap; }
+    .f-val span { color: var(--dim); font-size: 10.5px; }
 
-      .subpanel { display: none; flex-direction: column; gap: 14px; }
-      .subpanel.active { display: flex; }
+    /* Stat kv table */
+    .kv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+    .kv { display: flex; justify-content: space-between; align-items: baseline; padding: 9px 0; border-bottom: 1px solid var(--line); gap: 8px; font-size: 12.5px; }
+    .kv-k { color: var(--muted); }
+    .kv-v { font-family: 'JetBrains Mono', monospace; font-weight: 600; color: var(--txt); white-space: nowrap; }
 
-      #toast {
-        position: fixed; bottom: 20px; right: 20px; z-index: 80;
-        background: #18181f; border: 1px solid var(--green); color: #fff;
-        padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 600;
-        opacity: 0; pointer-events: none; transform: translateY(8px); transition: all 0.2s ease;
-      }
-      #toast.show { opacity: 1; transform: translateY(0); }
+    /* Heatmap */
+    .heat-wrap { overflow-x: auto; }
+    .heat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; }
+    .h-cell {
+      border-radius: 8px; padding: 12px 10px; border: 1px solid var(--line);
+      cursor: pointer; transition: transform .12s ease, border-color .12s ease;
+    }
+    .h-cell:hover { transform: translateY(-2px); border-color: rgba(255,255,255,0.3); }
+    .h-day { font-size: 11px; color: var(--muted); font-weight: 600; }
+    .h-val { font-family: 'JetBrains Mono', monospace; font-size: 17px; font-weight: 700; margin-top: 4px; }
+    .h-sub { font-size: 10.5px; color: rgba(238,242,246,0.72); margin-top: 2px; }
 
-      @media (max-width: 860px) {
-        .grid-2, .grid-explorer { grid-template-columns: 1fr; }
-        .kpi-row, .kpi-row-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        .kpi-val { font-size: 21px; }
-        .chart-box { height: 250px; }
-        main { padding: 14px 12px 48px; }
-        .card { padding: 14px; }
-      }
-    </style>
-  </head>
-  <body>
+    /* Tables */
+    .tbl-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th { text-align: left; padding: 9px 10px; font-size: 11px; color: var(--muted); font-weight: 600; border-bottom: 1px solid var(--line2); white-space: nowrap; }
+    td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+    tr:hover td { background: rgba(255,255,255,0.025); }
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 10.5px;
+      font-weight: 600; font-family: 'JetBrains Mono', monospace; white-space: nowrap;
+    }
+    .p-g { background: var(--green-soft); color: #6ee7b7; }
+    .p-b { background: var(--blue-soft); color: #93c5fd; }
+    .p-a { background: var(--amber-soft); color: #fcd34d; }
+    .p-r { background: var(--red-soft); color: #fda4af; }
+    a.link { color: var(--blue); text-decoration: none; font-family: 'JetBrains Mono', monospace; font-size: 11.5px; }
+    a.link:hover { text-decoration: underline; }
+
+    /* Search */
+    .search {
+      background: var(--bg); border: 1px solid var(--line2); color: var(--txt);
+      padding: 8px 12px; border-radius: 8px; font-size: 12.5px; width: 100%; max-width: 300px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1180px) {
+      .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .grid-hero, .grid-2-asym { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 860px) {
+      .shell { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .mobile-nav { display: flex; }
+      .main { padding: 14px 12px 40px; }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-2, .kv-grid { grid-template-columns: 1fr; }
+      .tb-title { font-size: 19px; }
+      .f-row { grid-template-columns: 104px minmax(0, 1fr) 70px; font-size: 11.5px; }
+    }
+  </style>
+</head>
+<body>
     <div id="pin-gate" style="position:fixed;inset:0;z-index:9999;background:#09090b;display:flex;align-items:center;justify-content:center;padding:24px;">
       <div style="width:100%;max-width:340px;background:#131318;border:1px solid #27272f;border-radius:16px;padding:28px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.7);">
         <div style="font-size:32px;margin-bottom:8px;">🔒</div>
@@ -270,829 +220,449 @@
         document.getElementById('pin-input').addEventListener('keydown', function(e){ if (e.key === 'Enter') check(); });
       })();
     </script>
-    <header class="topbar">
-      <div class="topbar-inner">
-        <div class="brand">
-          <img src="./avatar.jpg" alt="EL PASAJE CL" />
-          <div>
-            <div class="brand-title">EL PASAJE STUDIO</div>
-            <div class="brand-meta">
-              <span class="status-dot"></span>
-              <span id="mode-label">CARGANDO...</span>
-              <span>·</span>
-              <span id="sync-time">--:--</span>
+<div class="shell">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="s-brand">
+      <img src="./avatar.jpg" alt="EL PASAJE STUDIO" />
+      <div>
+        <div class="s-brand-title">EL PASAJE STUDIO</div>
+        <div class="s-brand-sub">Analytics Pro · Chile</div>
+      </div>
+    </div>
+    <nav class="nav" id="desk-nav">
+      <button class="nav-btn active" data-v="resumen"><span class="nav-ico">◈</span>Resumen</button>
+      <button class="nav-btn" data-v="calendario"><span class="nav-ico">▦</span>Historial por día</button>
+      <button class="nav-btn" data-v="reels"><span class="nav-ico">▶</span>Reels & Rendimiento</button>
+      <button class="nav-btn" data-v="formatos"><span class="nav-ico">▤</span>Comparar Formatos</button>
+      <button class="nav-btn" data-v="artistas"><span class="nav-ico">◎</span>Radar Artistas</button>
+      <button class="nav-btn" data-v="presskits"><span class="nav-ico">◆</span>Presskits & Ventas</button>
+    </nav>
+    <div class="side-foot">
+      <div><span class="live-dot"></span><span id="side-sync">Cargando...</span></div>
+      <div style="margin-top:4px;">@elpasaje.cl · @elpasajecl</div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <div class="tb-title" id="page-title">Resumen General · @elpasaje.cl</div>
+        <div class="tb-sub" id="sync-line">Sincronizando métricas reales...</div>
+      </div>
+      <div class="tb-actions">
+        <button class="btn btn-primary" id="btn-refresh">↻ Actualizar</button>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <div class="mobile-nav" id="mob-nav">
+      <button class="seg-tab active" data-v="resumen">Resumen</button>
+      <button class="seg-tab" data-v="calendario">Días</button>
+      <button class="seg-tab" data-v="reels">Reels</button>
+      <button class="seg-tab" data-v="formatos">Formatos</button>
+      <button class="seg-tab" data-v="artistas">Artistas</button>
+      <button class="seg-tab" data-v="presskits">Presskits</button>
+    </div>
+
+    <!-- ===== VIEW: RESUMEN ===== -->
+    <section class="view active" id="v-resumen">
+      <div class="kpi-grid" id="kpi-strip"></div>
+
+      <div class="grid-hero">
+        <div class="card">
+          <div class="card-hd"><span class="card-title">Diagnóstico automático</span><span class="pill p-g">EN VIVO</span></div>
+          <div class="hero-copy" id="hero-narrative">Analizando crecimiento real...</div>
+          <div class="hero-mini-grid" id="hero-mini"></div>
+        </div>
+        <div class="card">
+          <div class="card-hd">
+            <span class="card-title">Curva de rendimiento</span>
+            <div class="seg-tabs" id="chart-tabs">
+              <button class="seg-tab active" data-c="seguidores">Seguidores</button>
+              <button class="seg-tab" data-c="vistas">Vistas acum.</button>
+              <button class="seg-tab" data-c="delta">Salto / día</button>
             </div>
           </div>
-        </div>
-        <div class="actions">
-          <button class="btn" id="btn-refresh">↻ Actualizar</button>
-          <button class="btn btn-primary" id="btn-sync-cloud" style="display:none;">☁️ Subir al Celular</button>
+          <div class="chart-box"><canvas id="mainChart"></canvas></div>
         </div>
       </div>
-      <nav class="tabs-wrap">
-        <button class="tab-btn active" data-tab="resumen">📊 Gráficos Interactivos</button>
-        <button class="tab-btn" data-tab="historial">📅 Historial por Día</button>
-        <button class="tab-btn" data-tab="produccion">🎬 Ideas, Videos y Lanzamientos</button>
-        <button class="tab-btn" data-tab="instagram">📸 96 Reels Exactos</button>
-        <button class="tab-btn" data-tab="radar">🎯 Radar CL</button>
-      </nav>
-    </header>
 
-    <main>
-      <!-- TAB 1: RESUMEN + EXPLORADOR DE GRÁFICOS INTERACTIVOS -->
-      <section id="view-resumen" class="view active">
-        <div class="grid-2">
-          <div class="card">
-            <div class="card-head">
-              <div class="card-title">📸 Instagram <span style="color:var(--muted);font-weight:500;">@elpasaje.cl</span></div>
-              <span class="badge green" id="ig-grid-badge">--</span>
-            </div>
-            <div class="kpi-row">
-              <div class="kpi-box">
-                <div class="kpi-lbl">Seguidores Reales</div>
-                <div class="kpi-val" id="ig-followers">--</div>
-                <div class="kpi-sub" id="ig-followers-sub">--</div>
-              </div>
-              <div class="kpi-box">
-                <div class="kpi-lbl">Vistas Exactas Reels</div>
-                <div class="kpi-val" style="color:var(--green);" id="ig-views">--</div>
-                <div class="kpi-sub" id="ig-avg">-- prom. / Reel</div>
-              </div>
-              <div class="kpi-box">
-                <div class="kpi-lbl">Reels Publicados</div>
-                <div class="kpi-val" id="ig-reels">--</div>
-                <div class="kpi-sub" id="ig-over1k">-- sobre 1,000</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-head">
-              <div class="card-title">▶ YouTube <span style="color:var(--muted);font-weight:500;">@elpasajecl</span></div>
-              <span class="badge red" id="yt-inv-badge">--</span>
-            </div>
-            <div class="kpi-row">
-              <div class="kpi-box">
-                <div class="kpi-lbl">Suscriptores</div>
-                <div class="kpi-val" id="yt-subs">--</div>
-                <div class="kpi-sub">exactos</div>
-              </div>
-              <div class="kpi-box">
-                <div class="kpi-lbl">Vistas Exactas 48h</div>
-                <div class="kpi-val" style="color:var(--blue);" id="yt-views">--</div>
-                <div class="kpi-sub" id="yt-hours">-- h reprod.</div>
-              </div>
-              <div class="kpi-box">
-                <div class="kpi-lbl">Videos Públicos</div>
-                <div class="kpi-val" id="yt-pub">--</div>
-                <div class="kpi-sub">Eps 16:9 + Shorts</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- INTERACTIVE CHART SELECTOR + CLICKABLE PARTS INSPECTOR -->
+      <div class="grid-2-asym">
         <div class="card">
-          <div class="card-head">
-            <div class="card-title">🎛️ Explorador de Gráficos (Haz clic en cualquier barra, punto o porción)</div>
-            <span class="badge cyan" id="active-chart-badge">Interactivo</span>
-          </div>
-          <div class="pill-row" id="chart-selector">
-            <button class="pill-btn active" data-chart="followers">📈 Seguidores por Día</button>
-            <button class="pill-btn" data-chart="views_day">🔥 Vistas Acumuladas por Día</button>
-            <button class="pill-btn" data-chart="dist">🍩 Tramos de Vistas (96 Reels)</button>
-            <button class="pill-btn" data-chart="top10">📊 Top 10 Reels Reales</button>
-            <button class="pill-btn" data-chart="yt_shorts">▶ Top Shorts YouTube</button>
-          </div>
-          <div class="grid-explorer">
-            <div class="chart-box"><canvas id="chart-main"></canvas></div>
-            <div class="inspector-box" id="chart-inspector">
-              <div class="inspector-hint">👆 Toca una parte del gráfico para inspeccionar su detalle</div>
-            </div>
-          </div>
+          <div class="card-hd"><span class="card-title">Qué pasa con tus Reels</span><span class="card-note">embudo real</span></div>
+          <div class="funnel" id="funnel-box"></div>
         </div>
-      </section>
-
-      <!-- TAB 2: HISTORIAL POR DÍA -->
-      <section id="view-historial" class="view">
         <div class="card">
-          <div class="card-head">
-            <div class="card-title">📅 Historial Día por Día (Selecciona un día para ver su avance exacto)</div>
-            <span class="badge green" id="hist-days-count">-- días</span>
-          </div>
-          <div class="pill-row" id="day-selector"></div>
-          <div id="day-detail"></div>
+          <div class="card-hd"><span class="card-title">Estadísticas de la estrategia</span><span class="card-note">datos verificados</span></div>
+          <div class="kv-grid" id="strategy-kv"></div>
         </div>
+      </div>
 
+      <div class="card">
+        <div class="card-hd"><span class="card-title">Historial diario (mapa de calor)</span><span class="card-note">toca un día para ver lanzamientos</span></div>
+        <div class="heat-grid" id="heat-grid"></div>
+        <div id="day-detail" style="margin-top:12px;padding:12px 14px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font-size:12.5px;color:var(--muted);display:none;"></div>
+      </div>
+
+      <div class="grid-2">
         <div class="card">
-          <div class="card-head">
-            <div class="card-title">📈 Comparativa Diaria: Seguidores IG vs Vistas Acumuladas</div>
-            <span class="badge">Avance real</span>
-          </div>
-          <div class="chart-box"><canvas id="chart-daily-compare"></canvas></div>
+          <div class="card-hd"><span class="card-title">Cuándo gana la estrategia</span><span class="card-note">promedio vistas por formato</span></div>
+          <div class="funnel" id="format-bars"></div>
         </div>
-      </section>
-
-      <!-- TAB 3: IDEAS, VIDEOS & LANZAMIENTOS -->
-      <section id="view-produccion" class="view">
         <div class="card">
-          <div class="card-head">
-            <div class="card-title">🎬 Centro de Producción: Ideas, Videos y Lanzamientos</div>
-            <span class="badge green" id="prod-summary-badge">-- archivos listos</span>
-          </div>
-          <div class="pill-row" id="prod-subtabs">
-            <button class="pill-btn active" data-sub="lanzado">🚀 Lo que ya se Lanzó</button>
-            <button class="pill-btn" data-sub="videos">🎬 Videos &amp; Posts Listos en PC</button>
-            <button class="pill-btn" data-sub="ideas">💡 Banco de Ideas &amp; Hooks</button>
-          </div>
-
-          <!-- SUBPANEL A: LO QUE SE LANZÓ -->
-          <div id="sub-lanzado" class="subpanel active">
-            <div class="grid-2">
-              <div>
-                <div class="card-title" style="margin-bottom:10px;">📸 Últimos Lanzamientos IG (Con Colaboración)</div>
-                <div class="item-list" id="launched-ig"></div>
-              </div>
-              <div>
-                <div class="card-title" style="margin-bottom:10px;">▶ Episodios YouTube 16:9 Públicos</div>
-                <div class="item-list" id="launched-yt"></div>
-                <div class="card-title" style="margin:16px 0 10px;">🚀 Próximas Tandas en Cola</div>
-                <div class="item-list" id="next-batches"></div>
-              </div>
-            </div>
-          </div>
-
-          <!-- SUBPANEL B: VIDEOS & INVENTARIO EN DISCO -->
-          <div id="sub-videos" class="subpanel">
-            <div class="kpi-row-4" id="inv-kpis"></div>
-            <div class="controls" style="margin-top:12px;">
-              <select id="inv-cat" class="filter-select">
-                <option value="reelsMp4">Reels Exportados (exportar/*.mp4)</option>
-                <option value="ytShorts">YouTube Shorts Listos (exportar/youtube/shorts/)</option>
-                <option value="postsIg">Posts IG 4:5 (exportar/posts-ig/)</option>
-                <option value="bancoSemana">Banco 7 Días (exportar/banco-semana/)</option>
-                <option value="historias">Historias 9:16 (exportar/historias/)</option>
-                <option value="ytEps">Episodios Largos 16:9 (exportar/youtube/)</option>
-              </select>
-              <input type="search" id="inv-search" class="search-input" placeholder="Filtrar archivo por nombre..." />
-            </div>
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Archivo</th>
-                    <th class="num">Peso</th>
-                    <th>Fecha</th>
-                    <th>Vista</th>
-                  </tr>
-                </thead>
-                <tbody id="inv-tbody"></tbody>
-              </table>
-            </div>
-          </div>
-
-          <!-- SUBPANEL C: IDEAS & HOOKS VIRALES -->
-          <div id="sub-ideas" class="subpanel">
-            <div class="grid-2">
-              <div>
-                <div class="card-title" style="margin-bottom:10px;">🔥 Formatos de Reels Virales Listos</div>
-                <div class="item-list" id="ideas-reels"></div>
-                <div class="card-title" style="margin:16px 0 10px;">🖼️ Tandas de Posts 4:5 Planificadas</div>
-                <div class="item-list" id="ideas-tandas"></div>
-              </div>
-              <div>
-                <div class="card-title" style="margin-bottom:10px;">🎯 10 Hooks Virales Adaptados a Música Chilena</div>
-                <div class="item-list" id="ideas-hooks"></div>
-              </div>
-            </div>
-          </div>
+          <div class="card-hd"><span class="card-title">Distribución de vistas en Reels</span><span class="card-note">cuántos caen en cada rango</span></div>
+          <div class="chart-box" style="height:210px;"><canvas id="distChart"></canvas></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- TAB 4: TABLA COMPLETA DE 96 REELS -->
-      <section id="view-instagram" class="view">
+    <!-- ===== VIEW: CALENDARIO ===== -->
+    <section class="view" id="v-calendario">
+      <div class="card">
+        <div class="card-hd"><span class="card-title">Historial completo día por día</span><span class="card-note">IG + YouTube</span></div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Día</th><th>Seguidores IG</th><th>Salto</th><th>Vistas acum.</th><th>Posts</th><th>Reels</th><th>Resumen & Lanzamientos</th></tr></thead>
+            <tbody id="days-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VIEW: REELS ===== -->
+    <section class="view" id="v-reels">
+      <div class="card">
+        <div class="card-hd">
+          <span class="card-title">Catálogo real de Reels</span>
+          <input class="search" id="reel-search" placeholder="Buscar por título o código..." />
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>#</th><th>Título</th><th>Vistas</th><th>Rango</th><th>Link</th></tr></thead>
+            <tbody id="reels-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VIEW: FORMATOS ===== -->
+    <section class="view" id="v-formatos">
+      <div class="grid-2">
         <div class="card">
-          <div class="card-head">
-            <div class="card-title">📋 Tabla Completa de Todos los Reels Reales</div>
-            <span class="badge" id="reels-table-count">-- Reels</span>
-          </div>
-          <div class="controls">
-            <input type="search" id="reel-search" class="search-input" placeholder="Buscar Reel por artista, título o código..." />
-            <select id="reel-sort" class="filter-select">
-              <option value="views_desc">Orden: Más vistos primero</option>
-              <option value="views_asc">Orden: Menos vistos primero</option>
-              <option value="recent">Orden: Más recientes primero</option>
-            </select>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>#</th>
-                  <th>Título / Portada</th>
-                  <th class="num">Vistas Exactas</th>
-                  <th class="num">% Total</th>
-                  <th>Link</th>
-                </tr>
-              </thead>
-              <tbody id="reels-tbody"></tbody>
-            </table>
-          </div>
+          <div class="card-hd"><span class="card-title">Top formatos ganadores</span><span class="pill p-g">PROBADOS</span></div>
+          <div class="kv-grid" style="grid-template-columns:1fr;" id="fmt-winners"></div>
         </div>
-      </section>
-
-      <!-- TAB 5: RADAR ESCENA CL -->
-      <section id="view-radar" class="view">
         <div class="card">
-          <div class="card-head">
-            <div class="card-title">🎯 Radar Escena Chilena</div>
-            <span class="badge" id="radar-count">0 cuentas</span>
-          </div>
-          <div class="controls">
-            <input type="search" id="radar-search" class="search-input" placeholder="Buscar por nombre, @handle o estilo..." />
-            <select id="radar-tier" class="filter-select">
-              <option value="all">Todas las categorías</option>
-            </select>
-          </div>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Artista / DJ</th>
-                  <th>Instagram</th>
-                  <th>Categoría</th>
-                  <th>Notas</th>
-                </tr>
-              </thead>
-              <tbody id="radar-body"></tbody>
-            </table>
+          <div class="card-hd"><span class="card-title">Reglas de oro activas</span><span class="pill p-a">ALGORITMO</span></div>
+          <div class="kv-grid" style="grid-template-columns:1fr;">
+            <div class="kv"><span class="kv-k">Hook #1 probado</span><span class="kv-v c-green">"NADIE ESTÁ HABLANDO DE..."</span></div>
+            <div class="kv"><span class="kv-k">Grilla Instagram</span><span class="kv-v">Múltiplos exactos de 3</span></div>
+            <div class="kv"><span class="kv-k">Reels en grilla</span><span class="kv-v c-blue">Retirarlos → /reels/</span></div>
+            <div class="kv"><span class="kv-k">Multiplicador Colab</span><span class="kv-v c-amber">8× a 25× alcance</span></div>
+            <div class="kv"><span class="kv-k">Prioridad Data</span><span class="kv-v c-green">Spotify First + YT</span></div>
+            <div class="kv"><span class="kv-k">Audio estándar</span><span class="kv-v">-14 LUFS estéreo</span></div>
           </div>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <div id="toast">Actualizado ✓</div>
+    <!-- ===== VIEW: ARTISTAS ===== -->
+    <section class="view" id="v-artistas">
+      <div class="card">
+        <div class="card-hd">
+          <span class="card-title">Radar de artistas, DJs, productores y audiovisuales</span>
+          <input class="search" id="artist-search" placeholder="Buscar artista, @handle o ciudad..." />
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead><tr><th>Nombre</th><th>Instagram</th><th>Categoría</th><th>Ciudad</th><th>Nota</th></tr></thead>
+            <tbody id="artists-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
-    <script>
-      const MODE = document.documentElement.dataset.mode || 'local';
-      let appData = { analytics: {}, banco: {}, inventory: {}, liveCounts: {} };
-      let allReels = [];
-      let totalReelViews = 0;
-      let allArtists = [];
-      let activeChartKey = 'followers';
-      let selectedDayIndex = 0;
-      const charts = {};
-
-      function showToast(msg, isErr = false) {
-        const t = document.getElementById('toast');
-        t.textContent = msg;
-        t.style.borderColor = isErr ? '#e63946' : '#22c55e';
-        t.classList.add('show');
-        clearTimeout(t._timer);
-        t._timer = setTimeout(() => t.classList.remove('show'), 2800);
-      }
-
-      function fmtNum(n) {
-        if (n === undefined || n === null || isNaN(Number(n))) return '--';
-        return Number(n).toLocaleString('es-CL');
-      }
-
-      function makeChart(id, config) {
-        if (charts[id]) charts[id].destroy();
-        const ctx = document.getElementById(id).getContext('2d');
-        charts[id] = new Chart(ctx, config);
-      }
-
-      // Main Tabs
-      document.querySelectorAll('.tab-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
-          document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
-          btn.classList.add('active');
-          document.getElementById('view-' + btn.dataset.tab).classList.add('active');
-        });
-      });
-
-      // Production subtabs
-      document.querySelectorAll('#prod-subtabs .pill-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('#prod-subtabs .pill-btn').forEach((b) => b.classList.remove('active'));
-          document.querySelectorAll('.subpanel').forEach((p) => p.classList.remove('active'));
-          btn.classList.add('active');
-          document.getElementById('sub-' + btn.dataset.sub).classList.add('active');
-        });
-      });
-
-      // PC -> Cloud Sync
-      const syncBtn = document.getElementById('btn-sync-cloud');
-      if (MODE === 'local') {
-        document.getElementById('mode-label').textContent = 'PC LOCAL EN VIVO';
-        syncBtn.style.display = 'inline-block';
-        syncBtn.addEventListener('click', async () => {
-          syncBtn.disabled = true;
-          syncBtn.textContent = '⏳ Subiendo...';
-          try {
-            const r = await fetch('/api/sync-web', { method: 'POST', cache: 'no-store' });
-            const j = await r.json();
-            if (!r.ok || !j.ok) throw new Error(j.error || 'Error al sincronizar');
-            showToast('☁️ Sincronizado a tu celular 24/7 ✓');
-            await loadAll(false);
-          } catch (e) {
-            showToast('Error al subir: ' + e.message, true);
-          } finally {
-            syncBtn.disabled = false;
-            syncBtn.textContent = '☁️ Subir al Celular';
-          }
-        });
-      } else {
-        document.getElementById('mode-label').textContent = 'NUBE 24/7';
-      }
-
-      async function fetchFresh(localPath, cloudPath) {
-        const url = (MODE === 'local' ? localPath : cloudPath) + '?t=' + Date.now();
-        const res = await fetch(url, { cache: 'no-store' });
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        return res.json();
-      }
-
-      // ===== INTERACTIVE CHART EXPLORER =====
-      function setInspector(html) {
-        document.getElementById('chart-inspector').innerHTML = html;
-      }
-
-      function renderDayInspector(day) {
-        if (!day) return;
-        setInspector(`
-          <div class="inspector-hint">📅 DETALLE SELECCIONADO: ${day.dia}</div>
-          <div style="font-size:14px;font-weight:600;">${day.resumen}</div>
-          <div class="kpi-row">
-            <div class="kpi-box"><div class="kpi-lbl">Seguidores IG</div><div class="kpi-val">${fmtNum(day.seguidores_ig)}</div><div class="kpi-sub">+${day.delta_seguidores} ese día</div></div>
-            <div class="kpi-box"><div class="kpi-lbl">Vistas IG Acum.</div><div class="kpi-val" style="color:var(--green);">${fmtNum(day.vistas_ig_acum)}</div><div class="kpi-sub">${day.reels_ig} Reels</div></div>
-            <div class="kpi-box"><div class="kpi-lbl">Grilla / YT</div><div class="kpi-val">${day.posts_ig}</div><div class="kpi-sub">${day.subs_yt} subs YT</div></div>
+    <!-- ===== VIEW: PRESSKITS ===== -->
+    <section class="view" id="v-presskits">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-hd"><span class="card-title">Tarifario vigente Enero 2027</span><span class="pill p-r">EL PASAJE STUDIO</span></div>
+          <div class="kv-grid" style="grid-template-columns:1fr;">
+            <div class="kv"><span class="kv-k">01 · Dossier PDF Pro (8 págs)</span><span class="kv-v c-green">$30.000 CLP <span style="color:var(--dim);text-decoration:line-through;font-size:11px;">$50.000</span></span></div>
+            <div class="kv"><span class="kv-k">02 · ★ Web Booking 24/7 + PDF</span><span class="kv-v c-amber">$95.000 CLP</span></div>
+            <div class="kv"><span class="kv-k">03 · Full + 1 Reel Colab</span><span class="kv-v c-blue">$115.000 CLP</span></div>
+            <div class="kv"><span class="kv-k">Opción autoadministrable</span><span class="kv-v">+$15.000 CLP</span></div>
+            <div class="kv"><span class="kv-k">Actualización puntual</span><span class="kv-v">$10.000 CLP</span></div>
           </div>
-          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);margin-top:4px;">LANZAMIENTOS DEL DÍA:</div>
-          <div class="item-list">
-            ${(day.lanzamientos || []).map((l) => `<div class="row-card" style="padding:8px 11px;"><div class="row-title" style="font-size:12.5px;">🚀 ${l}</div></div>`).join('')}
+        </div>
+        <div class="card">
+          <div class="card-hd"><span class="card-title">Embudo comercial</span><span class="pill p-g">ACTIVO</span></div>
+          <div class="kv-grid" style="grid-template-columns:1fr;">
+            <div class="kv"><span class="kv-k">Interés orgánico validado</span><span class="kv-v c-green">@sarieldeejay (DM)</span></div>
+            <div class="kv"><span class="kv-k">Campaña IG activa</span><span class="kv-v">Reel 3D + Fila 25 (3 posts)</span></div>
+            <div class="kv"><span class="kv-k">CTA principal</span><span class="kv-v c-blue">Comenta "PRESSKIT"</span></div>
+            <div class="kv"><span class="kv-k">Demo ficticio usado</span><span class="kv-v">DJ KRONO (sin clientes reales)</span></div>
           </div>
-        `);
-      }
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
 
-      function renderInteractiveChart(key) {
-        activeChartKey = key;
-        document.querySelectorAll('#chart-selector .pill-btn').forEach((b) => b.classList.toggle('active', b.dataset.chart === key));
-        const alg = appData.analytics || {};
-        const days = alg.historial_dias || [];
-        const yt = alg.youtube_snapshot || {};
+<script>
+  const MODE = document.documentElement.dataset.mode || 'cloud';
+  const fmt = (n) => Number(n || 0).toLocaleString('es-CL');
+  let DATA = { analytics: {}, liveCounts: {}, state: { artists: [] } };
+  let mainChart = null, distChart = null, currentChartMode = 'seguidores';
 
-        if (key === 'followers' || key === 'views_day') {
-          const isViews = key === 'views_day';
-          document.getElementById('active-chart-badge').textContent = isViews ? 'Clic en un día → ver lanzamientos' : 'Clic en un día → ver avance';
-          makeChart('chart-main', {
-            type: 'line',
-            data: {
-              labels: days.map((d) => d.dia),
-              datasets: [{
-                label: isViews ? 'Vistas IG Acumuladas' : 'Seguidores IG',
-                data: days.map((d) => isViews ? d.vistas_ig_acum : d.seguidores_ig),
-                borderColor: isViews ? '#22c55e' : '#e63946',
-                backgroundColor: isViews ? 'rgba(34,197,94,0.16)' : 'rgba(230,57,70,0.18)',
-                borderWidth: 3,
-                pointRadius: 7,
-                pointHoverRadius: 10,
-                pointBackgroundColor: '#ffffff',
-                fill: true,
-                tension: 0.28,
-              }],
-            },
-            options: {
-              responsive: true,
-              maintainAspectRatio: false,
-              onClick: (_, els) => {
-                if (els.length) renderDayInspector(days[els[0].index]);
-              },
-              plugins: { legend: { display: false } },
-              scales: {
-                x: { ticks: { color: '#d4d4d8' }, grid: { color: 'rgba(255,255,255,0.05)' } },
-                y: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.06)' } },
-              },
-            },
-          });
-          if (days.length) renderDayInspector(days[days.length - 1]);
-          return;
-        }
+  async function fetchFresh(localUrl, cloudUrl) {
+    const url = (MODE === 'local' ? localUrl : cloudUrl) + '?t=' + Date.now();
+    const res = await fetch(url, { cache: 'no-store' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    return res.json();
+  }
 
-        if (key === 'dist') {
-          document.getElementById('active-chart-badge').textContent = 'Clic en una porción → ver esos Reels';
-          const buckets = [
-            { label: '1,000+ vistas', color: '#22c55e', items: allReels.filter((r) => r.vistas >= 1000) },
-            { label: '500 – 999 vistas', color: '#00f5d4', items: allReels.filter((r) => r.vistas >= 500 && r.vistas < 1000) },
-            { label: '200 – 499 vistas', color: '#f59e0b', items: allReels.filter((r) => r.vistas >= 200 && r.vistas < 500) },
-            { label: 'Menos de 200', color: '#e63946', items: allReels.filter((r) => r.vistas < 200) },
-          ];
-          const showBucket = (idx) => {
-            const b = buckets[idx];
-            const sum = b.items.reduce((s, r) => s + r.vistas, 0);
-            const pct = totalReelViews ? ((sum / totalReelViews) * 100).toFixed(1) : '0';
-            const sorted = [...b.items].sort((a, b2) => b2.vistas - a.vistas);
-            setInspector(`
-              <div class="inspector-hint">🍩 TRAMO: ${b.label} (${b.items.length} Reels · ${fmtNum(sum)} vistas · ${pct}%)</div>
-              <div class="item-list">
-                ${sorted.slice(0, 15).map((r) => `
-                  <div class="row-card" style="padding:8px 11px;">
-                    <div><div class="row-title" style="font-size:12.5px;">${r.titulo}</div><div class="row-sub">${fmtNum(r.vistas)} vistas exactas</div></div>
-                    <a href="https://www.instagram.com/reel/${r.codigo}/" target="_blank" rel="noopener">Ver ↗</a>
-                  </div>`).join('')}
-              </div>
-            `);
-          };
-          makeChart('chart-main', {
-            type: 'doughnut',
-            data: {
-              labels: buckets.map((b) => `${b.label} (${b.items.length})`),
-              datasets: [{
-                data: buckets.map((b) => b.items.reduce((s, r) => s + r.vistas, 0)),
-                backgroundColor: buckets.map((b) => b.color),
-                borderColor: '#131317',
-                borderWidth: 3,
-              }],
-            },
-            options: {
-              responsive: true,
-              maintainAspectRatio: false,
-              onClick: (_, els) => { if (els.length) showBucket(els[0].index); },
-              plugins: { legend: { position: 'bottom', labels: { color: '#e4e4e7', boxWidth: 12, padding: 12, font: { size: 11 } } } },
-            },
-          });
-          showBucket(0);
-          return;
-        }
+  const TITLES = {
+    resumen: 'Resumen General · @elpasaje.cl',
+    calendario: 'Historial por Día',
+    reels: 'Reels & Rendimiento Real',
+    formatos: 'Comparar Formatos & Reglas',
+    artistas: 'Radar de Artistas & DJs CL',
+    presskits: 'EL PASAJE STUDIO · Presskits & Ventas',
+  };
 
-        if (key === 'top10') {
-          document.getElementById('active-chart-badge').textContent = 'Clic en una barra → ver detalle y link';
-          const top10 = [...allReels].sort((a, b) => b.vistas - a.vistas).slice(0, 10);
-          const showReel = (idx) => {
-            const r = top10[idx];
-            const pct = totalReelViews ? ((r.vistas / totalReelViews) * 100).toFixed(1) : '0';
-            setInspector(`
-              <div class="inspector-hint">🏆 PUESTO #${idx + 1} DE 96 REELS</div>
-              <div style="font-size:17px;font-weight:700;">${r.titulo}</div>
-              <div class="kpi-row">
-                <div class="kpi-box"><div class="kpi-lbl">Vistas Exactas</div><div class="kpi-val" style="color:var(--green);">${fmtNum(r.vistas)}</div></div>
-                <div class="kpi-box"><div class="kpi-lbl">Peso en Total</div><div class="kpi-val">${pct}%</div></div>
-                <div class="kpi-box"><div class="kpi-lbl">Código IG</div><div class="kpi-val" style="font-size:14px;">${r.codigo}</div></div>
-              </div>
-              <a class="btn btn-primary" style="text-align:center;text-decoration:none;margin-top:6px;" href="https://www.instagram.com/reel/${r.codigo}/" target="_blank" rel="noopener">Abrir Reel en Instagram ↗</a>
-            `);
-          };
-          makeChart('chart-main', {
-            type: 'bar',
-            data: {
-              labels: top10.map((r) => r.titulo.length > 28 ? r.titulo.slice(0, 28) + '…' : r.titulo),
-              datasets: [{
-                data: top10.map((r) => r.vistas),
-                backgroundColor: ['#22c55e', '#38bdf8', '#00f5d4', '#a855f7', '#f59e0b', '#e63946', '#ec4899', '#60a5fa', '#34d399', '#fbbf24'],
-                borderRadius: 6,
-              }],
-            },
-            options: {
-              indexAxis: 'y',
-              responsive: true,
-              maintainAspectRatio: false,
-              onClick: (_, els) => { if (els.length) showReel(els[0].index); },
-              plugins: { legend: { display: false } },
-              scales: {
-                x: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.06)' } },
-                y: { ticks: { color: '#f4f4f5', font: { size: 11 } }, grid: { display: false } },
-              },
-            },
-          });
-          if (top10.length) showReel(0);
-          return;
-        }
+  function setView(v) {
+    document.querySelectorAll('.view').forEach(el => el.classList.toggle('active', el.id === 'v-' + v));
+    document.querySelectorAll('#desk-nav .nav-btn, #mob-nav .seg-tab').forEach(b => b.classList.toggle('active', b.dataset.v === v));
+    document.getElementById('page-title').textContent = TITLES[v] || 'EL PASAJE STUDIO';
+  }
+  document.querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => setView(b.dataset.v)));
 
-        if (key === 'yt_shorts') {
-          document.getElementById('active-chart-badge').textContent = 'YouTube @elpasajecl';
-          const shorts = yt.top_shorts || [];
-          makeChart('chart-main', {
-            type: 'bar',
-            data: {
-              labels: shorts.map((s) => s.titulo),
-              datasets: [{ data: shorts.map((s) => s.vistas), backgroundColor: '#38bdf8', borderRadius: 6 }],
-            },
-            options: {
-              indexAxis: 'y',
-              responsive: true,
-              maintainAspectRatio: false,
-              plugins: { legend: { display: false } },
-              scales: {
-                x: { ticks: { color: '#9ca3af' }, grid: { color: 'rgba(255,255,255,0.06)' } },
-                y: { ticks: { color: '#f4f4f5' }, grid: { display: false } },
-              },
-            },
-          });
-          setInspector(`
-            <div class="inspector-hint">▶ YOUTUBE @ELPASAJECL (48H)</div>
-            <div class="kpi-row">
-              <div class="kpi-box"><div class="kpi-lbl">Subs</div><div class="kpi-val">${fmtNum(yt.suscriptores)}</div></div>
-              <div class="kpi-box"><div class="kpi-lbl">Vistas 48h</div><div class="kpi-val" style="color:var(--blue);">${fmtNum(yt.vistas_48h)}</div></div>
-              <div class="kpi-box"><div class="kpi-lbl">Shorts Listos</div><div class="kpi-val">${fmtNum((appData.liveCounts || {}).yt_shorts_listos)}</div></div>
-            </div>
-            <a class="btn btn-primary" style="text-align:center;text-decoration:none;margin-top:6px;" href="https://www.youtube.com/@elpasajecl" target="_blank" rel="noopener">Abrir Canal YouTube ↗</a>
-          `);
-        }
-      }
+  function renderAll() {
+    const a = DATA.analytics || {};
+    const s = a.metricas_snapshot || {};
+    const reels = (a.reels_reales || []).slice().sort((x, y) => (y.vistas || 0) - (x.vistas || 0));
+    const days = a.historial_dias || [];
+    const lc = DATA.liveCounts || {};
+    const syncTxt = lc.synced_at || (a.actualizado ? new Date(a.actualizado).toLocaleString('es-CL') : '—');
+    document.getElementById('side-sync').textContent = 'Act: ' + syncTxt;
+    document.getElementById('sync-line').textContent = (MODE === 'cloud' ? 'NUBE 24/7' : 'LOCAL') + ' · Actualizado: ' + syncTxt + ' · Grilla: ' + (s.publicaciones_feed || 0) + ' posts (' + (s.filas_grilla || 0) + '×3)';
 
-      document.querySelectorAll('#chart-selector .pill-btn').forEach((btn) => {
-        btn.addEventListener('click', () => renderInteractiveChart(btn.dataset.chart));
-      });
+    const firstSeg = days.length ? (days[0].seguidores_ig || 45) : 45;
+    const curSeg = s.seguidores_total || 0;
+    const growthPct = firstSeg ? Math.round(((curSeg - firstSeg) / firstSeg) * 100) : 0;
+    const totalVistas = s.vistas_totales_ig || reels.reduce((acc, r) => acc + (r.vistas || 0), 0);
+    const over500 = reels.filter(r => r.vistas >= 500).length;
+    const over1k = reels.filter(r => r.vistas >= 1000).length;
+    const over3k = reels.filter(r => r.vistas >= 3000).length;
+    const prom = s.promedio_vistas_reel || (reels.length ? Math.round(totalVistas / reels.length) : 0);
+    const best = reels[0] || { vistas: 0, titulo: '—' };
 
-      // ===== HISTORIAL POR DÍA =====
-      function renderHistoryTab() {
-        const days = (appData.analytics || {}).historial_dias || [];
-        document.getElementById('hist-days-count').textContent = `${days.length} días registrados`;
-        if (!days.length) return;
-        if (selectedDayIndex >= days.length) selectedDayIndex = days.length - 1;
+    // KPI strip
+    const kpis = [
+      { l: 'Días activos', v: days.length || 7, s: '26 dic → hoy', c: '' },
+      { l: 'Seguidores IG', v: fmt(curSeg), s: '+' + growthPct + '% total', c: 'c-green' },
+      { l: 'Vistas Reels', v: fmt(totalVistas), s: reels.length + ' medidos', c: 'c-blue' },
+      { l: 'Sobre 1,000', v: over1k, s: Math.round((over1k / Math.max(1, reels.length)) * 100) + '% de éxito', c: 'c-green' },
+      { l: 'Promedio / Reel', v: fmt(prom), s: 'vistas reales', c: 'c-amber' },
+      { l: 'Mejor Reel', v: fmt(best.vistas), s: 'top histórico', c: 'c-green' },
+      { l: 'Grilla Feed', v: s.publicaciones_feed || 0, s: (s.filas_grilla || 0) + '×3 exacta ✓', c: 'c-blue' },
+      { l: 'Radar CL', v: fmt((DATA.state.artists || []).length || s.cuentas_en_radar || 216), s: 'artistas & DJs', c: '' },
+    ];
+    document.getElementById('kpi-strip').innerHTML = kpis.map(k =>
+      `<div class="kpi"><div class="kpi-l">${k.l}</div><div class="kpi-v ${k.c}">${k.v}</div><div class="kpi-s">${k.s}</div></div>`
+    ).join('');
 
-        document.getElementById('day-selector').innerHTML = days
-          .map((d, i) => `
-            <button class="day-card-btn ${i === selectedDayIndex ? 'active' : ''}" data-day-idx="${i}">
-              <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);">${d.id}</div>
-              <div style="font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;margin-top:2px;">${d.dia}</div>
-              <div style="font-size:12px;color:var(--green);margin-top:4px;">${fmtNum(d.seguidores_ig)} segs (+${d.delta_seguidores}) · ${fmtNum(d.vistas_ig_acum)} vistas</div>
-            </button>`)
-          .join('');
+    // Hero narrative
+    document.getElementById('hero-narrative').innerHTML =
+      `En <span class="hi-a">${days.length || 7} días</span> de operación, <span style="color:#fff;font-weight:700;">@elpasaje.cl</span> creció de <strong>${firstSeg}</strong> a <span class="hi-g">${fmt(curSeg)} seguidores (+${growthPct}%)</span> acumulando <span class="hi-g">${fmt(totalVistas)} vistas</span> en ${reels.length} Reels medidos, con <strong>2 recomendaciones oficiales de Instagram</strong> (3 DJs y GATACAZA).`;
+    document.getElementById('hero-mini').innerHTML = `
+      <div><div class="hm-l">Tasa sobre 1K</div><div class="hm-v c-green">${Math.round((over1k / Math.max(1, reels.length)) * 100)}%</div><div class="hm-s">${over1k} de ${reels.length} Reels</div></div>
+      <div><div class="hm-l">Crecimiento neto</div><div class="hm-v c-green">+${fmt(curSeg - firstSeg)}</div><div class="hm-s">seguidores reales</div></div>
+      <div><div class="hm-l">YouTube @elpasajecl</div><div class="hm-v c-blue">${s.subs_yt || 28} subs</div><div class="hm-s">1,112 vistas 48h</div></div>
+      <div><div class="hm-l">Ratio vistas/seguidor</div><div class="hm-v c-amber">${curSeg ? Math.round(totalVistas / curSeg) : 0}×</div><div class="hm-s">alcance orgánico</div></div>
+    `;
 
-        document.querySelectorAll('.day-card-btn').forEach((b) => {
-          b.addEventListener('click', () => {
-            selectedDayIndex = Number(b.dataset.dayIdx);
-            renderHistoryTab();
-          });
-        });
+    // Funnel
+    const funnelData = [
+      { l: 'Publicados', v: reels.length, pct: 100, col: '#60a5fa' },
+      { l: '+500 vistas', v: over500, pct: (over500 / Math.max(1, reels.length)) * 100, col: '#818cf8' },
+      { l: '+1,000 vistas', v: over1k, pct: (over1k / Math.max(1, reels.length)) * 100, col: '#10b981' },
+      { l: '+3,000 vistas', v: over3k, pct: (over3k / Math.max(1, reels.length)) * 100, col: '#f59e0b' },
+      { l: 'Boost IG oficial', v: 2, pct: Math.max(4, (2 / Math.max(1, reels.length)) * 100), col: '#e63946' },
+    ];
+    document.getElementById('funnel-box').innerHTML = funnelData.map(f =>
+      `<div class="f-row"><div class="f-lbl">${f.l}</div><div class="f-track"><div class="f-fill" style="width:${f.pct.toFixed(1)}%;background:${f.col};"></div></div><div class="f-val">${f.v} <span>${Math.round(f.pct)}%</span></div></div>`
+    ).join('');
 
-        const d = days[selectedDayIndex];
-        document.getElementById('day-detail').innerHTML = `
-          <div style="background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:16px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-              <div style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;">${d.dia}</div>
-              <span class="badge green">+${d.delta_seguidores} seguidores nuevos ese día</span>
-            </div>
-            <p style="font-size:14px;color:#d4d4d8;margin-bottom:14px;">${d.resumen}</p>
-            <div class="kpi-row-4">
-              <div class="kpi-box"><div class="kpi-lbl">Seguidores IG</div><div class="kpi-val">${fmtNum(d.seguidores_ig)}</div></div>
-              <div class="kpi-box"><div class="kpi-lbl">Vistas IG Acum.</div><div class="kpi-val" style="color:var(--green);">${fmtNum(d.vistas_ig_acum)}</div></div>
-              <div class="kpi-box"><div class="kpi-lbl">Posts / Reels IG</div><div class="kpi-val">${d.posts_ig} / ${d.reels_ig}</div></div>
-              <div class="kpi-box"><div class="kpi-lbl">YouTube</div><div class="kpi-val" style="color:var(--blue);">${d.subs_yt} subs</div><div class="kpi-sub">${fmtNum(d.vistas_yt)} vistas</div></div>
-            </div>
-            <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);margin:14px 0 8px;">LO QUE SE LANZÓ ESTE DÍA:</div>
-            <div class="item-list">
-              ${(d.lanzamientos || []).map((l) => `<div class="row-card"><div class="row-title">🚀 ${l}</div></div>`).join('')}
-            </div>
-          </div>
-        `;
+    // Strategy KV
+    const ratio = curSeg ? (totalVistas / curSeg).toFixed(1) : '0';
+    const avgTop10 = reels.slice(0, 10).reduce((acc, r) => acc + (r.vistas || 0), 0) / Math.max(1, Math.min(10, reels.length));
+    const median = reels.length ? reels[Math.floor(reels.length / 2)].vistas : 0;
+    const statsKV = [
+      ['Reels medidos', fmt(reels.length)],
+      ['Mediana por Reel', fmt(median)],
+      ['Promedio Top 10', fmt(Math.round(avgTop10))],
+      ['Seguidos actuales', fmt(s.seguidos || 0)],
+      ['Visitas perfil 30d', fmt(s.visitas_perfil_30d || 0)],
+      ['Espectadores 30d', fmt(s.espectadores_30d || 0)],
+      ['Interacciones 30d', fmt(s.interacciones_totales_cuenta || 0)],
+      ['Boost IG logrados', '2 Reels'],
+      ['Multiplicador Colab', '8× – 25×'],
+      ['Vistas / seguidor', ratio + '×'],
+    ];
+    document.getElementById('strategy-kv').innerHTML = statsKV.map(([k, v]) =>
+      `<div class="kv"><span class="kv-k">${k}</span><span class="kv-v">${v}</span></div>`
+    ).join('');
 
-        makeChart('chart-daily-compare', {
-          type: 'bar',
-          data: {
-            labels: days.map((x) => x.dia),
-            datasets: [
-              { type: 'line', label: 'Seguidores IG', data: days.map((x) => x.seguidores_ig), borderColor: '#e63946', backgroundColor: '#e63946', borderWidth: 3, yAxisID: 'y' },
-              { type: 'bar', label: 'Vistas IG Acumuladas', data: days.map((x) => x.vistas_ig_acum), backgroundColor: 'rgba(34, 197, 94, 0.35)', borderColor: '#22c55e', borderWidth: 1, borderRadius: 6, yAxisID: 'y1' },
-            ],
-          },
-          options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            onClick: (_, els) => {
-              if (els.length) { selectedDayIndex = els[0].index; renderHistoryTab(); }
-            },
-            scales: {
-              x: { ticks: { color: '#d4d4d8' }, grid: { display: false } },
-              y: { position: 'left', ticks: { color: '#ff6b76' }, grid: { color: 'rgba(255,255,255,0.05)' } },
-              y1: { position: 'right', ticks: { color: '#22c55e' }, grid: { drawOnChartArea: false } },
-            },
-          },
-        });
-      }
+    // Heatmap daily
+    const maxDelta = Math.max(...days.map(d => d.delta_seguidores || 0), 1);
+    document.getElementById('heat-grid').innerHTML = days.map((d, i) => {
+      const ratioD = (d.delta_seguidores || 0) / maxDelta;
+      const bg = ratioD > 0.65 ? 'rgba(16,185,129,0.34)' : ratioD > 0.25 ? 'rgba(16,185,129,0.18)' : 'rgba(255,255,255,0.05)';
+      return `<div class="h-cell" data-di="${i}" style="background:${bg};">
+        <div class="h-day">${(d.dia || d.id).replace(/^Día \d+ · /, '')}</div>
+        <div class="h-val c-green">+${d.delta_seguidores || 0}</div>
+        <div class="h-sub">${fmt(d.seguidores_ig)} seg · ${fmt(d.vistas_ig_acum)} v</div>
+      </div>`;
+    }).join('');
+    document.querySelectorAll('.h-cell').forEach(cell => cell.addEventListener('click', () => {
+      const d = days[Number(cell.dataset.di)];
+      const box = document.getElementById('day-detail');
+      box.style.display = 'block';
+      box.innerHTML = `<strong style="color:#fff;">${d.dia || d.id}</strong> — ${d.resumen || ''}` +
+        ((d.lanzamientos || []).length ? `<ul style="margin:6px 0 0 18px;color:#cbd5e1;">${d.lanzamientos.map(l => `<li>${l}</li>`).join('')}</ul>` : '');
+    }));
 
-      // ===== PRODUCCIÓN: LANZAMIENTOS + VIDEOS + IDEAS =====
-      function renderInventoryTable() {
-        const inv = appData.inventory || {};
-        const cat = document.getElementById('inv-cat').value;
-        const q = (document.getElementById('inv-search').value || '').toLowerCase().trim();
-        const list = (inv[cat] || []).filter((f) => !q || f.name.toLowerCase().includes(q));
-        document.getElementById('inv-tbody').innerHTML = list.length
-          ? list
-              .map((f) => `
-                <tr>
-                  <td><strong>${f.name}</strong></td>
-                  <td class="num">${f.sizeMB} MB</td>
-                  <td style="color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:12px;">${(f.mtime || '').slice(0, 10)}</td>
-                  <td>${f.url && MODE === 'local' ? `<a class="ig-link" href="${f.url}" target="_blank" rel="noopener">▶ Abrir</a>` : '<span class="badge">En PC</span>'}</td>
-                </tr>`)
-              .join('')
-          : '<tr><td colspan="4" style="color:var(--muted);">Sin archivos que coincidan</td></tr>';
-      }
+    // Format bars (based on proven averages)
+    const fmts = [
+      { l: 'Listas Abiertas', v: 5675, col: '#10b981', pct: 100 },
+      { l: '3 DJs DAW + Colab', v: 4113, col: '#60a5fa', pct: 72 },
+      { l: 'Mapa / Editorial', v: 3560, col: '#818cf8', pct: 63 },
+      { l: 'Estreno + Colab', v: 2790, col: '#f59e0b', pct: 49 },
+      { l: 'Lyric sin Colab', v: 540, col: '#f43f5e', pct: 10 },
+    ];
+    document.getElementById('format-bars').innerHTML = fmts.map(f =>
+      `<div class="f-row"><div class="f-lbl">${f.l}</div><div class="f-track"><div class="f-fill" style="width:${f.pct}%;background:${f.col};"></div></div><div class="f-val">${fmt(f.v)}</div></div>`
+    ).join('');
+    document.getElementById('fmt-winners').innerHTML = fmts.map(f =>
+      `<div class="kv"><span class="kv-k">${f.l}</span><span class="kv-v" style="color:${f.col};">${fmt(f.v)} prom.</span></div>`
+    ).join('');
 
-      function renderProductionTab() {
-        const alg = appData.analytics || {};
-        const yt = alg.youtube_snapshot || {};
-        const banco = appData.banco || {};
-        const live = appData.liveCounts || {};
+    // Charts
+    drawMainChart(days);
+    drawDistChart(reels);
 
-        const totalFiles = (live.reels_mp4_pc || 0) + (live.yt_shorts_listos || 0) + (live.posts_ig_generados || 0) + (live.historias_listas || 0);
-        document.getElementById('prod-summary-badge').textContent = `${fmtNum(totalFiles)} archivos en disco`;
+    // Days table
+    document.getElementById('days-tbody').innerHTML = days.slice().reverse().map(d =>
+      `<tr><td style="white-space:nowrap;font-weight:600;">${d.dia || d.id}</td><td class="mono">${fmt(d.seguidores_ig)}</td><td><span class="pill p-g">+${d.delta_seguidores || 0}</span></td><td class="mono">${fmt(d.vistas_ig_acum)}</td><td class="mono">${d.posts_ig || 0}</td><td class="mono">${d.reels_ig || 0}</td><td style="color:var(--muted);min-width:260px;">${d.resumen || ''}</td></tr>`
+    ).join('');
 
-        document.getElementById('launched-ig').innerHTML = (alg.ultimas_publicaciones_ig || [])
-          .map((p) => `
-            <div class="row-card">
-              <div>
-                <div class="row-title"><span class="badge" style="margin-right:6px;">${p.tipo}</span>${p.titulo}</div>
-                <div class="row-sub">Colab / Tags: ${p.colab}</div>
-              </div>
-              <a href="${p.url}" target="_blank" rel="noopener">Abrir ↗</a>
-            </div>`)
-          .join('');
+    renderReelsTable('');
+    renderArtistsTable('');
+  }
 
-        document.getElementById('launched-yt').innerHTML = (yt.episodios_publicos || [])
-          .map((ep) => `
-            <div class="row-card">
-              <div><div class="row-title">${ep.num} — ${ep.titulo}</div><div class="row-sub">${fmtNum(ep.vistas)} vistas exactas</div></div>
-              <a href="${ep.url}" target="_blank" rel="noopener">Ver ↗</a>
-            </div>`)
-          .join('');
+  function drawMainChart(days) {
+    const ctx = document.getElementById('mainChart');
+    if (mainChart) mainChart.destroy();
+    const labels = days.map(d => (d.dia || d.id).replace(/^Día \d+ · /, ''));
+    const seriesMap = {
+      seguidores: { label: 'Seguidores', data: days.map(d => d.seguidores_ig || 0), color: '#10b981' },
+      vistas: { label: 'Vistas acum.', data: days.map(d => d.vistas_ig_acum || 0), color: '#60a5fa' },
+      delta: { label: 'Salto / día', data: days.map(d => d.delta_seguidores || 0), color: '#f59e0b' },
+    };
+    const cfg = seriesMap[currentChartMode] || seriesMap.seguidores;
+    mainChart = new Chart(ctx, {
+      type: currentChartMode === 'delta' ? 'bar' : 'line',
+      data: {
+        labels,
+        datasets: [{
+          label: cfg.label, data: cfg.data,
+          borderColor: cfg.color, backgroundColor: cfg.color + '26',
+          borderWidth: 2.5, fill: true, tension: 0.35, pointRadius: 4, pointBackgroundColor: cfg.color,
+          borderRadius: 6,
+        }],
+      },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+          x: { grid: { color: 'rgba(255,255,255,0.04)' }, ticks: { color: '#8b95a5', font: { size: 11 } } },
+          y: { grid: { color: 'rgba(255,255,255,0.06)' }, ticks: { color: '#8b95a5', font: { size: 11 } } },
+        },
+      },
+    });
+  }
 
-        document.getElementById('next-batches').innerHTML = (alg.proximas_tandas || [])
-          .map((t) => `
-            <div class="row-card">
-              <div><div class="row-title"><span class="badge red" style="margin-right:8px;">#${t.prioridad}</span>${t.titulo}</div><div class="row-sub">${t.detalle}</div></div>
-            </div>`)
-          .join('');
+  function drawDistChart(reels) {
+    const ctx = document.getElementById('distChart');
+    if (distChart) distChart.destroy();
+    const buckets = [
+      { l: '<300', c: reels.filter(r => r.vistas < 300).length, col: '#f43f5e' },
+      { l: '300-600', c: reels.filter(r => r.vistas >= 300 && r.vistas < 600).length, col: '#f59e0b' },
+      { l: '600-1K', c: reels.filter(r => r.vistas >= 600 && r.vistas < 1000).length, col: '#60a5fa' },
+      { l: '1K-3K', c: reels.filter(r => r.vistas >= 1000 && r.vistas < 3000).length, col: '#10b981' },
+      { l: '3K+', c: reels.filter(r => r.vistas >= 3000).length, col: '#34d399' },
+    ];
+    distChart = new Chart(ctx, {
+      type: 'bar',
+      data: { labels: buckets.map(b => b.l), datasets: [{ data: buckets.map(b => b.c), backgroundColor: buckets.map(b => b.col), borderRadius: 6 }] },
+      options: {
+        responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: {
+          x: { grid: { display: false }, ticks: { color: '#8b95a5', font: { size: 11 } } },
+          y: { grid: { color: 'rgba(255,255,255,0.06)' }, ticks: { color: '#8b95a5', font: { size: 11 } } },
+        },
+      },
+    });
+  }
 
-        document.getElementById('inv-kpis').innerHTML = `
-          <div class="kpi-box"><div class="kpi-lbl">Reels MP4 en PC</div><div class="kpi-val">${fmtNum(live.reels_mp4_pc)}</div></div>
-          <div class="kpi-box"><div class="kpi-lbl">Shorts YT Listos</div><div class="kpi-val" style="color:var(--blue);">${fmtNum(live.yt_shorts_listos)}</div></div>
-          <div class="kpi-box"><div class="kpi-lbl">Posts 4:5 Listos</div><div class="kpi-val" style="color:var(--green);">${fmtNum(live.posts_ig_generados)}</div></div>
-          <div class="kpi-box"><div class="kpi-lbl">Historias / Banco</div><div class="kpi-val">${fmtNum(live.historias_listas)} / ${fmtNum(live.banco_semana_listos)}</div></div>
-        `;
-        renderInventoryTable();
+  function renderReelsTable(q) {
+    const reels = ((DATA.analytics && DATA.analytics.reels_reales) || []).slice().sort((a, b) => (b.vistas || 0) - (a.vistas || 0));
+    const ql = q.toLowerCase();
+    const list = ql ? reels.filter(r => (r.titulo || '').toLowerCase().includes(ql) || (r.codigo || '').toLowerCase().includes(ql)) : reels;
+    document.getElementById('reels-tbody').innerHTML = list.slice(0, 60).map((r, i) => {
+      const p = r.vistas >= 3000 ? 'p-g' : r.vistas >= 1000 ? 'p-b' : r.vistas >= 500 ? 'p-a' : 'p-r';
+      const lbl = r.vistas >= 3000 ? 'VIRAL' : r.vistas >= 1000 ? 'TOP 1K' : r.vistas >= 500 ? 'SÓLIDO' : 'BASE';
+      return `<tr><td class="mono">${i + 1}</td><td>${r.titulo || r.codigo}</td><td class="mono" style="font-weight:700;">${fmt(r.vistas)}</td><td><span class="pill ${p}">${lbl}</span></td><td><a class="link" target="_blank" href="https://www.instagram.com/elpasaje.cl/reel/${r.codigo}/">Ver ↗</a></td></tr>`;
+    }).join('');
+  }
 
-        document.getElementById('ideas-reels').innerHTML = (banco.reels_virales_listos || [])
-          .map((r) => `
-            <div class="row-card" style="align-items:flex-start;">
-              <div>
-                <div class="row-title">${r.titulo}</div>
-                <div class="row-sub" style="color:var(--cyan);margin-top:4px;">Hook: "${r.hook}"</div>
-                <div class="row-sub" style="margin-top:4px;">${r.mecanismo}</div>
-              </div>
-            </div>`)
-          .join('');
+  function renderArtistsTable(q) {
+    const list = (DATA.state && DATA.state.artists) || [];
+    const ql = q.toLowerCase();
+    const filt = ql ? list.filter(a => [a.name, a.ig, a.tier, a.city, a.note].some(x => (x || '').toLowerCase().includes(ql))) : list;
+    document.getElementById('artists-tbody').innerHTML = filt.slice(0, 120).map(a =>
+      `<tr><td style="font-weight:600;">${a.name || ''}</td><td class="mono c-blue">${a.ig || ''}</td><td><span class="pill p-b">${a.tier || 'CL'}</span></td><td>${a.city || 'Chile'}</td><td style="color:var(--muted);max-width:340px;">${a.note || ''}</td></tr>`
+    ).join('');
+  }
 
-        document.getElementById('ideas-tandas').innerHTML = (banco.tandas_posts_4_5 || [])
-          .map((t) => `
-            <div class="row-card" style="align-items:flex-start;">
-              <div>
-                <div class="row-title">${t.tanda}</div>
-                <div class="row-sub" style="margin-top:4px;">${(t.items || []).join(' · ')}</div>
-              </div>
-            </div>`)
-          .join('');
+  document.querySelectorAll('#chart-tabs .seg-tab').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('#chart-tabs .seg-tab').forEach(x => x.classList.toggle('active', x === b));
+    currentChartMode = b.dataset.c;
+    drawMainChart((DATA.analytics && DATA.analytics.historial_dias) || []);
+  }));
+  document.getElementById('reel-search').addEventListener('input', (e) => renderReelsTable(e.target.value));
+  document.getElementById('artist-search').addEventListener('input', (e) => renderArtistsTable(e.target.value));
+  document.getElementById('btn-refresh').addEventListener('click', loadAll);
 
-        document.getElementById('ideas-hooks').innerHTML = (banco.hooks_musica_cl || [])
-          .map((h) => `
-            <div class="row-card" style="align-items:flex-start;">
-              <div>
-                <div class="row-title"><span class="badge red" style="margin-right:6px;">#${h.id}</span>${h.base}</div>
-                <div class="row-sub" style="color:#e4e4e7;margin-top:4px;">"${h.adaptado}"</div>
-              </div>
-            </div>`)
-          .join('');
-      }
-
-      // ===== 96 REELS TABLE =====
-      function renderReelsTable() {
-        const q = (document.getElementById('reel-search').value || '').toLowerCase().trim();
-        const sort = document.getElementById('reel-sort').value;
-        let rows = allReels.filter((r) => !q || `${r.titulo} ${r.codigo}`.toLowerCase().includes(q));
-        if (sort === 'views_desc') rows = [...rows].sort((a, b) => b.vistas - a.vistas);
-        else if (sort === 'views_asc') rows = [...rows].sort((a, b) => a.vistas - b.vistas);
-        else rows = [...rows].sort((a, b) => a.n - b.n);
-
-        document.getElementById('reels-table-count').textContent = `${rows.length} / ${allReels.length} Reels · ${fmtNum(rows.reduce((s, r) => s + r.vistas, 0))} vistas`;
-        document.getElementById('reels-tbody').innerHTML = rows
-          .map((r, idx) => {
-            const pct = totalReelViews ? ((r.vistas / totalReelViews) * 100).toFixed(1) : '0.0';
-            const color = r.vistas >= 1000 ? 'color:var(--green);' : r.vistas >= 500 ? 'color:var(--cyan);' : '';
-            return `
-              <tr>
-                <td style="color:var(--muted);font-family:'JetBrains Mono',monospace;">${idx + 1}</td>
-                <td><strong>${r.titulo}</strong></td>
-                <td class="num" style="${color}">${fmtNum(r.vistas)}</td>
-                <td class="num" style="color:var(--muted);">${pct}%</td>
-                <td><a class="ig-link" href="https://www.instagram.com/reel/${r.codigo}/" target="_blank" rel="noopener">Ver ↗</a></td>
-              </tr>`;
-          })
-          .join('');
-      }
-
-      // ===== RADAR TABLE =====
-      function renderRadar() {
-        const q = (document.getElementById('radar-search').value || '').toLowerCase().trim();
-        const tier = document.getElementById('radar-tier').value;
-        const filtered = allArtists.filter((a) => {
-          if (tier !== 'all' && (a.tier || '') !== tier) return false;
-          if (!q) return true;
-          return `${a.name || ''} ${a.ig || ''} ${a.tier || ''} ${a.genre || ''} ${a.note || ''} ${a.notes || ''}`.toLowerCase().includes(q);
-        });
-        document.getElementById('radar-count').textContent = `${filtered.length} / ${allArtists.length} cuentas`;
-        document.getElementById('radar-body').innerHTML = filtered
-          .slice(0, 120)
-          .map((a) => {
-            const handle = (a.ig || '').replace(/^@/, '');
-            return `
-              <tr>
-                <td><strong>${a.name || handle}</strong></td>
-                <td>${handle ? `<a class="ig-link" href="https://www.instagram.com/${handle}/" target="_blank" rel="noopener">@${handle}</a>` : '--'}</td>
-                <td><span class="badge">${a.tier || a.genre || 'Escena CL'}</span></td>
-                <td style="color:var(--muted);">${a.note || a.notes || a.genre || ''}</td>
-              </tr>`;
-          })
-          .join('');
-      }
-
-      document.getElementById('inv-cat').addEventListener('change', renderInventoryTable);
-      document.getElementById('inv-search').addEventListener('input', renderInventoryTable);
-      document.getElementById('reel-search').addEventListener('input', renderReelsTable);
-      document.getElementById('reel-sort').addEventListener('change', renderReelsTable);
-      document.getElementById('radar-search').addEventListener('input', renderRadar);
-      document.getElementById('radar-tier').addEventListener('change', renderRadar);
-
-      async function loadAll(notify = false) {
-        const btn = document.getElementById('btn-refresh');
-        btn.disabled = true;
-        btn.textContent = '↻ Cargando...';
-        try {
-          const [analyticsPayload, statePayload] = await Promise.all([
-            fetchFresh('/api/analytics', './data/analytics.json'),
-            fetchFresh('/api/data', './data/state.json'),
-          ]);
-          appData = analyticsPayload;
-          const alg = appData.analytics || {};
-          const live = appData.liveCounts || {};
-          const ig = alg.metricas_snapshot || {};
-          const yt = alg.youtube_snapshot || {};
-
-          allReels = Array.isArray(alg.reels_reales) ? alg.reels_reales : [];
-          totalReelViews = allReels.reduce((s, r) => s + (Number(r.vistas) || 0), 0) || ig.vistas_totales_ig || 0;
-          const avgViews = allReels.length ? Math.round(totalReelViews / allReels.length) : 0;
-          const over1k = allReels.filter((r) => r.vistas >= 1000).length;
-
-          document.getElementById('sync-time').textContent = 'Act: ' + (live.synced_at || '--');
-          document.getElementById('ig-followers').textContent = fmtNum(ig.seguidores_total);
-          document.getElementById('ig-followers-sub').textContent = `+${ig.seguidores_nuevos_48h || 0} en 48h · ${fmtNum(ig.seguidos)} seguidos`;
-          document.getElementById('ig-views').textContent = fmtNum(totalReelViews);
-          document.getElementById('ig-avg').textContent = `${fmtNum(avgViews)} prom. / Reel`;
-          document.getElementById('ig-reels').textContent = fmtNum(allReels.length || ig.reels_publicados_ig);
-          document.getElementById('ig-over1k').textContent = `${over1k} Reels sobre 1,000 vistas`;
-          const posts = ig.publicaciones_feed || 0;
-          document.getElementById('ig-grid-badge').textContent = `${posts} posts · ${Math.floor(posts / 3)}×3 ${posts % 3 === 0 ? '✅' : '⚠️'}`;
-
-          document.getElementById('yt-subs').textContent = fmtNum(yt.suscriptores);
-          document.getElementById('yt-views').textContent = fmtNum(yt.vistas_48h);
-          document.getElementById('yt-hours').textContent = `${yt.horas_reproduccion || 0} h reprod.`;
-          document.getElementById('yt-pub').textContent = `${(yt.episodios_publicos || []).length} + ${yt.shorts_publicados || 0}`;
-          document.getElementById('yt-inv-badge').textContent = `${live.yt_shorts_listos || 0} Shorts listos`;
-
-          const days = alg.historial_dias || [];
-          selectedDayIndex = Math.max(0, days.length - 1);
-
-          renderInteractiveChart(activeChartKey);
-          renderHistoryTab();
-          renderProductionTab();
-          renderReelsTable();
-
-          allArtists = Array.isArray(statePayload.artists) ? statePayload.artists : [];
-          const tierSel = document.getElementById('radar-tier');
-          const curTier = tierSel.value;
-          const tiers = [...new Set(allArtists.map((a) => a.tier).filter(Boolean))].sort();
-          tierSel.innerHTML = '<option value="all">Todas las categorías</option>' + tiers.map((t) => `<option value="${t}">${t}</option>`).join('');
-          tierSel.value = tiers.includes(curTier) ? curTier : 'all';
-          renderRadar();
-
-          if (notify) showToast('Datos, historial y archivos actualizados ✓');
-        } catch (err) {
-          showToast('Error al cargar: ' + err.message, true);
-        } finally {
-          btn.disabled = false;
-          btn.textContent = '↻ Actualizar';
-        }
-      }
-
-      document.getElementById('btn-refresh').addEventListener('click', () => loadAll(true));
-      document.addEventListener('visibilitychange', () => {
-        if (document.visibilityState === 'visible') loadAll(false);
-      });
-
-      loadAll(false);
-    </script>
-  </body>
+  async function loadAll() {
+    document.getElementById('sync-line').textContent = 'Actualizando datos...';
+    try {
+      const [an, st] = await Promise.all([
+        fetchFresh('/api/analytics', './data/analytics.json'),
+        fetchFresh('/api/data', './data/state.json'),
+      ]);
+      DATA = { analytics: an.analytics || {}, liveCounts: an.liveCounts || {}, state: st || { artists: [] } };
+      renderAll();
+    } catch (err) {
+      document.getElementById('sync-line').textContent = 'Error cargando datos: ' + err.message;
+    }
+  }
+  loadAll();
+</script>
+</body>
 </html>
